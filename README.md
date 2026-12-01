@@ -596,7 +596,7 @@ answer — it is only worth writing down:
 
 ## MCP tools
 
-The campaigns bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\CrowdfundingMcpProvider`, under the `crowdfunding` key of the agent tokens, for an account holding `site-role-editor` as on the back office. An agent's edit of a campaign or news already visible shows on the site at once, as an editor's would. Amounts are given in cents.
+The campaigns bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\CrowdfundingMcpProvider`, under the `crowdfunding` key of the agent tokens, for an account holding `site-role-editor` as on the back office, `site-role-admin` for what publishes, sells or deletes (`Mcp\CrowdfundingCampaignTools`, `Mcp\CrowdfundingPartTools`, checked with `McpGuard`). An agent's edit of a campaign or news already visible shows on the site at once, as an editor's would. Amounts are given in cents.
 
 | Tool | Does |
 | --- | --- |
@@ -604,8 +604,22 @@ The campaigns bring their tools to the site's MCP endpoint, `/api/mcp`, which c9
 | `crowdfunding_get` | A `crowdfunding`: its texts, goal and amount achieved, progress and days left, contributors counted, its counterparts and its news |
 | `crowdfunding_edit` | Only the `title`, `description`, `authorPresentation` or `useFor` given of a `crowdfunding` changed |
 | `crowdfunding_news_edit` | Only the `title` or `content` given of a `news` changed, its publication day kept |
+| `crowdfunding_create` | A campaign added hidden with its `title` and `author` name, in the shop's currency and without a goal |
+| `crowdfunding_author_edit` | Only the author's `name` or `website` given of a campaign changed |
+| `crowdfunding_settings_edit` | Admin: only the `goal` in cents, `currency`, `begin` or `end` day given of a campaign changed |
+| `crowdfunding_visibility` | Admin: a campaign shown or `hidden` |
+| `crowdfunding_trashed` | Admin: the campaigns in the recycle bin |
+| `crowdfunding_trash` | Admin: a campaign put in the recycle bin, its page answering 410 until restored |
+| `crowdfunding_restore` | Admin: a campaign of the bin brought back |
+| `crowdfunding_purge` | Admin: a campaign of the bin removed for good through `Service\CrowdfundingTrash`, shared with the campaign screen, its url answering 410 for good |
+| `crowdfunding_news_add` | Admin: a news added, a news having no draft (shown at once and postable to the networks), dated today or on the `day` given |
+| `crowdfunding_news_delete` | Admin: a news deleted |
+| `crowdfunding_counterpart_save` | A counterpart added (admin, its title, description and price required) or only the `fields` given changed: title, description, expectedDelivery for an editor; price, limitedQuantity, currency, requiresShipping, lotteryTickets for an administrator |
+| `crowdfunding_counterpart_delete` | Admin: a counterpart deleted, one a contributor paid for refused |
+| `crowdfunding_lottery_save` | Admin: a lottery added or its `identifier`, `drawDay`, `active` switch and `prizes` changed, the prizes refused once a ticket is drawn |
+| `crowdfunding_lottery_delete` | Admin: a lottery deleted, one holding tickets refused |
 
-Goals, prices, dates, slug, visibility, contributors and the lottery stay a human's, and no news is added: a news has no draft, it shows on the campaign page and may be posted to the networks as soon as it is written.
+Contributors are never given out, and what a contributor paid for or a draw gave is never deleted. Pictures and videos are uploaded on the back office.
 
 ## AI agent skills
 

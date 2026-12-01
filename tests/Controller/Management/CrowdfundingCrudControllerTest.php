@@ -27,6 +27,7 @@ use c975L\CrowdfundingBundle\Entity\Lottery;
 use c975L\CrowdfundingBundle\Entity\LotteryTicket;
 use c975L\CrowdfundingBundle\Repository\CrowdfundingRepository;
 use c975L\CrowdfundingBundle\Service\CrowdfundingTranslator;
+use c975L\CrowdfundingBundle\Service\CrowdfundingTrash;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use c975L\UiBundle\Service\QrCodeGenerator;
@@ -342,8 +343,9 @@ class CrowdfundingCrudControllerTest extends TestCase
 
     private function invokeGoneRedirect(CrowdfundingCrudController $controller, EntityManagerInterface $entityManager, string $slug): void
     {
-        new \ReflectionMethod(CrowdfundingCrudController::class, 'writeGoneRedirect')
-            ->invokeArgs($controller, [$entityManager, new Crowdfunding()->setSlug($slug)]);
+        $trash = new \ReflectionProperty(CrowdfundingCrudController::class, 'crowdfundingTrash')->getValue($controller);
+        new \ReflectionMethod(CrowdfundingTrash::class, 'writeGoneRedirect')
+            ->invokeArgs($trash, [$entityManager, new Crowdfunding()->setSlug($slug)]);
     }
 
     // A counterpart someone has paid for is put back rather than deleted: $counterparts carries "orphanRemoval", so its removal would reach the database as a DELETE that the contributors' own rows refuse
@@ -571,7 +573,7 @@ class CrowdfundingCrudControllerTest extends TestCase
             $this->createStub(AdminUrlGeneratorInterface::class),
             $this->createStub(CsrfTokenManagerInterface::class),
             $requestStack,
-            $collaborators['redirectRepository'],
+            new CrowdfundingTrash($collaborators['redirectRepository']),
             $collaborators['contentLocaleScreen'],
             $collaborators['crowdfundingTranslator'],
         );

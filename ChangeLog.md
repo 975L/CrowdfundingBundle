@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.14.0
+
+MCP tools for every campaign screen, money and publishing to admins
+
+- Added `Service\CrowdfundingTrash`, the permanent deletion of a campaign shared by its screen and the MCP tools (30/11/2026)
+- Added `crowdfunding_create`, `crowdfunding_author_edit`, `crowdfunding_settings_edit`, `crowdfunding_visibility`, `crowdfunding_trashed`, `crowdfunding_trash`, `crowdfunding_restore` and `crowdfunding_purge` (`Mcp\CrowdfundingCampaignTools`) (30/11/2026)
+- Added `crowdfunding_news_add`, `crowdfunding_news_delete`, `crowdfunding_counterpart_save`, `crowdfunding_counterpart_delete`, `crowdfunding_lottery_save` and `crowdfunding_lottery_delete` (`Mcp\CrowdfundingPartTools`) (30/11/2026)
+- A prize taken off a lottery is deleted rather than refused by its column (`orphanRemoval`) (01/12/2026)
+- `CrowdfundingBlockOwnerResolver` tells the MCP block tools the role and the block picker context of its screens (`BlockOwnerScreenInterface`) (30/11/2026)
+- Requires `c975l/core-bundle` ^1.108 for `McpGuard` and `BlockOwnerScreenInterface` (30/11/2026)
+
 ## v1.13.5
 
 Markdown lint allows the centred README banner

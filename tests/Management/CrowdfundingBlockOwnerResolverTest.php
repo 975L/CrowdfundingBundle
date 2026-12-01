@@ -58,4 +58,13 @@ class CrowdfundingBlockOwnerResolverTest extends TestCase
     {
         return new CrowdfundingBlockOwnerResolver($repository ?? $this->createStub(CrowdfundingRepository::class));
     }
+
+    // The role and the block picker's context its screens use, for the MCP block tools
+    public function testScreen(): void
+    {
+        $resolver = $this->createResolver();
+
+        $this->assertSame('site-role-editor', $resolver->getBlockRoleKey('item'));
+        $this->assertNull($resolver->getBlockContext('crowdfunding', new Crowdfunding()));
+    }
 }

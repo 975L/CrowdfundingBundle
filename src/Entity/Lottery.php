@@ -43,7 +43,8 @@ class Lottery
     #[ORM\Column(type: 'boolean')]
     private bool $isActive = true;
 
-    #[ORM\OneToMany(targetEntity: LotteryPrize::class, mappedBy: 'lottery', cascade: ['persist', 'remove'])]
+    // A prize taken off the lottery is deleted, its column refusing a row without a lottery
+    #[ORM\OneToMany(targetEntity: LotteryPrize::class, mappedBy: 'lottery', cascade: ['persist', 'remove'], orphanRemoval: true)]
     #[ORM\OrderBy(['rank' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     #[Assert\Valid]
     private Collection $prizes;

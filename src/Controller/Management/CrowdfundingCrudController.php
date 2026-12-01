@@ -11,10 +11,8 @@
 namespace c975L\CrowdfundingBundle\Controller\Management;
 
 use c975L\ConfigBundle\Controller\Management\Trait\TrashBatchDeleteTrait;
-use c975L\ConfigBundle\Entity\Redirect;
 use c975L\ConfigBundle\Management\ContentLocaleScreen;
 use c975L\ConfigBundle\Management\EasyAdminActionHelper;
-use c975L\ConfigBundle\Repository\RedirectRepository;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\CrowdfundingBundle\Entity\Crowdfunding;
 use c975L\CrowdfundingBundle\Entity\CrowdfundingCounterpart;
@@ -30,6 +28,7 @@ use c975L\CrowdfundingBundle\Management\CrowdfundingBlockOwnerResolver;
 use c975L\CrowdfundingBundle\Repository\CrowdfundingRepository;
 use c975L\CrowdfundingBundle\Service\CrowdfundingSocialContentSource;
 use c975L\CrowdfundingBundle\Service\CrowdfundingTranslator;
+use c975L\CrowdfundingBundle\Service\CrowdfundingTrash;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Controller\Management\Trait\SocialStatusCrudTrait;
 use c975L\UiBundle\Form\BlockType;
@@ -82,9 +81,6 @@ class CrowdfundingCrudController extends AbstractCrudController
 
     use SocialStatusCrudTrait;
 
-    // The path a campaign is served under, and what a "gone" Redirect is written from once one is deleted for good
-    private const string CROWDFUNDING_PATH = '/crowdfunding/';
-
     public const string RESTORE_CSRF_TOKEN = 'crowdfunding_restore';
 
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'crowdfunding_delete_permanently';
@@ -96,7 +92,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         private readonly AdminUrlGeneratorInterface $adminUrlGenerator,
         private readonly CsrfTokenManagerInterface $csrfTokenManager,
         private readonly RequestStack $requestStack,
-        private readonly RedirectRepository $redirectRepository,
+        private readonly CrowdfundingTrash $crowdfundingTrash,
         private readonly ContentLocaleScreen $contentLocaleScreen,
         private readonly CrowdfundingTranslator $crowdfundingTranslator,
         private readonly ?SocialContentStatusProviderInterface $socialStatuses = null,
@@ -619,7 +615,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         // From the bin, at the admin role like its row button - TrashBatchDeleteTrait checked it before the first row and says once what went, this holds EasyAdmin's single delete to the same bar
         if ($entityInstance->isDeleted()) {
             $this->denyAccessUnlessGranted((string) $this->configService->get('site-role-admin'));
-            $this->removeForGood($entityManager, $entityInstance);
+            $this->crowdfundingTrash->purge($entityManager, $entityInstance);
 
             return;
         }
@@ -643,7 +639,7 @@ class CrowdfundingCrudController extends AbstractCrudController
 
         // Built off the site's own address rather than the request, the back office being reached on a host of its own on some installs
         $image = $qrCodeGenerator->generate(
-            rtrim((string) $this->configService->get('site-url'), '/') . self::CROWDFUNDING_PATH . $crowdfunding->getSlug(),
+            rtrim((string) $this->configService->get('site-url'), '/') . CrowdfundingTrash::CROWDFUNDING_PATH . $crowdfunding->getSlug(),
             new QrCodeOptions(size: 250, margin: 10),
         );
 
@@ -676,20 +672,11 @@ class CrowdfundingCrudController extends AbstractCrudController
             return $this->redirect($this->trashIndexUrl());
         }
 
-        $this->removeForGood($entityManager, $crowdfunding);
+        $this->crowdfundingTrash->purge($entityManager, $crowdfunding);
 
         $this->addFlash('success', $this->translator->trans('flash.crowdfunding_deleted_permanently', [], 'crowdfunding'));
 
         return $this->redirect($this->trashIndexUrl());
-    }
-
-    // What removing a campaign for good takes, whether from its row button or from the batch action of the bin: its url left answering 410, the rows it holds going with it through their cascades - flushed on each row, TrashBatchDeleteTrait counting what is gone once the batch is through
-    private function removeForGood(EntityManagerInterface $entityManager, Crowdfunding $crowdfunding): void
-    {
-        $this->writeGoneRedirect($entityManager, $crowdfunding);
-
-        $entityManager->remove($crowdfunding);
-        $entityManager->flush();
     }
 
     // The campaign both trash actions run on: the role, the csrf token and the row itself, checked once for the two of them. Null is "go back to the recycle bin", where the row the action was clicked on is either still there or already gone
@@ -705,22 +692,6 @@ class CrowdfundingCrudController extends AbstractCrudController
 
         // The two actions belong to the recycle bin: a campaign that is not in it is not theirs to act on, whatever the url says
         return $crowdfunding instanceof Crowdfunding && $crowdfunding->isDeleted() ? $crowdfunding : null;
-    }
-
-    // The 410 the recycle bin served only lasts as long as the campaign can be restored, and the url would fall back to a plain 404 once the row is gone - a "gone" Redirect keeps answering 410 for good, which a search engine acts on far faster. Redirects pointing at that url are turned into "gone" rows too rather than left dangling, and a path an admin already covered deliberately is left alone, a target saying more than a dead end
-    private function writeGoneRedirect(EntityManagerInterface $entityManager, Crowdfunding $crowdfunding): void
-    {
-        $fromPath = self::CROWDFUNDING_PATH . $crowdfunding->getSlug();
-
-        foreach ($this->redirectRepository->findByToUrl($fromPath) as $redirect) {
-            $redirect->setGone(true)->setToUrl(null);
-        }
-
-        if (null === $this->redirectRepository->findOneByFromPath($fromPath)) {
-            $redirect = new Redirect();
-            $redirect->setFromPath($fromPath)->setGone(true);
-            $entityManager->persist($redirect);
-        }
     }
 
     public function configureCrud(Crud $crud): Crud

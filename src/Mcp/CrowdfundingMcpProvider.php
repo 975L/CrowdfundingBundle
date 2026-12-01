@@ -36,6 +36,8 @@ class CrowdfundingMcpProvider implements McpToolProviderInterface
         private readonly EntityManagerInterface $entityManager,
         private readonly ConfigServiceInterface $configService,
         private readonly Security $security,
+        private readonly CrowdfundingCampaignTools $campaignTools,
+        private readonly CrowdfundingPartTools $partTools,
     ) {
     }
 
@@ -48,7 +50,7 @@ class CrowdfundingMcpProvider implements McpToolProviderInterface
     // How the campaigns' tools go together
     public function getMcpInstructions(): string
     {
-        return 'Crowdfunding campaigns collect contributions against counterparts. Amounts are in cents. An agent reads the campaigns and writes their texts and those of their news; goals, prices, dates, visibility and the lottery stay a human\'s, on the back office. An edit of a campaign or a news already visible shows on the site at once.';
+        return 'Crowdfunding campaigns collect contributions against counterparts. Amounts are in cents. An editor\'s agent reads the campaigns, adds one hidden, writes their texts, author, the words of their news and counterparts; adding a news (which has no draft), goals, currency, dates, prices and stock of the counterparts, the lotteries, showing, hiding and the recycle bin are an administrator\'s. What a contributor paid for or a draw gave is never deleted. Pictures and videos are uploaded on the back office. An edit of a campaign or a news already visible shows on the site at once.';
     }
 
     // The tools of the campaigns, the writing ones flagged
@@ -58,6 +60,8 @@ class CrowdfundingMcpProvider implements McpToolProviderInterface
         yield new McpTool('crowdfunding_get', 'Campaign', 'A campaign: its texts, its goal and amount achieved in cents, its progress and days left, its counterparts and its news.', $this->get(...));
         yield new McpTool('crowdfunding_edit', 'Write a campaign', 'Changes only the title, description, author presentation or use of funds given of a campaign, at once on the site when it is visible.', $this->edit(...), true);
         yield new McpTool('crowdfunding_news_edit', 'Write a news', 'Changes only the title or content given of a campaign\'s news, at once on the site when it is visible.', $this->editNews(...), true);
+        yield from $this->campaignTools->getMcpTools();
+        yield from $this->partTools->getMcpTools();
     }
 
     // The campaigns whose title holds the words, every one without them, the trash left aside

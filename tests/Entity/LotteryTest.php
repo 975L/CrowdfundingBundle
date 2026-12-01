@@ -14,6 +14,7 @@ use c975L\CrowdfundingBundle\Entity\Lottery;
 use c975L\CrowdfundingBundle\Entity\LotteryPrize;
 use c975L\CrowdfundingBundle\Entity\LotteryTicket;
 use c975L\CrowdfundingBundle\Entity\LotteryVideo;
+use Doctrine\ORM\Mapping\OneToMany;
 use PHPUnit\Framework\TestCase;
 
 class LotteryTest extends TestCase
@@ -67,6 +68,14 @@ class LotteryTest extends TestCase
 
         $this->assertNull($prize->getLottery());
         $this->assertCount(0, $lottery->getPrizes());
+    }
+
+    // A prize taken off its lottery is deleted rather than written without one, which its column refuses
+    public function testARemovedPrizeIsDeleted(): void
+    {
+        $mapping = new \ReflectionProperty(Lottery::class, 'prizes')->getAttributes(OneToMany::class)[0]->newInstance();
+
+        $this->assertTrue($mapping->orphanRemoval);
     }
 
     public function testAddingATicketSetsTheBackReference(): void
