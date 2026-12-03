@@ -19,11 +19,13 @@
     align-items: center;
 }
 
+// A ticket is a slip of paper in either theme, so its ink is as fixed as its ground, else dark mode writes light text on it
 .ticket-number,
 .lottery-ticket {
     font-family: monospace;
     font-size: 20px;
     font-weight: bold;
+    color: #222;
     background: #f9f9f9;
     padding: 8px 12px;
     border-radius: 4px;

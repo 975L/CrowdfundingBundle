@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.14.1
+
+Lottery tickets readable in dark mode
+
+- Lottery tickets written in a fixed dark ink on their paper ground, readable in dark mode (03/12/2026)
+- Added `SECURITY.md`, vulnerabilities reported privately through GitHub (03/12/2026)
+- CI actions pinned by SHA, kept up to date by Dependabot (03/12/2026)
+
 ## v1.14.0
 
 MCP tools for every campaign screen, money and publishing to admins
