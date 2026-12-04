@@ -4,6 +4,7 @@
 [![Packagist Version](https://img.shields.io/packagist/v/c975l/crowdfunding-bundle)](https://packagist.org/packages/c975l/crowdfunding-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/c975l/crowdfunding-bundle)](https://packagist.org/packages/c975l/crowdfunding-bundle)
 [![Codacy Grade](https://app.codacy.com/project/badge/Grade/f668a77371744512a084e627fcb751bd)](https://app.codacy.com/gh/975L/CrowdfundingBundle/dashboard)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/975L/CrowdfundingBundle/badge)](https://scorecard.dev/viewer/?uri=github.com/975L/CrowdfundingBundle)
 
 <p align="center"><img src=".github/images/CrowdfundingBundle.svg" alt="CrowdfundingBundle"></p>
 
