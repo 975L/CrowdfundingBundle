@@ -345,6 +345,13 @@ today's date — and the basket messages laid beside them belong to whoever is r
 the same trouble twice over: their dates are printed in the visitor's own timezone and the draw button
 is an administrator's alone.
 
+### Sections other bundles add to a campaign
+
+A bundle or the site adds a section of its own to some campaigns and not others through UiBundle's
+`PageSectionProviderInterface`, page `crowdfunding`, the subject being the `Crowdfunding`. The page draws them in the
+column that is read: `after: 'presentation'` right after the presentation, anything else (no `after`, or a slot the
+page does not name) after the slider. The fragment receives `subject`, `section` and the section's variables.
+
 ### The listing kind
 
 `crowdfunding_campaigns` is the one kind of this bundle placed on an ordinary page rather than on a

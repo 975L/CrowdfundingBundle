@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.15.0
+
+Sections other bundles add to a campaign drawn on its page
+
+- Added slots on the campaign page drawing the sections UiBundle's page section providers add to a campaign (05/12/2026)
+- Rector and PHPStan no longer pinned, the CI installing Rector in its latest release again (05/12/2026)
+
 ## v1.14.5
 
 Quality tools updated

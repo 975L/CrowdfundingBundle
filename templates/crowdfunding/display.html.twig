@@ -46,6 +46,8 @@
             <div class="crowdfunding-main">
                 {# ":showUse", not "showUse": the plain attribute passes the string "false", which Twig reads as true, and the use of the funds was printed both here and on the band below #}
                 <twig:c975LCrowdfunding:Crowdfunding:Presentation crowdfunding="{{ crowdfunding }}" :showUse="false"/>
+                {# What a provider adds to this campaign right after its presentation (see UiBundle's PageSectionProviderInterface, page "crowdfunding") #}
+                {{ ui_page_sections('crowdfunding', crowdfunding, 'presentation') }}
 
                 {# What the campaign says around its counterparts - composed in the back office, nothing to add here when it has no block #}
                 <twig:c975LUi:Blocks:Blocks blocks="{{ crowdfunding.blocks }}"/>
@@ -53,6 +55,8 @@
                 {% if 'crowdfunding_slider' not in sheetKinds %}
                     <twig:c975LUi:Slider:Slider media="{{ crowdfunding.slides }}" id="slider" class="img-500" duration="3500" fallbackAlt="{{ crowdfunding.title }}"/>
                 {% endif %}
+                {# Last of the provider calls: what comes after nothing, or after a slot this page does not name #}
+                {{ ui_page_sections('crowdfunding', crowdfunding) }}
             </div>
 
             {# What the money pays for and who is asking for it, on one band under the story: the two answers a visitor weighs a tier against, read together rather than one at each end of the page. Inside the layout and not after it, so that on a phone it can be ordered between the story and the tiers - only siblings order against each other (see sass/_crowdfunding-blocks.scss) #}
