@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.16.0
+
+Counterpart of an image read only when asked for
+
+- [BC-Break] `CrowdfundingCounterpartMedia::$crowdfundingCounterpart` replaced by a lazy `crowdfundingCounterparts` collection, `getCrowdfundingCounterpart()` and `setCrowdfundingCounterpart()` unchanged (17/12/2026)
+
 ## v1.15.1
 
 EasyAdmin 5.11 required

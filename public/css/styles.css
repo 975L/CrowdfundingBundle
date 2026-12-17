@@ -689,7 +689,7 @@
   .crowdfunding-rail {
     grid-column: 2;
     /* Beside all three blocks of the story's column, not only the first: on row 1 alone the row grew to the rail's own height and the story ended under the slider with the page still running */
-    grid-row: 1/span 3;
+    grid-row: 1 / span 3;
     display: flex;
     flex-direction: column;
     gap: 16px;

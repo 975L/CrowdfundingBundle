@@ -1,5 +1,9 @@
 # Upgrade
 
+## v1.16.0
+
+**Counterpart of an image** (same SQL columns, no migration): the inverse side is now the lazy collection `CrowdfundingCounterpartMedia::$crowdfundingCounterparts`, read only when asked for. `getCrowdfundingCounterpart()` and `setCrowdfundingCounterpart()` keep their signature. A DQL query joining `m.crowdfundingCounterpart` joins `m.crowdfundingCounterparts` instead.
+
 ## v1.12.0
 
 **Entity dates are immutable** (same SQL columns, no migration): their getters return `\DateTimeImmutable`.

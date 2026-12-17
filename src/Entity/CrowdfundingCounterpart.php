@@ -92,7 +92,9 @@ class CrowdfundingCounterpart implements \Stringable
     #[ORM\OrderBy(['id' => \SortDirection::Ascending])]
     private Collection $contributorCounterparts;
 
-    #[ORM\OneToOne(inversedBy: 'crowdfundingCounterpart', cascade: ['persist', 'remove'])]
+    // Unique: a media belongs to one counterpart only, its inverse side being a lazy collection (see CrowdfundingCounterpartMedia::$crowdfundingCounterparts)
+    #[ORM\ManyToOne(inversedBy: 'crowdfundingCounterparts', cascade: ['persist', 'remove'])]
+    #[ORM\JoinColumn(unique: true)]
     private ?CrowdfundingCounterpartMedia $media = null;
 
     public function __toString(): string
