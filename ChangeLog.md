@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.17.1
+
+Licence header on every class
+
+- Licence header added to the classes missing it (18/12/2026)
+
 ## v1.17.0
 
 [BC-Break] Creation date of the lotteries required

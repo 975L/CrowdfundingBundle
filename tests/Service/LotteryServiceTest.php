@@ -251,15 +251,15 @@ class LotteryServiceTest extends TestCase
         ?LotteryTicketRepository $ticketRepository = null,
         ?MessageBusInterface $messageBus = null,
     ): LotteryService {
-        $bus = $messageBus ?? $this->createStub(MessageBusInterface::class);
         if (null === $messageBus) {
-            $bus->method('dispatch')->willReturnCallback(static fn (object $message): Envelope => new Envelope($message));
+            $messageBus = $this->createStub(MessageBusInterface::class);
+            $messageBus->method('dispatch')->willReturnCallback(static fn (object $message): Envelope => new Envelope($message));
         }
 
         return new LotteryService(
             $entityManager ?? $this->createStub(EntityManagerInterface::class),
             $ticketRepository ?? new LotteryTicketRepositoryFixture(),
-            $bus,
+            $messageBus,
         );
     }
 }

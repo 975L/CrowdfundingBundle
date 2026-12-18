@@ -169,7 +169,7 @@ class LotteryControllerTest extends TestCase
             $lotteryService ?? $this->createStub(LotteryServiceInterface::class),
             $configService,
             $this->createNegotiator(),
-            new CrowdfundingTranslatedLocales(self::createSiteLocales(), $this->createStub(CrowdfundingTranslator::class)),
+            new CrowdfundingTranslatedLocales(self::createSiteLocales()),
             $this->createStub(CrowdfundingTranslator::class),
         );
 
