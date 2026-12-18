@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.17.0
+
+[BC-Break] Creation date of the lotteries required
+
+- `creation` column of `Lottery`, `LotteryPrize` and `LotteryTicket` no longer nullable (18/12/2026) **Needs db update**
+- [BC-Break] `Lottery::setCreation()` and `LotteryPrize::setCreation()` no longer accept `null` (18/12/2026)
+
 ## v1.16.0
 
 Counterpart of an image read only when asked for

@@ -57,7 +57,7 @@ class Lottery
     #[ORM\OrderBy(['id' => \SortDirection::Ascending])]
     private Collection $videos;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
+    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
     private ?\DateTimeImmutable $creation = null;
 
     #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
@@ -206,9 +206,9 @@ class Lottery
         return $this->creation;
     }
 
-    public function setCreation(?\DateTimeInterface $creation): self
+    public function setCreation(\DateTimeInterface $creation): self
     {
-        $this->creation = null === $creation ? null : \DateTimeImmutable::createFromInterface($creation);
+        $this->creation = \DateTimeImmutable::createFromInterface($creation);
 
         return $this;
     }

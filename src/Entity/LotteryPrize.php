@@ -50,7 +50,7 @@ class LotteryPrize
     #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
     private ?\DateTimeImmutable $drawDate = null;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
+    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
     private ?\DateTimeImmutable $creation = null;
 
     #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
@@ -143,9 +143,9 @@ class LotteryPrize
         return $this->creation;
     }
 
-    public function setCreation(?\DateTimeInterface $creation): self
+    public function setCreation(\DateTimeInterface $creation): self
     {
-        $this->creation = null === $creation ? null : \DateTimeImmutable::createFromInterface($creation);
+        $this->creation = \DateTimeImmutable::createFromInterface($creation);
 
         return $this;
     }

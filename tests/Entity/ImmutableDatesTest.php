@@ -55,6 +55,18 @@ class ImmutableDatesTest extends TestCase
         }
     }
 
+    // Every record is dated when it is written, so no creation column accepts an empty date
+    public function testNoCreationDateIsNullable(): void
+    {
+        $creations = array_filter($this->dateColumns(), static fn (array $column): bool => 'creation' === $column[1]->getName());
+        $this->assertNotEmpty($creations);
+
+        foreach ($creations as [$class, $property]) {
+            $this->assertFalse($property->getAttributes(Column::class)[0]->newInstance()->nullable, $class->getShortName() . '::$creation');
+            $this->assertFalse($class->getMethod('setCreation')->getParameters()[0]->allowsNull(), $class->getShortName() . '::setCreation()');
+        }
+    }
+
     // A mutable date handed to a setter accepting any date is stored immutable, same instant
     public function testSettersStoreAMutableDateAsImmutable(): void
     {

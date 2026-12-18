@@ -1,5 +1,9 @@
 # Upgrade
 
+## v1.17.0
+
+**Creation date of the lotteries required** [BC-Break] [Needs db update]: `Lottery::setCreation()` and `LotteryPrize::setCreation()` take a `\DateTimeInterface`, no longer `null`. `creation` becomes `NOT NULL` on `crowdfunding_lottery`, `crowdfunding_lottery_prize` and `crowdfunding_lottery_ticket`. The bundle always wrote it; rows inserted by hand without one need a date before the migration: `UPDATE crowdfunding_lottery SET creation = COALESCE(modification, NOW()) WHERE creation IS NULL` (same for `crowdfunding_lottery_prize`; `NOW()` alone for `crowdfunding_lottery_ticket`, which has no `modification`).
+
 ## v1.16.0
 
 **Counterpart of an image** (same SQL columns, no migration): the inverse side is now the lazy collection `CrowdfundingCounterpartMedia::$crowdfundingCounterparts`, read only when asked for. `getCrowdfundingCounterpart()` and `setCrowdfundingCounterpart()` keep their signature. A DQL query joining `m.crowdfundingCounterpart` joins `m.crowdfundingCounterparts` instead.

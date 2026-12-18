@@ -42,7 +42,7 @@ class LotteryTicket implements \Stringable
     #[ORM\JoinColumn(nullable: false)]
     private ?CrowdfundingCounterpart $counterpart = null;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
+    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
     private ?\DateTimeImmutable $creation = null;
 
     public function __toString(): string
