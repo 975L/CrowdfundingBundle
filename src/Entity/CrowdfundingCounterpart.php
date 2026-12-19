@@ -10,8 +10,11 @@
 
 namespace c975L\CrowdfundingBundle\Entity;
 
-use c975L\CrowdfundingBundle\Entity\Traits\UserTrait;
 use c975L\CrowdfundingBundle\Repository\CrowdfundingCounterpartRepository;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -20,9 +23,11 @@ use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: CrowdfundingCounterpartRepository::class)]
 #[ORM\Table(name: 'crowdfunding_counterpart')]
-class CrowdfundingCounterpart implements \Stringable
+class CrowdfundingCounterpart implements \Stringable, TranslatedRowInterface
 {
     use UserTrait;
+    use CreationTrait;
+    use ModificationTrait;
 
     public function __construct()
     {
@@ -77,12 +82,6 @@ class CrowdfundingCounterpart implements \Stringable
 
     #[ORM\Column(type: 'smallint', options: ['default' => 0])]
     private int $lotteryTickets = 0;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     #[ORM\ManyToOne(targetEntity: Crowdfunding::class, inversedBy: 'counterparts')]
     #[ORM\JoinColumn(nullable: true)]
@@ -232,30 +231,6 @@ class CrowdfundingCounterpart implements \Stringable
     public function setLotteryTickets(int $lotteryTickets): self
     {
         $this->lotteryTickets = max(0, min(10, $lotteryTickets));
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }

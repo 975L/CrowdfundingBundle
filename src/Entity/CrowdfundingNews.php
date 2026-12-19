@@ -11,14 +11,20 @@
 namespace c975L\CrowdfundingBundle\Entity;
 
 use c975L\CrowdfundingBundle\Repository\CrowdfundingNewsRepository;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: CrowdfundingNewsRepository::class)]
 #[ORM\Table(name: 'crowdfunding_news')]
-class CrowdfundingNews implements \Stringable
+class CrowdfundingNews implements \Stringable, TranslatedRowInterface
 {
+    use CreationTrait;
+    use ModificationTrait;
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -35,12 +41,6 @@ class CrowdfundingNews implements \Stringable
 
     #[ORM\Column(type: Types::DATE_IMMUTABLE)]
     private ?\DateTimeImmutable $publishedDate = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     #[ORM\ManyToOne(targetEntity: Crowdfunding::class, inversedBy: 'news')]
     #[ORM\JoinColumn(nullable: true)]
@@ -93,30 +93,6 @@ class CrowdfundingNews implements \Stringable
     public function setPublishedDate(\DateTimeInterface $publishedDate): static
     {
         $this->publishedDate = \DateTimeImmutable::createFromInterface($publishedDate);
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }

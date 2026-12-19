@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.18.0
+
+Guided projects and shared code moved onto CoreBundle's bases
+
+- Moved the guided projects onto CoreBundle's `AbstractGuidedProjectProvider` (19/12/2026)
+- Moved the narration test onto CoreBundle's `NarrationCatalogueTestCase` (19/12/2026)
+- Moved the block forms onto CoreBundle's `AbstractBlockType` (19/12/2026)
+- Moved `CrowdfundingTranslator` onto CoreBundle's `AbstractRowTranslator` (19/12/2026)
+- Moved the creation and modification fields of the entities onto CoreBundle's traits (19/12/2026)
+- Removed `Entity\Traits\UserTrait`, replaced by CoreBundle's `Entity\Trait\UserTrait` [BC-Break] (19/12/2026)
+- Required `c975l/core-bundle` ^1.123 (19/12/2026)
+
 ## v1.17.2
 
 Tests in step with UiBundle's ProviderPass and PaymentBundle's actions

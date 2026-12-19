@@ -10,15 +10,16 @@
 
 namespace c975L\CrowdfundingBundle\Entity;
 
-use c975L\CrowdfundingBundle\Entity\Traits\UserTrait;
 use c975L\CrowdfundingBundle\Repository\LotteryPrizeRepository;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: LotteryPrizeRepository::class)]
 #[ORM\Table(name: 'crowdfunding_lottery_prize')]
-class LotteryPrize
+class LotteryPrize implements TranslatedRowInterface
 {
     use UserTrait;
 

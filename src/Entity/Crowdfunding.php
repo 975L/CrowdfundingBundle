@@ -10,13 +10,16 @@
 
 namespace c975L\CrowdfundingBundle\Entity;
 
-use c975L\CrowdfundingBundle\Entity\Traits\UserTrait;
 use c975L\CrowdfundingBundle\Repository\CrowdfundingRepository;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Contract\TrashableInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
 use c975L\UiBundle\Entity\Trait\TrashableTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -27,11 +30,13 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: CrowdfundingRepository::class)]
 #[ORM\Table(name: 'crowdfunding_crowdfunding')]
 #[UniqueEntity('slug')]
-class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringable
+class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     use TrashableTrait;
     use UserTrait;
+    use CreationTrait;
+    use ModificationTrait;
 
     private string $type = 'crowdfunding';
 
@@ -127,12 +132,6 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
     // A campaign is written before it is opened: hidden, it stays out of the listing, out of the sitemap and out of every basket, its page answering 404 in the meantime - an editor reads it through the preview action. The column defaults to false so campaigns already online stay online the day it is created, the property to true so a campaign written from now on starts hidden
     #[ORM\Column(options: ['default' => false])]
     private bool $hidden = true;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     public function __construct()
     {
@@ -574,30 +573,6 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
                 $lottery->setCrowdfunding(null);
             }
         }
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }

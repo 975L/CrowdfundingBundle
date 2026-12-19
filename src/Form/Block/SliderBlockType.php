@@ -10,14 +10,15 @@
 
 namespace c975L\CrowdfundingBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
-class SliderBlockType extends AbstractType
+class SliderBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'crowdfunding';
+
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -39,11 +40,5 @@ class SliderBlockType extends AbstractType
                 'placeholder' => false,
             ])
         ;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'crowdfunding']);
     }
 }

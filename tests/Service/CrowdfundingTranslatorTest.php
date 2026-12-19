@@ -16,6 +16,7 @@ use c975L\CrowdfundingBundle\Entity\CrowdfundingCounterpart;
 use c975L\CrowdfundingBundle\Entity\CrowdfundingNews;
 use c975L\CrowdfundingBundle\Entity\LotteryPrize;
 use c975L\CrowdfundingBundle\Service\CrowdfundingTranslator;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\ContentTranslator;
 use PHPUnit\Framework\TestCase;
 
@@ -72,6 +73,26 @@ class CrowdfundingTranslatorTest extends TestCase
         $this->assertSame(CrowdfundingTranslator::OWNER_COUNTERPART, $translator->owner(new CrowdfundingCounterpart()));
         $this->assertSame(CrowdfundingTranslator::OWNER_NEWS, $translator->owner(new CrowdfundingNews()));
         $this->assertSame(CrowdfundingTranslator::OWNER_PRIZE, $translator->owner(new LotteryPrize()));
+    }
+
+    // A row of another bundle is refused rather than filed under a prize's owner type
+    public function testARowOfAnotherBundleIsRefused(): void
+    {
+        $row = $this->createStub(TranslatedRowInterface::class);
+
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->translator()->owner($row);
+    }
+
+    // The same refusal for its fields, a prize's never being read on a row that is not one
+    public function testTheFieldsOfARowOfAnotherBundleAreRefused(): void
+    {
+        $row = $this->createStub(TranslatedRowInterface::class);
+
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->translator()->fields($row);
     }
 
     // A row never saved has no id: nothing to hang a translation on, and nothing to read

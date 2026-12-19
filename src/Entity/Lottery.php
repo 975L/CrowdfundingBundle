@@ -10,8 +10,8 @@
 
 namespace c975L\CrowdfundingBundle\Entity;
 
-use c975L\CrowdfundingBundle\Entity\Traits\UserTrait;
 use c975L\CrowdfundingBundle\Repository\LotteryRepository;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;

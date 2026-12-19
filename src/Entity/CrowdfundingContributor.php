@@ -13,9 +13,10 @@ namespace c975L\CrowdfundingBundle\Entity;
 use c975L\ConfigBundle\Attribute\ActivityLogUnnamed;
 use c975L\CrowdfundingBundle\Repository\CrowdfundingContributorRepository;
 use c975L\PaymentBundle\Entity\Basket;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
-use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
@@ -24,6 +25,9 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ActivityLogUnnamed]
 class CrowdfundingContributor implements \Stringable
 {
+    use CreationTrait;
+    use ModificationTrait;
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -45,12 +49,6 @@ class CrowdfundingContributor implements \Stringable
     #[ORM\Column(length: 5, nullable: true)]
     #[Assert\Length(max: 5)]
     private ?string $locale = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
 
     #[ORM\ManyToOne]
     #[ORM\JoinColumn(nullable: true)]
@@ -127,30 +125,6 @@ class CrowdfundingContributor implements \Stringable
     public function setLocale(?string $locale): static
     {
         $this->locale = $locale;
-
-        return $this;
-    }
-
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
 
         return $this;
     }

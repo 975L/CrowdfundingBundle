@@ -10,22 +10,23 @@
 
 namespace c975L\CrowdfundingBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\Block\HasAnchorFieldTrait;
 use c975L\UiBundle\Form\Block\HasBackgroundFieldTrait;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Service\BlockAnchorSlugger;
 use c975L\UiBundle\Validator\SafeUrl;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // The data sub-form of the "crowdfunding_campaigns" kind - the only kind of this bundle placed on an ordinary page rather than on a campaign's own, hence a head of its own: anchor, eyebrow, title, paragraph, link and colored flat, the very fields BookBundle's listings offer. The campaigns themselves are never stored here, they are read live at render time (see CrowdfundingBlockExtension)
-class CampaignsBlockType extends AbstractType
+class CampaignsBlockType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;
     use HasBackgroundFieldTrait;
+
+    protected const string TRANSLATION_DOMAIN = 'crowdfunding';
 
     public function __construct(
         private readonly BlockAnchorSlugger $anchorSlugger,
@@ -70,14 +71,5 @@ class CampaignsBlockType extends AbstractType
         ;
 
         $this->addBackgroundField($builder);
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'crowdfunding',
-        ]);
     }
 }
