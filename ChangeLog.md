@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.17.2
+
+Tests in step with UiBundle's ProviderPass and PaymentBundle's actions
+
+- Tests comments naming UiBundle's `ProviderPass`, which replaced its per-contract compiler passes (19/12/2026)
+- Guided project test reading the actions PaymentBundle now declares through its own helpers (19/12/2026)
+
 ## v1.17.1
 
 Licence header on every class

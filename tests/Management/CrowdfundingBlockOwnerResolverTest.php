@@ -48,7 +48,7 @@ class CrowdfundingBlockOwnerResolverTest extends TestCase
         $this->assertNull($this->createResolver($repository)->find('page', 7));
     }
 
-    // Found by BlockOwnerResolverPass through the contract, not by a tag written by hand
+    // Found by UiBundle's ProviderPass through the contract, not by a tag written by hand
     public function testItImplementsTheUiContract(): void
     {
         $this->assertInstanceOf(BlockOwnerResolverInterface::class, $this->createResolver());

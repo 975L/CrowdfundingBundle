@@ -79,7 +79,7 @@ class CrowdfundingEmailTemplateProviderTest extends TestCase
         $this->assertFileDoesNotExist(\dirname(__DIR__, 2) . '/templates/emails/layout.html.twig', 'The email shell is UiBundle\'s from now on, renderNamed() dressing the body already.');
     }
 
-    // Found by EmailTemplateProviderPass through the contract, not by a tag written by hand
+    // Found by UiBundle's ProviderPass through the contract, not by a tag written by hand
     public function testItImplementsTheUiContract(): void
     {
         $this->assertInstanceOf(EmailTemplateProviderInterface::class, $this->createProvider());

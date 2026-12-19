@@ -167,8 +167,8 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
                 continue;
             }
 
-            // Both ways of declaring one are read - Action::new() and the actions ContentLocaleScreen builds, which carry their name the very same way
-            $this->assertMatchesRegularExpression(sprintf("/(?:Action::new|->action)\\('%s'/", $action), $controller, sprintf('The screen declares no "%s" action any more', $action));
+            // Every way of declaring one is read - Action::new() and every helper named after an action (ContentLocaleScreen's action(), PaymentBundle's statusFilterAction() and sendAction()), which carry their name the very same way
+            $this->assertMatchesRegularExpression(sprintf("/(?:Action::new|->\\w*[aA]ction)\\('%s'/", $action), $controller, sprintf('The screen declares no "%s" action any more', $action));
         }
     }
 
