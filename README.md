@@ -16,8 +16,6 @@
 
 ▶ [Watch the film](https://youtu.be/XqVT1qZvD_M) · [CrowdfundingBundle's page](https://bundles.975l.com/en/pages/crowdfunding-bundle)
 
-> **BUNDLE UNDER DEVELOPMENT — USE AT YOUR OWN RISK**
-
 > **TL;DR** — CrowdfundingBundle runs crowdfunding campaigns on a c975L site: counterparts to choose from, contributors counted, news posted along the way, and a lottery when wanted. It rests on CoreBundle and on PaymentBundle, which takes the payments; no shop is needed. Install it with Composer, then follow the installation steps below.
 
 ## What you get
