@@ -44,7 +44,7 @@
             {% endif %}
         </span>
         <span class="crowdfunding-counterpart__price">
-            <strong>{{ (counterpart.price / 100)|format_currency(counterpart.currency, {fraction_digit: 0}) }}</strong>
+            <strong>{{ counterpart.price|payment_short_price(counterpart.currency) }}</strong>
             {% if counterpart.limitedQuantity %}
                 <span class="crowdfunding-counterpart__limited">{{ 'label.limited_quantity'|trans({}, 'crowdfunding') }} : {{ counterpart.limitedQuantity }}</span>
             {% endif %}

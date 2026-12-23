@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.18.2
+
+Counterpart prices no longer rounded
+
+- `Crowdfunding:Counterpart`: price written with its cents when it has some, through PaymentBundle's `payment_short_price` (23/12/2026)
+- Required `c975l/payment-bundle` ^6.39.5 (23/12/2026)
+
 ## v1.18.1
 
 Under development warning and Composer stability settings removed
