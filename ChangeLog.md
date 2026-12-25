@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.18.3
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v1.18.2
 
 Counterpart prices no longer rounded
