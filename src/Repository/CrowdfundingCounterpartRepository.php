@@ -41,7 +41,7 @@ class CrowdfundingCounterpartRepository extends ServiceEntityRepository
             ->getScalarResult();
     }
 
-    // Counts an order against the run, and says whether the run still held it: a single statement, for two payments at the same second both read the same count. A null cap is no run, and one at 0 a withdrawal this order was validated before
+    // Counts an order against the run in one statement, as concurrent payments read the same count; null cap means no run
     public function claimOrdered(CrowdfundingCounterpart $counterpart, int $quantity): bool
     {
         return 1 === (int) $this->getEntityManager()->getConnection()->executeStatement(

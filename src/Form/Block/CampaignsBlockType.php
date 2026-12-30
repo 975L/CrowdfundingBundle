@@ -20,7 +20,7 @@ use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// The data sub-form of the "crowdfunding_campaigns" kind - the only kind of this bundle placed on an ordinary page rather than on a campaign's own, hence a head of its own: anchor, eyebrow, title, paragraph, link and colored flat, the very fields BookBundle's listings offer. The campaigns themselves are never stored here, they are read live at render time (see CrowdfundingBlockExtension)
+// Data form of "crowdfunding_campaigns", the only kind for ordinary pages, hence its own head; campaigns are read live
 class CampaignsBlockType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;

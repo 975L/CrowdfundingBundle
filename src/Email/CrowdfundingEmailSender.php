@@ -14,7 +14,7 @@ use c975L\UiBundle\Service\EmailService;
 use Symfony\Contracts\Translation\LocaleAwareInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The one place a campaign email is written in the contributor's language rather than in whoever's language happens to be current: a lottery email goes out from a draw an admin clicked, and the contribution is the only thing that remembers what language it was made in
+// Writes the email in the contributor's language, taken from the contribution, not the current one
 class CrowdfundingEmailSender
 {
     public function __construct(
@@ -24,15 +24,8 @@ class CrowdfundingEmailSender
     ) {
     }
 
-    /**
-     * Sends one campaign email, and says whether it left.
-     *
-     * The whole build and send happens inside the language window on purpose: the subject and the fragments are
-     * translated as they are built, so nothing is left to be rendered later by a worker that would know nothing of
-     * this contributor.
-     *
-     * @param array<string, mixed> $context what the slots are rendered from
-     */
+    // Sends one email and reports success, building inside the language window so nothing is translated later by a worker
+    /** @param array<string, mixed> $context what the slots are rendered from */
     public function send(string $template, string $subjectKey, string $to, array $context = [], ?string $locale = null, string $subjectSuffix = ''): bool
     {
         $previous = $this->useLocale($locale);

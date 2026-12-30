@@ -43,14 +43,14 @@ class MenuProviderTest extends TestCase
         $this->assertSame('crowdfunding', $menus['crowdfunding']['translation_domain']);
     }
 
-    // The onboarding tour builds a step per menu entry: one without a description shows its label alone, and the sentence it wants is the screen's own welcome text rather than a string written for the tour (see MenuProviderInterface)
+    // Onboarding tour shows a menu entry's label alone without description, which is the screen's welcome text
     public function testTheCampaignEntryCarriesWhatTheOnboardingTourReadsAndSpeaks(): void
     {
         $entry = $this->menuProvider()->getMenus()['crowdfunding'];
 
         $this->assertSame('label.info_crowdfunding', $entry['description']);
         $this->assertSame('narration.crowdfundings', $entry['narration']);
-        // Named rather than left to the entry's own default, which is site-role-admin: the CRUD sits behind site-role-editor, and the screen would otherwise stay out of the menu of the very people who may reach it
+        // Role named since the default site-role-admin would hide the menu from site-role-editor users
         $this->assertSame('ROLE_EDITOR', $entry['role']);
     }
 

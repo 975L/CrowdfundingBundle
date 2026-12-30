@@ -38,7 +38,7 @@ class CrowdfundingController extends AbstractController
     ) {
     }
 
-    // INDEX - the same index, in another language: the writing language keeps "/crowdfunding" byte for byte, the others go through "/{_locale}/crowdfunding". The pattern holds the languages the site declares beside the one it is written in, and matches nothing while there are none (see ConfigBundle's c975LConfigBundle::declareLocalesPattern()), so a single-language site only ever answers on the second
+    // Index in another language: the writing language keeps "/crowdfunding", others use "/{_locale}/crowdfunding" when declared
     #[Route(
         '/{_locale}/crowdfunding',
         name: 'crowdfunding_index_localized',
@@ -59,7 +59,7 @@ class CrowdfundingController extends AbstractController
 
         $crowdfundings = $this->crowdfundingService->findAllSorted();
 
-        // The language being read laid over the titles, for this render and no longer: called here rather than on postLoad, the back office having to go on showing the text a row was written in (see CrowdfundingTranslator::apply)
+        // Translated titles applied for this render only, not on postLoad, so the back office keeps the written text
         $this->crowdfundingTranslator->apply($crowdfundings);
 
         return $this->negotiator->vary($request, $this->render(
@@ -94,7 +94,7 @@ class CrowdfundingController extends AbstractController
         // Kept on the request for the blocks of the page, which would otherwise read the campaign a second time (see CrowdfundingBlockExtension::getCampaign())
         $request->attributes->set('crowdfunding', $crowdfunding);
 
-        // A trashed campaign is gone rather than missing, and a search engine acts on a 410 far faster than on the 404 the same url would otherwise answer - for as long as the campaign can still be restored, a Redirect taking over once it is deleted for good (see CrowdfundingCrudController::deletePermanently())
+        // Trashed campaigns answer 410, faster for search engines than 404, until deleted for good and redirected
         if ($crowdfunding->isDeleted()) {
             throw new GoneHttpException();
         }
@@ -106,7 +106,7 @@ class CrowdfundingController extends AbstractController
 
         $locales = $this->translatedLocales->forCrowdfunding($crowdfunding);
 
-        // A localised url answers for every language the site declares (see CrowdfundingTranslatedLocales); the guard stays as the one place that would refuse one, and is said before the news form is handled - a POST to a url answering 404 has no business writing a row
+        // Guard kept as the one place refusing a language, placed before the news form so a 404 url writes nothing
         if (!$this->negotiator->isTranslated($request, $locales)) {
             throw $this->createNotFoundException();
         }

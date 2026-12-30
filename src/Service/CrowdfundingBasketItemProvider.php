@@ -153,7 +153,7 @@ class CrowdfundingBasketItemProvider implements RefundableBasketItemProviderInte
         return null;
     }
 
-    // Handed over to PaymentBundle, which keeps it on the basket and gives it back once the payment is confirmed - turned into a real Contributor only then. Nothing goes in the session: the payment provider confirms on a request of its own, carrying no session of this contributor
+    // Kept on the basket by PaymentBundle until payment confirmation, not in session as the provider's request has none
     public function onBasketValidated(Basket $basket, array $itemsOfThisKind, array $requestData): array
     {
         $counterpartsArray = [];
@@ -323,7 +323,7 @@ class CrowdfundingBasketItemProvider implements RefundableBasketItemProviderInte
         return '' === $value ? null : $value;
     }
 
-    // The database says whether the run still held this order, two payments at the same second both reading the same count. The customer has paid, so a refusal takes nothing back: the count goes past the run and stays true, which is what the dashboard reads (see CrowdfundingAlertProvider), and the shop is told. Dated so a run counted here still invalidates the pages showing it
+    // Database decides if the run held the order; an oversold paid order stays counted and the shop is told
     private function countOrdered(Basket $basket, CrowdfundingCounterpart $counterpart, int $quantity): void
     {
         if ($quantity <= 0) {

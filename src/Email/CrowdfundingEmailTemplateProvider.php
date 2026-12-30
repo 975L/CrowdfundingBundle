@@ -13,23 +13,10 @@ namespace c975L\CrowdfundingBundle\Email;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-/**
- * The three e-mails a campaign sends, as templates an admin composes rather than Twig files nobody but a developer
- * can touch. This bundle was the last of the ecosystem still building them from bodies of its own.
- *
- * Each is cut along the seam that matters: the sentences, which an admin rewrites, and the fragments the code
- * computes - the counterparts taken, the ticket numbers drawn, the prize won - which appear here as slot blocks
- * named after templates/emails/slots/ and hold whatever CrowdfundingEmailFactory rendered into them. A slot that
- * comes out empty renders nothing, so a contribution shipping nothing shows no gap where the address would be.
- *
- * Only the structure is written here. Every sentence is read from the translation catalogue, which is the one
- * place this bundle's default wording lives: what is seeded into a site's EmailTemplate row on the first
- * c975l:ui:email-templates:ensure, what EmailTemplateRenderer falls back on if that row is ever deleted, and what
- * a translator edits for a language the bundle does not ship yet.
- */
+// The three campaign emails as editable templates: sentences from translations, computed fragments as slots, empty ones hidden
 class CrowdfundingEmailTemplateProvider implements EmailTemplateProviderInterface
 {
-    // The languages this bundle ships a catalogue for. Listed rather than read from kernel.enabled_locales: the translator answers every locale, falling back on the default one, so iterating the site's languages would seed a Spanish row holding French sentences
+    // Shipped languages are listed, not from kernel.enabled_locales, else fallback would seed rows in the wrong language
     private const array LOCALES = ['fr', 'en', 'es'];
 
     public function __construct(

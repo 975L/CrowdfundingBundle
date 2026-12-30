@@ -18,7 +18,7 @@ services:
         tags:
             - { name: 'ui.script', priority: 100 }
 
-    # The one kind of this bundle placed on an ordinary page rather than on a campaign's own: it lists the campaigns a visitor may read, live from the repository (see CrowdfundingBlockExtension), with no "contexts" hence offered everywhere - and never cached, for the reason the counterparts are not, each card printing the days left against today where no event fires the day a campaign starts or ends
+    # Campaign list kind for ordinary pages, offered everywhere and never cached as cards show days left
     crowdfunding.block.campaigns:
         class: stdClass
         tags:
@@ -34,7 +34,7 @@ services:
               pickable: true
               cacheable: false
 
-    # The three kinds composing a campaign page: each reads the campaign of the route it is rendered on (see CrowdfundingBlockExtension) and stores only how to show it, "contexts" keeping the sections out of a flex column where a full-width grid of tiers has no room
+    # Three campaign page kinds reading the route's campaign, "contexts" keeping them out of flex columns
     crowdfunding.block.slider:
         class: stdClass
         tags:
@@ -63,7 +63,7 @@ services:
               translatable: 'title'
               template: '@c975LCrowdfunding/blocks/Counterparts.html.twig'
               pickable: true
-              # Never cached, as ShopBundle's "shop_search" is not: each tier draws its own button against today's date, and no event fires the day a campaign ends, so an entry that never expires would keep offering to contribute to a campaign that closed - and the basket messages laid beside the tiers belong to whoever is reading, not to everybody
+              # Never cached: buttons depend on today's date and basket messages belong to the reader
               cacheable: false
               contexts: 'crowdfunding'
 
@@ -80,6 +80,6 @@ services:
               translatable: 'title, intro'
               template: '@c975LCrowdfunding/blocks/Lottery.html.twig'
               pickable: true
-              # Never cached either: the draws print their dates in the visitor's own timezone (see Lottery.html.twig, app.session.get('user_timezone')) and offer the draw button to an administrator alone, where an entry is shared by everyone reading the page
+              # Never cached: draw dates use the visitor's timezone and the draw button is admin only
               cacheable: false
               contexts: 'crowdfunding'

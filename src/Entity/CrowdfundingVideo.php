@@ -33,7 +33,7 @@ class CrowdfundingVideo extends Media implements VichMediaNamableInterface
     // A bare YouTube id, what the field held when YouTube was its only platform: read as that video's address, so a campaign saved then keeps playing
     private const string LEGACY_YOUTUBE_ID = '/^[A-Za-z0-9_-]{11}$/';
 
-    // The address of the video on any platform UiBundle's VideoPlatform declares (YouTube, Vimeo, Dailymotion, TikTok), framed through its privacy-respecting embed (see Video.html.twig). Its column keeps the name it had when YouTube was the only one, so no site migrates anything
+    // Video address on any VideoPlatform (privacy embed); column keeps its old name to avoid migration
     #[ORM\Column(name: 'youtube_url', length: 255, nullable: true)]
     #[SafeUrl]
     #[Assert\Length(max: 255)]
@@ -70,7 +70,7 @@ class CrowdfundingVideo extends Media implements VichMediaNamableInterface
         return $this;
     }
 
-    // The privacy-respecting embed of the platform the address belongs to, null for one VideoPlatform does not declare - a row saved before the address was checked is never framed on the strength of being stored
+    // Privacy embed of the known platform, null otherwise, as a stored address alone is never framed
     public function getVideoEmbedUrl(): ?string
     {
         return VideoPlatform::resolve($this->getVideoUrl())?->embedUrl();

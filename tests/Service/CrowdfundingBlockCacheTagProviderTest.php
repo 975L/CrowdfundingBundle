@@ -17,7 +17,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Yaml\Yaml;
 
-// The three kinds resolve their campaign live at render time, which no Block event ever signals a change of: the slider carries a tag of its own, the two reading a date or a visitor are not cached at all
+// Live campaign kinds get no Block event, so the slider has its own tag and the two others are uncached
 class CrowdfundingBlockCacheTagProviderTest extends TestCase
 {
     // The one kind of this bundle whose render is cached: a resolver for anything else would be a kind config/services.yaml declares "cacheable: false", where the tag would never be read

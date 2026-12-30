@@ -33,7 +33,7 @@ class MessagePayloadTest extends TestCase
         $this->assertSame($id, $message->{$getter}());
     }
 
-    // Declared an int rather than a nullable one: a row not yet flushed has no id, and the message is where that has to be refused - dispatched before the flush, the tickets announcement carried a null through the whole payment confirmation
+    // int, not nullable, so unflushed rows are refused before dispatch rather than carrying null through payment
     #[DataProvider('messages')]
     public function testEachMessageRefusesToBeBuiltWithoutAnId(object $message, string $getter, int $id): void
     {

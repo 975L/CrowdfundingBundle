@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\CrowdfundingBundle\Entity\Crowdfunding;
 use c975L\CrowdfundingBundle\Entity\Lottery;
 
-// Which languages each screen of this bundle really says something in - the one thing every localised url here is gated on (see LocalizedRouteNegotiator). The whole answer lives here rather than in two controllers, so translating the campaigns is a change to this file and to nothing else
+// The one place gating which languages each screen is translated in (LocalizedRouteNegotiator)
 class CrowdfundingTranslatedLocales
 {
     public function __construct(private readonly SiteLocales $siteLocales)
@@ -28,7 +28,7 @@ class CrowdfundingTranslatedLocales
         return $this->siteLocales->all();
     }
 
-    // A campaign page answers in every language the site declares, translated or not: "/en" is the language the site is read in, not a claim about the row - that one is CrowdfundingTranslator::translatedLocales(), the one an "hreflang" group may name
+    // Campaign pages answer every declared language; translatedLocales() is what "hreflang" may name
     /** @return list<string> */
     public function forCrowdfunding(Crowdfunding $crowdfunding): array
     {

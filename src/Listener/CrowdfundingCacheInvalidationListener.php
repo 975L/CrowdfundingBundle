@@ -20,7 +20,7 @@ use Doctrine\ORM\Event\PostUpdateEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Drops the cached renders of this bundle's blocks whenever what they read changes - the campaign itself and its medias, which is all "crowdfunding_slider" draws and the only kind of this bundle whose render is cached (the two others are "cacheable: false", see config/services.yaml). A tier or a contribution is left out on purpose: no cache entry holds either. The writes are only noted, the tag dropped once the flush is over: dropped before the commit, a concurrent request would cache the old state again
+// Drops block cache tags after flush when campaign or medias change, as earlier would recache old state
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::preRemove)]

@@ -1,18 +1,25 @@
+/*
+ * (c) 2026: 975L <contact@975l.com>
+ * (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+ *
+ * This source file is subject to the MIT license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 import { startStimulusApp } from '@symfony/stimulus-bundle';
 
-// Front-end controllers, used on public pages. Loaded as its own <script type="module"> tag (see importmap.php), joining the one Stimulus application of the page rather than starting a second - see UiBundle's controllers.js
+// Public page controllers, loaded in their own module tag, joining the page's one Stimulus app
 globalThis.c975lStimulusApp ??= startStimulusApp();
 const app = globalThis.c975lStimulusApp;
 
-// Dynamic import() so AssetMapper marks these lazy: an importmap entry, but no <link rel="modulepreload">
-// Keys are the Stimulus identifiers as registered, matching what the templates write in data-controller
+// Dynamic import() keeps these lazy, without modulepreload; keys are the Stimulus identifiers used in data-controller
 const LAZY_CONTROLLERS = {
     lottery: () => import('./js/lottery.js'),
 };
 
 const registered = new Set();
 
-// Registers only the lazy controllers this document actually contains - the layout loads this barrel site-wide, while the draw wheel lives on the lottery page alone. Stimulus connects a controller as soon as it is registered, so a late registration still picks up elements already in the DOM
+// Registers only lazy controllers present in the document, late registration still finding elements
 function registerPresentControllers() {
     for (const [identifier, load] of Object.entries(LAZY_CONTROLLERS)) {
         if (registered.has(identifier) || !document.querySelector(`[data-controller~="${identifier}"]`)) {
@@ -26,5 +33,5 @@ function registerPresentControllers() {
 
 registerPresentControllers();
 
-// Turbo swaps the <body> without re-running this module, so a page reached by navigation would otherwise never get its own lazy controllers - a lottery reached from a campaign page would simply never answer the draw button
+// Turbo swaps <body> without rerunning this module, so navigated pages would miss lazy controllers
 document.addEventListener('turbo:load', registerPresentControllers);

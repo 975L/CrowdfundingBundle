@@ -12,12 +12,12 @@ namespace c975L\CrowdfundingBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// Guards assets/controllers.js, the front-end Stimulus barrel - the repository has no browser to load it in, so a barrel starting no app is silent here and leaves the draw wheel dead in a consuming app, which is exactly what it did until 07/09/2026
+// Guards assets/controllers.js, as a barrel starting no app is silent and once broke the draw wheel
 class ControllersRegistrationTest extends TestCase
 {
     private const string BARREL = 'assets/controllers.js';
 
-    // The barrel joins the one application of the page rather than starting a second: startStimulusApp() also registers whatever controllers.json enables, so a page loading several of these barrels built "live" once per barrel
+    // Barrel joins the page's one Stimulus app, as startStimulusApp() again would build "live" per barrel
     public function testTheBarrelJoinsTheSharedStimulusApp(): void
     {
         $barrel = $this->read();

@@ -132,7 +132,7 @@ class CrowdfundingRepository extends ServiceEntityRepository
         ;
     }
 
-    // Adds what a contribution brought to the campaign in one statement, two of them settling at the same second both reading the same total - the cached renders showing it dropped, no flush of the campaign following
+    // Adds contribution amounts atomically for concurrent settlements and drops cached renders
     public function addAchieved(Crowdfunding $crowdfunding, int $amount): void
     {
         $this->getEntityManager()->getConnection()->executeStatement(

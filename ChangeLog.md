@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.18.5
+
+Lottery drawn by one request at a time
+
+- Lottery: draw made under a lock, two simultaneous requests giving a single winner (30/12/2026)
+- MCP: quantity of a counterpart checked as in the back office (30/12/2026)
+- MCP: decimal price, quantity or number of tickets refused instead of cut down (30/12/2026)
+- Back office: titles escaped in the messages shown after an action (30/12/2026)
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+
 ## v1.18.4
 
 CI no longer failing on an outage of Codacy

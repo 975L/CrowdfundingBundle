@@ -126,7 +126,7 @@ class CrowdfundingCrudController extends AbstractCrudController
     {
         $crowdfunding = $this->getContext()?->getEntity()->getInstance();
 
-        // The very same edit screen, opened on another language: what that language says of the campaign itself. A goal, a currency, a set of dates and a slug are the same in every language and are written on the screen the campaign was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, with campaign texts only; goal, currency, dates and slug stay on the writing screen
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale && $crowdfunding instanceof Crowdfunding) {
             return $this->translationFields($crowdfunding, $contentLocale);
@@ -219,7 +219,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         ];
     }
 
-    // Trashed campaigns are hidden by definition (see deleteEntity() and Crowdfunding::setIsDeleted()), so the column would hold "yes" for every row of that view - taken off rather than left there saying nothing
+    // Column removed from the trash view, where it would read "yes" on every row
     private function hiddenField(): BooleanField
     {
         $hiddenField = BooleanField::new('hidden')
@@ -248,7 +248,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         ];
     }
 
-    // The campaign's chronicle, named rather than inlined like the media above: a follow-up is written from the campaign page by its author, and only corrected or removed here - the page's form adds one and nothing else
+    // Campaign chronicle, named since follow-ups are added from the campaign page and only edited or removed here
     /** @return list<FieldInterface> */
     private function newsFields(): array
     {
@@ -264,7 +264,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         ];
     }
 
-    // The fieldset a campaign's own files are laid on, named rather than inlined: a field per use rather than one collection asking what a file is for, the field it is dropped on being what says so (see Crowdfunding::addCover(), addHero() and addSlide()) - the cover the catalogue shows, the image the page opens on, then the slider's plates
+    // Campaign files fieldset, one field per use: cover (catalogue), hero (page top) and slides
     /** @return list<FieldInterface> */
     private function mediaFields(mixed $crowdfunding): array
     {
@@ -307,14 +307,14 @@ class CrowdfundingCrudController extends AbstractCrudController
         ];
     }
 
-    // Is the opening image's slot still free? Read on the row as it stands in database: the "Add" link comes back on saving a removal, not on the click of the trash - laying another file on the existing row stays the gesture replacing an image
+    // Whether the opening image slot is free, read from the database so "Add" returns after a removal is saved
     /** @param Collection<int, mixed>|null $medias */
     private static function isEmpty(?Collection $medias): bool
     {
         return null === $medias || $medias->isEmpty();
     }
 
-    // The block editor, the one field carrying enough of its own configuration to read better named than inlined - its row_attr is UiBundle's, which is what the move buttons of a block read their target from
+    // Block editor field, named for its configuration, its row_attr being what block move buttons target
     private function blocksField(mixed $crowdfunding): CollectionField
     {
         return CollectionField::new('blocks')
@@ -424,10 +424,10 @@ class CrowdfundingCrudController extends AbstractCrudController
         return EasyAdminActionHelper::trashBatchDelete($this->grantActions($actions, $role), $this->isTrash(), $this->adminUrlGenerator);
     }
 
-    // Every screen and every button of the campaigns behind the same role, named rather than left at the end of the chain above - a campaign is written and opened by whoever writes the site, which is the bar every other c975L CRUD sets on its own index
+    // All campaign screens and actions share one role, that of whoever writes the site
     private function grantActions(Actions $actions, string $role): Actions
     {
-        // Deleting a campaign only moves it to the recycle bin, which an editor may do - pulling one back out or removing it for good is the bar restore()/deletePermanently() state themselves, and a button leading to its own 403 is a button not to draw
+        // Editors may trash but not restore or delete for good, so buttons leading to 403 are not drawn
         $adminRole = $this->configService->get('site-role-admin');
 
         return $actions
@@ -470,7 +470,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         return $action->createAsGlobalAction();
     }
 
-    // Opens the first language screen straight from the list, the way ShopBundle's products and SiteBundle's pages are translated - the tabs above a campaign already opened are the only other way in, and a translation screen nobody finds translates nothing
+    // Opens the first language screen from the list, else translation screens would be hard to find
     private function translateAction(): Action
     {
         return $this->contentLocaleScreen
@@ -516,7 +516,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         ;
     }
 
-    // Puts back what a contributor already paid for, before the save turns its removal into a DELETE - the campaign's collections carry "orphanRemoval" (see Crowdfunding), which the form's own delete buttons then reach
+    // Restores paid-for items before save turns their removal into a DELETE via "orphanRemoval"
     #[\Override]
     public function updateEntity(EntityManagerInterface $entityManager, mixed $entityInstance): void
     {
@@ -569,9 +569,15 @@ class CrowdfundingCrudController extends AbstractCrudController
             }
         }
 
-        // Said once for all of them rather than one message per row, and named so the editor knows which of the tiers came back
+        $this->flashKept('flash.counterparts_kept_subscribed', '%counterparts%', $kept);
+    }
+
+    // Said once for all of them rather than one message per row, and named so the editor knows which came back, their words escaped since EasyAdmin prints a flash raw
+    /** @param list<string> $kept */
+    private function flashKept(string $message, string $placeholder, array $kept): void
+    {
         if ([] !== $kept) {
-            $this->addFlash('danger', $this->translator->trans('flash.counterparts_kept_subscribed', ['%counterparts%' => implode(', ', $kept)], 'crowdfunding'));
+            $this->addFlash('danger', $this->translator->trans($message, [$placeholder => htmlspecialchars(implode(', ', $kept))], 'crowdfunding'));
         }
     }
 
@@ -586,18 +592,16 @@ class CrowdfundingCrudController extends AbstractCrudController
             }
         }
 
-        if ([] !== $kept) {
-            $this->addFlash('danger', $this->translator->trans('flash.lotteries_kept_drawn', ['%lotteries%' => implode(', ', $kept)], 'crowdfunding'));
-        }
+        $this->flashKept('flash.lotteries_kept_drawn', '%lotteries%', $kept);
     }
 
-    // What was taken off a collection since the form was loaded, read from its own snapshot - a removed entry is no longer in the collection, so there is nothing else to compare against, and one built outside the ORM carries no snapshot at all
+    // Entries removed since load are found through the collection snapshot, absent outside the ORM
     private function removedFrom(Collection $collection): array
     {
         return $collection instanceof PersistentCollection ? $collection->getDeleteDiff() : [];
     }
 
-    // Deleting a campaign only moves it to the recycle bin, with everything it holds: its url answers 410 from there, and it is restored or removed for good from that view alone. From the bin, the batch "Delete" removes it for good, TrashBatchDeleteTrait saying once for the whole selection what went
+    // Delete only trashes a campaign (410); from the bin, batch delete removes it for good
     #[\Override]
     public function deleteEntity(EntityManagerInterface $entityManager, mixed $entityInstance): void
     {
@@ -607,7 +611,7 @@ class CrowdfundingCrudController extends AbstractCrudController
             return;
         }
 
-        // Decided by the screen the delete came from, never by the row alone: a replayed "Move to the recycle bin" on a campaign already there, or a stale bin selection holding one restored meanwhile, is left alone
+        // Decided by the originating screen, so replayed trash actions or stale bin selections are left alone
         if ($entityInstance->isDeleted() !== $this->isTrash()) {
             return;
         }
@@ -679,7 +683,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         return $this->redirect($this->trashIndexUrl());
     }
 
-    // The campaign both trash actions run on: the role, the csrf token and the row itself, checked once for the two of them. Null is "go back to the recycle bin", where the row the action was clicked on is either still there or already gone
+    // Campaign, role and csrf checked once for both trash actions, null meaning return to the bin
     private function trashedCampaign(Request $request, CrowdfundingRepository $crowdfundingRepository, string $tokenId): ?Crowdfunding
     {
         $this->denyAccessUnlessGranted($this->configService->get('site-role-admin'));
@@ -721,7 +725,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         return $this->contentLocaleScreen->locale($this->crowdfundingTranslator->getTranslatableLocales());
     }
 
-    // What a language screen offers: the campaign's own texts, unmapped so nothing overwrites the text it was written in, then its tiers, follow-ups and prizes through the types they are always edited with (see CrowdfundingTranslator)
+    // Language screen: unmapped campaign texts, then tiers, follow-ups and prizes through their usual types
     /** @return list<FieldInterface> */
     private function translationFields(Crowdfunding $crowdfunding, string $locale): array
     {
@@ -767,7 +771,7 @@ class CrowdfundingCrudController extends AbstractCrudController
         };
     }
 
-    // One of the campaign's collections on its language screen: every row it already holds, through the type it is always edited with, and neither "+" nor bin - a tier taken away there would be taken away from every language at once
+    // A collection on the language screen with no add or remove, as removal would apply to all languages
     private function translationCollection(string $property, string $entryType, string $locale): CollectionField
     {
         return CollectionField::new($property)

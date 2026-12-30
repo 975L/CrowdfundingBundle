@@ -20,7 +20,7 @@ use Doctrine\ORM\Events;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\String\Slugger\SluggerInterface;
 
-// Names, dates and signs a counterpart when it is written and when an editor really changes it - a contribution counting its run (see CrowdfundingBasketItemProvider::countOrdered()) changing neither its author nor anything else
+// Stamps counterpart dates and author on real edits only, not when the run count changes
 #[AsEntityListener(event: Events::prePersist, method: 'prePersist', entity: CrowdfundingCounterpart::class)]
 #[AsEntityListener(event: Events::preUpdate, method: 'preUpdate', entity: CrowdfundingCounterpart::class)]
 class CrowdfundingCounterpartListener

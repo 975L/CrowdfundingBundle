@@ -1,5 +1,5 @@
 {# <twig:c975LCrowdfunding:Crowdfunding:Crowdfunding crowdfunding="{{ crowdfunding }}" [class=""] [level="h3"]/> #}
-{# A campaign as the listing shows it, read through crowdfunding_funding_state() so a card and the page it leads to never say two different things, drawn as a UiBundle card rather than a box of its own - and the domain is named again on every key written between its tags, a slot being compiled as an embedded template "trans_default_domain" does not reach (see tests/TranslationDomainTest.php) #}
+{# Listing card reads crowdfunding_funding_state() like the page; keys name their domain since slots ignore "trans_default_domain" #}
 {% trans_default_domain 'crowdfunding' %}
 
 {% set state = crowdfunding_funding_state(crowdfunding) %}
@@ -7,13 +7,13 @@
 {# The title's rank, set by the listing holding the card: <h3> under a titled section, <h2> straight under the page's <h1>. Matched, not interpolated: it writes a tag name #}
 {% set level = level|default('') in ['h2', 'h3', 'h4'] ? level : 'h3' %}
 
-{# The campaign's cover, the image standing for it wherever it is named but not opened. The opening image takes over for a campaign written before the two were told apart, which holds none - and the placeholder for one holding neither, not for one whose image is filed under another use. Passed as the plain path, Image:Link resolving it through asset() itself #}
+{# Cover image, else the opening image for old campaigns, else a placeholder only when neither exists #}
 {% set imageSrc = crowdfunding.covers|first ?: crowdfunding.heroes|first ?: "bundles/c975lcrowdfunding/images/no-product-image.webp" %}
 
-{# Both date columns are nullable and a null date prints as today: a campaign whose dates nobody typed yet says nothing above its state rather than a range that would be made up. Drawn inside the card and no longer beside the title, which takes the header's whole width #}
+{# Null dates print as today, so undated campaigns show no range; dates are drawn inside the card #}
 {% set dateRange = crowdfunding.beginDate and crowdfunding.endDate ? crowdfunding.beginDate|date('d/m/Y') ~ ' - ' ~ crowdfunding.endDate|date('d/m/Y') : '' %}
 
-{# The pencil UiBundle's overlay draws on any [data-block-edit-url] (see block-edit-overlay.js), pointing at the campaign's own screen. Spread rather than written as an attribute of the card: a component renders an empty prop as an attribute all the same, and every visitor would carry a marker leading nowhere. Answers null to anyone but an editor #}
+{# Edit pencil spread, not a card attribute, as empty props still render and visitors would get a dead marker #}
 {% set editUrl = crowdfunding_edit_url(crowdfunding, 'title') %}
 {% set editAttributes = editUrl ? {'data-block-edit-url': editUrl} : {} %}
 

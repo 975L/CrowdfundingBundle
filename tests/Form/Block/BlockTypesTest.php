@@ -87,7 +87,7 @@ class BlockTypesTest extends FormFieldsTestCase
         $this->assertSame(['duration', 'ratio'], $fields);
     }
 
-    // The one kind placed on an ordinary page, hence the only one carrying a head: the section it opens is written here rather than in a "text_section" laid above it, the two having to be moved, hidden and translated together
+    // The only kind on ordinary pages, hence with its own head, so heading and list move and translate together
     public function testTheCampaignsBlockCarriesItsOwnSectionHead(): void
     {
         $fields = array_keys($this->buildFields(new CampaignsBlockType(new BlockAnchorSlugger(new AsciiSlugger()))));

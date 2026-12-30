@@ -13,7 +13,7 @@ namespace c975L\CrowdfundingBundle\Listener\Traits;
 use c975L\ConfigBundle\Contract\UserInterface;
 use Doctrine\ORM\Event\PreUpdateEventArgs;
 
-// Who wrote a row and whether a flush really edited it, shared by the campaign's listeners - read on prePersist and preUpdate only, so a visitor's flush (a basket, a contribution) never touches a row it did not change
+// Author and real-edit detection shared by campaign listeners, only on prePersist and preUpdate
 trait UserTrait
 {
     // Names the signed-in account as the entity's author - $overwrite for an edit, otherwise only an entity holding none - a row written by no account (a command, a webhook) keeping the one it has

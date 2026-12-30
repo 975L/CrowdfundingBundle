@@ -13,10 +13,10 @@ namespace c975L\CrowdfundingBundle\Service;
 use c975L\ConfigBundle\Service\LocalizedUrlGenerator;
 use c975L\UiBundle\Contract\InternalLinkLocalizerInterface;
 
-// Rewrites this bundle's own links into the language the page around them is being read in - the counterpart of SiteBundle's PageLinkLocalizer, for the three screens it owns. Without it a visitor reading "/en/" is sent back into the writing language at the first click on a card pointing at the campaigns
+// Localizes this bundle's links, else a visitor on "/en/" returns to the writing language on first click
 class CrowdfundingLinkLocalizer implements InternalLinkLocalizerInterface
 {
-    // The three screens this bundle answers both bare and localised, listed rather than matched on the "/crowdfunding" prefix: a campaign's preview and the draw endpoint live under it with no localised route at all
+    // The three routes answered bare and localised, listed since preview and draw have no localised route
     private const array PATHS = [
         '#^/crowdfunding$#' => 'crowdfunding_index',
         '#^/crowdfunding/lottery/(?<identifier>[a-zA-Z0-9\-]{13})$#' => 'lottery_display',
@@ -49,7 +49,7 @@ class CrowdfundingLinkLocalizer implements InternalLinkLocalizerInterface
                 continue;
             }
 
-            // The named groups the pattern happens to hold, which is the slug, the draw's identifier or nothing at all - read off the match rather than listed beside it, so a route gaining a parameter needs its pattern changed and nothing else
+            // Route parameters read from the pattern's named groups, so a new one only changes the pattern
             $parameters = [];
             foreach ($matches as $name => $value) {
                 if (\is_string($name)) {

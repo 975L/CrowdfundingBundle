@@ -25,7 +25,7 @@ class CrowdfundingCounterpartMedia extends Media implements VichImageResizableIn
     #[Vich\UploadableField(mapping: 'block_media', fileNameProperty: 'name', size: 'size')]
     protected ?File $file = null;
 
-    // The counterpart this media belongs to: a collection holding one at most, the unique column of CrowdfundingCounterpart::$media seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every media hydrated - read through getCrowdfundingCounterpart()
+    // The media's counterpart, one at most by unique column, as an inverse one-to-one cannot be lazy
     /** @var Collection<int, CrowdfundingCounterpart> */
     #[ORM\OneToMany(targetEntity: CrowdfundingCounterpart::class, mappedBy: 'media', cascade: ['persist', 'remove'])]
     private Collection $crowdfundingCounterparts;

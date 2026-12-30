@@ -19,7 +19,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Says on the dashboard what two simultaneous payments can do to a limited run: a contributor paid for a counterpart the run no longer holds, and only the shop can decide what they are given instead (see CrowdfundingBasketItemProvider::countOrdered())
+// Dashboard alert when simultaneous payments oversold a limited run, for the shop to decide
 class CrowdfundingAlertProvider implements AlertProviderInterface
 {
     public function __construct(

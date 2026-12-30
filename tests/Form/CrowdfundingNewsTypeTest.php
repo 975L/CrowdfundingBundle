@@ -25,8 +25,7 @@ class CrowdfundingNewsTypeTest extends FormFieldsTestCase
         $this->assertSame(['title', 'content'], array_keys($fields));
     }
 
-    // Both fields name their domain themselves, the type declaring none of its own
-    // An emptied field reaches the entity's NotBlank as an empty text, never a null its setters refuse
+    // Both fields name their domain themselves, the type declaring none of its own. An emptied field reaches NotBlank as an empty text, never a null the setters refuse
     public function testBothFieldsSendAnEmptyTextWhenEmptied(): void
     {
         $fields = $this->buildFields(new CrowdfundingNewsType());
@@ -59,7 +58,7 @@ class CrowdfundingNewsTypeTest extends FormFieldsTestCase
         $this->assertSame(CrowdfundingNews::class, $resolver->resolve()['data_class']);
     }
 
-    // The type is entered from two places now - the campaign page through CrowdfundingFormFactory, and the campaign's edit form as the entry type of a CollectionField, which passes no option of its own. An option required here would have made the second throw the moment the form renders
+    // Type is used by CrowdfundingFormFactory and the CRUD CollectionField, which passes no option, so none is required
     public function testItBuildsWithNoOptionOfItsOwn(): void
     {
         $resolver = new OptionsResolver();

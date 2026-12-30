@@ -12,7 +12,7 @@ namespace c975L\CrowdfundingBundle\Tests;
 
 use PHPUnit\Framework\TestCase;
 
-// What a template writes between the tags of a component is compiled as an embedded template, rendered in the component's own context: a name the component declares as a prop wins over the one the calling template set. "Prize" lost the gold of its drawn ticket that way until 09/09/2026, its "class" reaching the slot as the card's empty one
+// Component tag content renders in the component context, where its props override caller variables
 class ComponentSlotTest extends TestCase
 {
     // Every UiBundle component declares a "class" prop, so the name is never the calling template's inside a slot

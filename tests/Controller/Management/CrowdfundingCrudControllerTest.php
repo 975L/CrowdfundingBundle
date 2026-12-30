@@ -166,7 +166,7 @@ class CrowdfundingCrudControllerTest extends TestCase
         }
     }
 
-    // Refused before the first row is touched by TrashBatchDeleteTrait, which reads the screen from the request the batch posts - rather than on the first trashed one, which would leave the selection half removed
+    // Refused before any row by TrashBatchDeleteTrait, so a selection is never half removed
     public function testAnEditorsBatchInTheBinIsRefusedBeforeAnyRow(): void
     {
         $request = new Request(['trash' => 1]);
@@ -425,6 +425,18 @@ class CrowdfundingCrudControllerTest extends TestCase
         $this->assertSame($crowdfunding, $drawn->getCrowdfunding());
     }
 
+    // What is kept is named in a flash EasyAdmin prints raw, so a title holding markup is escaped
+    public function testTheNamesKeptAreEscapedInTheirFlash(): void
+    {
+        $translator = $this->createStub(TranslatorInterface::class);
+        $translator->method('trans')->willReturnCallback(static fn (string $id, array $parameters = []): string => implode('', $parameters));
+        $controller = $this->createController(translator: $translator);
+
+        new \ReflectionMethod(CrowdfundingCrudController::class, 'flashKept')->invoke($controller, 'text.kept', '%items%', ['<b>item-1</b>']);
+
+        $this->assertSame(['&lt;b&gt;item-1&lt;/b&gt;'], $this->request->getSession()->getFlashBag()->peek('danger'));
+    }
+
     // A draw nobody bought a ticket on goes, which is what the editor asked for
     public function testALotteryWithoutATicketIsRemovedAsAsked(): void
     {
@@ -501,7 +513,7 @@ class CrowdfundingCrudControllerTest extends TestCase
         $this->assertSame('ROLE_EDITOR', $actions->getActionPermissions()['translate']);
     }
 
-    // A language screen offers what a language may change and nothing else: the campaign's three texts, holding what the translator prompts, then the collections carrying texts of their own - never a goal, a date or a slug
+    // Language screen offers only the three campaign texts and collections with texts, never goals, dates or slugs
     public function testTheLanguageScreenOffersTheTextsAlone(): void
     {
         $crowdfundingTranslator = $this->createStub(CrowdfundingTranslator::class);
@@ -549,6 +561,7 @@ class CrowdfundingCrudControllerTest extends TestCase
         ?ConfigServiceInterface $configService = null,
         ?ContentLocaleScreen $contentLocaleScreen = null,
         ?CrowdfundingTranslator $crowdfundingTranslator = null,
+        ?TranslatorInterface $translator = null,
     ): CrowdfundingCrudController {
         $this->request = $request ?? new Request();
         // A flash goes on the session, which a bare request does not carry
@@ -563,13 +576,14 @@ class CrowdfundingCrudControllerTest extends TestCase
             'configService' => $this->createStub(ConfigServiceInterface::class),
             'contentLocaleScreen' => $this->createStub(ContentLocaleScreen::class),
             'crowdfundingTranslator' => $this->createStub(CrowdfundingTranslator::class),
-            ...array_filter(compact('redirectRepository', 'configService', 'contentLocaleScreen', 'crowdfundingTranslator')),
+            'translator' => $this->createStub(TranslatorInterface::class),
+            ...array_filter(compact('redirectRepository', 'configService', 'contentLocaleScreen', 'crowdfundingTranslator', 'translator')),
         ];
 
         $controller = new CrowdfundingCrudController(
             $this->createStub(BlockMoveRowAttrBuilder::class),
             $collaborators['configService'],
-            $this->createStub(TranslatorInterface::class),
+            $collaborators['translator'],
             $this->createStub(AdminUrlGeneratorInterface::class),
             $this->createStub(CsrfTokenManagerInterface::class),
             $requestStack,
@@ -630,7 +644,7 @@ class CrowdfundingCrudControllerTest extends TestCase
         return $entityManager;
     }
 
-    // The shared social column (see UiBundle's SocialStatusCrudTrait), asked about as "crowdfunding" in this bundle's domain, highlighted by the publication parcours through its class, and left out of the trash where no post is waited for any more
+    // Shared social column (SocialStatusCrudTrait), highlighted by the publication parcours, omitted from trash
     public function testTheSocialColumnIsOnTheCampaignsOutsideTheTrash(): void
     {
         $fields = static function (array $query): array {

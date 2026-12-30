@@ -52,7 +52,7 @@ abstract class Media
         return self::MIME_TYPES[$extension] ?? 'application/octet-stream';
     }
 
-    // What UiBundle's own components read off any media they are handed - the slider, the image (see Slider.html.twig). This hierarchy holds none of these texts, so each answers for want of one rather than raising: a campaign's pictures are shown under a heading of their own, and are described by the campaign itself
+    // Methods UiBundle components read on media, answering empty since the campaign describes its pictures
     public function getAlt(): ?string
     {
         return null;
@@ -100,7 +100,7 @@ abstract class Media
         return false;
     }
 
-    // The dimensions the file itself has, read by UiBundle to reserve the image's room before it loads. This hierarchy stores none, so the components fall back on their own defaults rather than on a wrong number
+    // File dimensions are not stored, so UiBundle components fall back on their defaults
     public function getIntrinsicWidth(): ?int
     {
         return null;

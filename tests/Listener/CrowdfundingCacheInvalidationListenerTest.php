@@ -65,7 +65,7 @@ class CrowdfundingCacheInvalidationListenerTest extends TestCase
         ];
     }
 
-    // A row no cached render is drawn from leaves the cache alone, the listener being registered on every entity of the application - the tiers and the contributions are only ever printed by kinds declared "cacheable: false" and by the campaign page itself, neither of which has an entry to drop
+    // Unrelated or uncached rows (tiers, contributions) leave the cache alone despite the listener on all entities
     #[DataProvider('rowsNoCacheEntryHolds')]
     public function testARowNoCachedRenderReadsLeavesTheCacheAlone(object $entity): void
     {

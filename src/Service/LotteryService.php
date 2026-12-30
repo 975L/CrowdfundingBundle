@@ -16,6 +16,7 @@ use c975L\CrowdfundingBundle\Entity\Lottery;
 use c975L\CrowdfundingBundle\Entity\LotteryTicket;
 use c975L\CrowdfundingBundle\Message\LotteryWinningTicketMessage;
 use c975L\CrowdfundingBundle\Repository\LotteryTicketRepository;
+use Doctrine\DBAL\LockMode;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\Messenger\MessageBusInterface;
 use Symfony\Component\String\ByteString;
@@ -110,14 +111,43 @@ class LotteryService implements LotteryServiceInterface
             return null;
         }
 
-        // Already drawn: the winner is the one the prize holds, a second call never redraws it
-        $winningTicket = $prize->getWinningTicket();
-        if (null !== $winningTicket) {
-            return $winningTicket;
+        // One draw at a time per lottery, the prizes read again once it is ours: two requests at once would each name a winner, and mail both
+        $drawn = false;
+        $winningTicket = $this->entityManager->wrapInTransaction(function () use ($lottery, $prize, &$drawn): ?LotteryTicket {
+            $this->entityManager->refresh($lottery, LockMode::PESSIMISTIC_WRITE);
+            foreach ($lottery->getPrizes() as $lotteryPrize) {
+                $this->entityManager->refresh($lotteryPrize);
+            }
+
+            // Already drawn: the winner is the one the prize holds, a second call never redraws it
+            if (null !== $prize->getWinningTicket()) {
+                return $prize->getWinningTicket();
+            }
+
+            $ticket = $this->pickTicket($lottery);
+            if (null === $ticket) {
+                return null;
+            }
+
+            $prize->setWinningTicket($ticket);
+            $prize->setDrawDate(new \DateTimeImmutable());
+            $drawn = true;
+
+            return $ticket;
+        });
+
+        // Sends email to the winner, once the draw is written
+        if ($drawn) {
+            $this->messageBus->dispatch(new LotteryWinningTicketMessage($prize->getId()));
         }
 
-        // A ticket already holding one of this lottery's prizes is taken out of the draw here, rather than drawn and then redrawn until another comes up: once every ticket had won, that recursion never ended
-        // Compared by identity rather than by id: a prize and a ticket read in the same unit of work are the same instance, while two tickets not yet flushed both carry a null id and would match each other
+        return $winningTicket;
+    }
+
+    // A ticket of the lottery picked at random among those holding none of its prizes, null when none is left
+    private function pickTicket(Lottery $lottery): ?LotteryTicket
+    {
+        // Winning tickets are excluded up front, as redrawing never ended; compared by identity since unflushed ids are null
         $alreadyWon = [];
         foreach ($lottery->getPrizes() as $existingPrize) {
             if (null !== $existingPrize->getWinningTicket()) {
@@ -141,16 +171,6 @@ class LotteryService implements LotteryServiceInterface
         }
 
         // Selects a random ticket
-        $winningTicket = $tickets[array_rand($tickets)];
-
-        // Defines the winning ticket for the prize
-        $prize->setWinningTicket($winningTicket);
-        $prize->setDrawDate(new \DateTimeImmutable());
-        $this->entityManager->flush();
-
-        // Sends email to the winner
-        $this->messageBus->dispatch(new LotteryWinningTicketMessage($prize->getId()));
-
-        return $winningTicket;
+        return $tickets[array_rand($tickets)];
     }
 }

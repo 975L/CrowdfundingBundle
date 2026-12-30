@@ -17,7 +17,7 @@ use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Service\BlockFocusUrl;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 
-// Resolves, for UiBundle's front-end "Edit this block" hover button, the EasyAdmin edit URL of the campaign owning a given Block - the campaign page then behaves as a site page's blocks do in SiteBundle. Discovered on its interface alone, no tag needed (see UiBundle's BlockEditUrlProviderPass)
+// Resolves the back-office edit URL of a campaign Block for UiBundle's "Edit this block" button
 class CrowdfundingBlockEditUrlProvider implements BlockEditUrlProviderInterface
 {
     public function __construct(

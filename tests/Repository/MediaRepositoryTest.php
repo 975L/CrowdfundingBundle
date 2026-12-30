@@ -10,8 +10,6 @@
 
 namespace c975L\CrowdfundingBundle\Tests\Repository;
 
-use c975L\CrowdfundingBundle\Entity\Media;
-use c975L\CrowdfundingBundle\Repository\MediaRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\Query;
 use Doctrine\ORM\QueryBuilder;
@@ -56,48 +54,5 @@ class MediaRepositoryTest extends TestCase
         $repository->useEntityManager($entityManager);
 
         return $repository;
-    }
-}
-
-// The parent's constructor is never invoked, ServiceEntityRepository asking a ManagerRegistry for metadata this has no use for
-class MediaRepositoryDqlFixture extends MediaRepository
-{
-    public string $dql = '';
-
-    private ?QueryBuilder $queryBuilder = null;
-
-    private EntityManagerInterface $stubbedEntityManager;
-
-    public function __construct()
-    {
-    }
-
-    public function useEntityManager(EntityManagerInterface $entityManager): void
-    {
-        $this->stubbedEntityManager = $entityManager;
-    }
-
-    // The value bound to a named placeholder, read off the builder the last call used
-    public function parameter(string $name): mixed
-    {
-        return $this->queryBuilder?->getParameter($name)?->getValue();
-    }
-
-    #[\Override]
-    public function createQueryBuilder(string $alias, ?string $indexBy = null): QueryBuilder
-    {
-        $this->queryBuilder = new QueryBuilder($this->stubbedEntityManager)->select($alias)->from(Media::class, $alias, $indexBy);
-
-        return $this->queryBuilder;
-    }
-}
-
-// The only terminal call this repository makes, answering the empty result everything read here was assembled before
-class MediaQueryAnsweringNothing extends Query
-{
-    #[\Override]
-    public function getResult($hydrationMode = self::HYDRATE_OBJECT): array
-    {
-        return [];
     }
 }

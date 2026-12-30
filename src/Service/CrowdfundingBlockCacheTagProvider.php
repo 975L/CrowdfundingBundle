@@ -13,7 +13,7 @@ namespace c975L\CrowdfundingBundle\Service;
 use c975L\UiBundle\Contract\BlockCacheTagProviderInterface;
 use c975L\UiBundle\Entity\Block;
 
-// The slider is the one kind of this bundle whose render is cached, and it carries the campaign tag CrowdfundingBlockCacheInvalidator drops, no Block event signalling a change of the campaign its template resolves live. The two others are declared "cacheable: false" instead, the answer belonging to the kind rather than to the instance - see the comments on their own service definitions
+// Only the slider is cached, carrying the campaign tag; the others are "cacheable: false"
 class CrowdfundingBlockCacheTagProvider implements BlockCacheTagProviderInterface
 {
     public function getCacheTagResolvers(): array

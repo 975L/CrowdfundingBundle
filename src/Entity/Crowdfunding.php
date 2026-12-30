@@ -97,23 +97,22 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
     #[ORM\Column(nullable: true)]
     private ?int $position = null;
 
-    // The id breaks the tie, two rows being free to carry the same position an editor typed, and "orphanRemoval" is there for the reason $news carries it: the join column is nullable, so a media removed from the form only lost its campaign and stayed in the table with its file
+    // id breaks position ties; "orphanRemoval" since the nullable join column would leave removed media behind
     #[ORM\OneToMany(targetEntity: CrowdfundingMedia::class, mappedBy: 'crowdfunding', cascade: ['persist', 'remove'], orphanRemoval: true)]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     private Collection $medias;
 
-    // Cascaded like everything else the campaign holds: without it, deleting a funded campaign for good was refused by the database, its contributors still pointing at the row being deleted. Only the second, deliberate deletion ever reaches here - the recycle bin removes nothing
-    // EXTRA_LAZY: the count the pages print is a COUNT query, the list itself read only where it is shown
+    // Cascade lets a funded campaign be deleted for good; EXTRA_LAZY keeps the printed count a COUNT query
     #[ORM\OneToMany(targetEntity: CrowdfundingContributor::class, mappedBy: 'crowdfunding', cascade: ['remove'], fetch: 'EXTRA_LAZY')]
     #[ORM\OrderBy(['id' => \SortDirection::Ascending])]
     private Collection $contributors;
 
-    // "persist" and "orphanRemoval" for the back office, where a news is written and corrected on the campaign's own form: without the first a news added there is never written, and without the second a deleted one only loses its campaign - the join column being nullable - and stays in the table forever
+    // "persist" and "orphanRemoval" so back-office news are written and deleted ones do not linger
     #[ORM\OneToMany(targetEntity: CrowdfundingNews::class, mappedBy: 'crowdfunding', cascade: ['persist', 'remove'], orphanRemoval: true)]
     #[ORM\OrderBy(['publishedDate' => \SortDirection::Descending, 'id' => \SortDirection::Descending])]
     private Collection $news;
 
-    // "orphanRemoval" like the collections around it - a counterpart being the one of them a contributor points at, CrowdfundingCrudController::updateEntity() refuses beforehand to remove one that was already subscribed, which the database would otherwise answer with a foreign key error
+    // "orphanRemoval", with CrowdfundingCrudController::updateEntity() refusing removal of subscribed counterparts
     #[ORM\OneToMany(targetEntity: CrowdfundingCounterpart::class, mappedBy: 'crowdfunding', cascade: ['persist', 'remove'], orphanRemoval: true)]
     #[ORM\OrderBy(['price' => \SortDirection::Ascending, 'id' => \SortDirection::Ascending])]
     #[Assert\Valid]
@@ -129,7 +128,7 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
     #[Assert\Valid]
     private Collection $lotteries;
 
-    // A campaign is written before it is opened: hidden, it stays out of the listing, out of the sitemap and out of every basket, its page answering 404 in the meantime - an editor reads it through the preview action. The column defaults to false so campaigns already online stay online the day it is created, the property to true so a campaign written from now on starts hidden
+    // Hidden campaigns are absent from listing, sitemap and basket (404); column defaults false, property true
     #[ORM\Column(options: ['default' => false])]
     private bool $hidden = true;
 
@@ -174,7 +173,7 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
         return $this;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see CrowdfundingTranslator, the only thing that sets it)
+    // Translated text laid over the row's texts for rendering only, unmapped so it is never written back
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -378,7 +377,7 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
         return $this;
     }
 
-    // The campaign's cover: the image that stands for it wherever the campaign is named but not opened - the listing card and the link a visitor shares. Shown whole and never cropped, so a banner an author framed themselves stays framed that way, where the opening image is printed over by the title and read full-bleed
+    // Cover for listing cards and shares, shown whole and never cropped, unlike the full-bleed opening image
     /** @return Collection<int, CrowdfundingMedia> */
     public function getCovers(): Collection
     {
@@ -397,7 +396,7 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
         return $this->removeMedia($media);
     }
 
-    // The campaign's opening image, the one its page opens on, printed over by its name. Uploaded on a field of its own, which is what sets the kind: nothing here reads "the first media" any more, so a plate added at the top of the slider cannot become the opening by accident. A campaign holding no cover falls back on it (see components/Crowdfunding/Crowdfunding.html.twig), which is what campaigns written before the two were told apart still rely on
+    // Opening image on its own field, so slider plates cannot replace it; a campaign without cover falls back on it
     /** @return Collection<int, CrowdfundingMedia> */
     public function getHeroes(): Collection
     {
@@ -577,14 +576,14 @@ class Crowdfunding implements HasBlocksInterface, TrashableInterface, \Stringabl
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only CrowdfundingTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Applies translated texts for the current render only; only CrowdfundingTranslator calls it, on the front
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see CrowdfundingTranslator)
+    // The row's own text, whatever the language, offered for translation and telling untouched fields apart
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

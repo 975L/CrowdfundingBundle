@@ -2,7 +2,7 @@
 {% trans_default_domain 'crowdfunding' %}
 
 {# Defines specific variables #}
-{# The label leads the title only while the whole stays within what a search engine shows (ConfigBundle's ContentQualityAnalyzer::TITLE_MAX_LENGTH, 65): past that the campaign's own name is the one kept #}
+{# The label leads the title only within TITLE_MAX_LENGTH, else the campaign's name stands alone #}
 {% set labelledTitle = 'label.crowdfunding'|trans ~ ' : "' ~ crowdfunding.title ~ '"' %}
 {% set title = labelledTitle|length <= 65 ? labelledTitle : crowdfunding.title %}
 {# What a shared link is drawn with: the campaign's cover, the opening image for one written before the two were told apart, and nothing for a campaign holding neither #}
@@ -16,7 +16,7 @@
 {# The sections a block of this bundle can take over: placed on the campaign, the block is where the editor put it, and the hardcoded section below steps aside rather than showing it twice #}
 {% set sheetKinds = crowdfunding_block_sheet_kinds(crowdfunding.blocks) %}
 
-{# The campaign's name is printed over its opening image, so the layout's plain heading would say it a second time - unless an editor composed a banner of their own, which carries whatever level they set and leaves the page without a title of its own #}
+{# Name is printed on the opening image, so no layout heading, unless a custom banner leaves no page title #}
 {% set headingDisplayed = 'banner_title' in sheetKinds %}
 
 {% block content %}
@@ -30,9 +30,9 @@
             <twig:c975LCrowdfunding:Crowdfunding:Hero crowdfunding="{{ crowdfunding }}"/>
         {% endif %}
 
-        {# The whole campaign, in two columns from 1024px up: everything that is read on the left - the story, what the money pays for, the chronicle - and only what a contribution is decided on beside it, the funding and the tiers. The same split the crowdfunding platforms use, and what keeps the left column from ending under the slider with the rail still running #}
+        {# Two columns from 1024px: reading content left, funding and tiers beside, as crowdfunding platforms do #}
         <div class="crowdfunding-layout">
-            {# The rail: the funding, the tiers it is reached through, then the draw a contribution also enters - all three are what a visitor weighs a contribution against, so all three stay in sight while the story is read. Same place the shop puts a product's own buying column (see ShopBundle templates/product/display.html.twig) #}
+            {# Rail keeps funding, tiers and draw in sight while reading, like ShopBundle's buying column #}
             <div class="crowdfunding-rail">
                 <twig:c975LCrowdfunding:Crowdfunding:FundingBar crowdfunding="{{ crowdfunding }}"/>
                 {% if 'crowdfunding_lottery' not in sheetKinds %}
@@ -59,13 +59,13 @@
                 {{ ui_page_sections('crowdfunding', crowdfunding) }}
             </div>
 
-            {# What the money pays for and who is asking for it, on one band under the story: the two answers a visitor weighs a tier against, read together rather than one at each end of the page. Inside the layout and not after it, so that on a phone it can be ordered between the story and the tiers - only siblings order against each other (see sass/_crowdfunding-blocks.scss) #}
+            {# Use of funds and author on one band inside the layout, so phones can order it between story and tiers #}
             <div class="crowdfunding-support section--bg-muted">
                 <twig:c975LCrowdfunding:Crowdfunding:UseFor crowdfunding="{{ crowdfunding }}"/>
                 <twig:c975LCrowdfunding:Crowdfunding:Author name="{{ crowdfunding.authorName }}" presentation="{{ crowdfunding.authorPresentation }}" website="{{ crowdfunding.authorWebsite }}" editUrl="{{ crowdfunding_edit_url(crowdfunding, 'authorName') }}"/>
             </div>
 
-            {# The campaign's chronicle, after everything it is composed of: the news carry a form only a signed-in visitor sees, which no block can hold. In the story's column like everything else that is read rather than acted on - the rail beside it holds the funding and the tiers, and nothing else #}
+            {# Campaign chronicle last, its form being sign-in only and no block able to hold it, in the story column #}
             <div class="crowdfunding-chronicle">
                 <twig:c975LCrowdfunding:Crowdfunding:NewsCollection crowdfunding="{{ crowdfunding }}" newsCollection="{{ crowdfunding.news }}" form="{{ form }}"/>
                 <twig:c975LCrowdfunding:Crowdfunding:Contributors contributors="{{ crowdfunding.contributors }}"/>

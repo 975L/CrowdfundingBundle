@@ -22,7 +22,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\Form\FormEvents;
 use Symfony\Component\Form\FormTypeInterface;
 
-// The language screen of one row of a campaign's collections - a tier, a follow-up, a prize - shared by the three types editing them as UiBundle's FormTranslationBuilder is: the row's texts alone, unmapped, every row coming back since the screen neither adds nor removes one
+// Language screen of one collection row (tier, follow-up, prize): texts only, unmapped, none added or removed
 class CrowdfundingTranslationBuilder
 {
     public function __construct(

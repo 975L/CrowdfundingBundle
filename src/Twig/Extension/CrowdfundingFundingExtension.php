@@ -13,7 +13,7 @@ namespace c975L\CrowdfundingBundle\Twig\Extension;
 use c975L\CrowdfundingBundle\Entity\Crowdfunding;
 use Twig\Attribute\AsTwigFunction;
 
-// Reads a campaign's funding the way every part of its page needs it - the sticky bar at the top, the rail beside the story and the buttons on each tier all say the same state, so it is worked out once here rather than three times over in Twig
+// Computes funding state once for the sticky bar, rail and tier buttons
 class CrowdfundingFundingExtension
 {
     // Where a campaign stands right now: whether it has opened, whether it has closed, how far it got and how long it still has

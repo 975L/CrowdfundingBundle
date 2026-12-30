@@ -23,7 +23,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The files this bundle's own rows declare: the pictures of a campaign and of its counterparts. Everything the check does is in the parent (see UiBundle's AbstractDeclaredFilesHealthCheckProvider), this only names what to look for - a campaign is read by people deciding whether to pay, so a picture missing from the server is a tier nobody can see what they are joining
+// Names campaign and counterpart pictures for the parent health check, as a missing one hides a tier
 class CrowdfundingFilesHealthCheckProvider extends AbstractDeclaredFilesHealthCheckProvider
 {
     // Named here rather than restated as a literal wherever a row of this kind is picked out

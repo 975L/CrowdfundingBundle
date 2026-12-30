@@ -41,7 +41,7 @@ class MenuProvider implements MenuProviderInterface
                 'icon' => 'fas fa-money-bill',
                 // The very text the campaigns screen opens on (see crowdfunding_crud_index.html.twig), reused as-is for the onboarding tour rather than written again for it
                 'description' => 'label.info_crowdfunding',
-                // The bar CrowdfundingCrudController sets on its own index - named rather than left to the entry's own default, which is site-role-admin and would keep the screen out of the menu of the editors that may now reach it
+                // Index role named, as the default site-role-admin would hide the menu from editors
                 'role' => $this->configService->get('site-role-editor'),
             ],
         ];

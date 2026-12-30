@@ -53,7 +53,7 @@ class CrowdfundingControllerTest extends TestCase
         $this->assertSame('@c975LCrowdfunding/crowdfunding/index.html.twig', $response->getContent());
     }
 
-    // The two public pages carried an hour of max-age, which froze a contribution, a threshold reached and a news published for that whole hour. What they hold is cached by fragment by the blocks, which invalidates itself when the content changes
+    // Pages had an hour max-age freezing contributions and news; blocks now cache fragments that self-invalidate
     public function testTheIndexIsNotFrozenForAnHour(): void
     {
         $this->assertNull($this->createController()->index(new Request())->getMaxAge());
@@ -102,7 +102,7 @@ class CrowdfundingControllerTest extends TestCase
         $this->assertSame(200, $response->getStatusCode());
     }
 
-    // A published follow-up comes back to the url it was written from, the route being read off the request rather than named: an editor writing from "/en/crowdfunding/x" used to land back in the writing language the moment that url answered
+    // News return to the url they were written from, read from the request, so translated pages stay translated
     public function testAPublishedFollowUpComesBackToTheUrlItWasWrittenFrom(): void
     {
         $service = $this->createStub(CrowdfundingServiceInterface::class);

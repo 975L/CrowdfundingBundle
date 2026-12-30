@@ -14,9 +14,8 @@ use Symfony\Component\Form\FormInterface;
 
 interface CrowdfundingFormFactoryInterface
 {
+    // Builds one of the bundle's own forms by name, bound to the given entity.
     /**
-     * Builds one of the bundle's own forms by name, bound to the given entity.
-     *
      * @param string $name   the form's short name
      * @param mixed  $object the entity the form is bound to
      */

@@ -390,7 +390,7 @@ class CrowdfundingBasketItemProviderTest extends TestCase
         $this->assertSame([LotteryTicketsMessage::class, CrowdfundingContributionMessage::class], $dispatched);
     }
 
-    // A basket PaymentBundle hands over without the data onBasketValidated() built - an order placed before this hook existed - counts the run and the campaign, writes no contributor, and still thanks the buyer
+    // Baskets without onBasketValidated() data count run and campaign, write no contributor and still thank the buyer
     public function testOnBasketPaidWritesNoContributorWithoutCheckoutData(): void
     {
         $counterpart = $this->createCounterpart()->setOrderedQuantity(1);
@@ -579,8 +579,7 @@ class CrowdfundingBasketItemProviderTest extends TestCase
         $this->assertSame([], $this->returned);
     }
 
-    // Doctrine assigns the identifier at flush time, and nothing else here does: without it every contributor keeps the null the constructor left, which is exactly what the message refuses
-    // One counterpart paid for by a contributor, the database answering whether its run still held them
+    // Ids are assigned at flush, else contributors keep null which the message refuses; database says if the run held
     private function paidOnce(bool $claimAnswers): bool
     {
         $counterpart = $this->createCounterpart()->setPrice(2500);

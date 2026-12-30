@@ -51,7 +51,7 @@ class LinkableRouteProviderTest extends TestCase
         $this->assertSame('label.crowdfunding - Sauver les chats', $routes['crowdfunding.7']['picker_label']);
     }
 
-    // Read in another language a menu item is written in that language's url, which only holds where the target really answers - and both of these answer in every language the site declares (see CrowdfundingTranslatedLocales)
+    // Localised menu urls hold only where targets answer, as both do in every declared language
     public function testEachEntrySaysWhichLanguagesItAnswersIn(): void
     {
         $routes = $this->createProvider([$this->createCrowdfunding(7, 'sauver-les-chats', 'Sauver les chats')])->getLinkableRoutes();

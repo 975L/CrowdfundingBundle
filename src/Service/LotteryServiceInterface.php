@@ -26,9 +26,8 @@ interface LotteryServiceInterface
      */
     public function generateTicketNumber(): string;
 
+    // Draws the winning ticket for one of the lottery's prizes.
     /**
-     * Draws the winning ticket for one of the lottery's prizes.
-     *
      * @param mixed $prizeRank the rank of the prize being drawn, matched against LotteryPrize::getRank()
      *
      * @return LotteryTicket|null null when the lottery has no prize of that rank, or no ticket to draw from

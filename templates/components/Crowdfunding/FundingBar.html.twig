@@ -1,11 +1,11 @@
 {# <twig:c975LCrowdfunding:Crowdfunding:FundingBar crowdfunding="{{ crowdfunding }}"/> #}
-{# The campaign's funding, said once: the amounts, the gauge, the contributors, the time left and the ways to contribute. Rendered by the page rather than composed as a block - it stands outside the flow the blocks are laid in, as the desktop rail beside them, and a campaign whose editor forgot to place it would be a campaign nobody can fund #}
+{# Funding summary and contribute buttons, rendered by the page not as a block, so forgetting it cannot block funding #}
 {% trans_default_domain 'crowdfunding' %}
 {% props crowdfunding %}
 
 {% set state = crowdfunding_funding_state(crowdfunding) %}
 
-{# The pencil UiBundle's overlay draws on any [data-block-edit-url] (see block-edit-overlay.js), pointing at the very field the section is written in and answering null to anyone but an editor - carried by the wrapper rather than the card, a component rendering an empty prop as an attribute all the same #}
+{# Edit pencil on the wrapper, pointing at the section field, since a component renders even empty props as attributes #}
 {% set editUrl = crowdfunding_edit_url(crowdfunding, 'amountGoal') %}
 <aside id="funding" aria-label="{{ 'label.funding'|trans }}"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>
     {# A card and not a bare box: the rail names what it says - the campaign - the way the lottery card under it names the draw #}
@@ -21,7 +21,7 @@
             <twig:c975LUi:Progress:Bar progressPercent="{{ state.progressPercent }}" text="false"/>
             <twig:c975LCrowdfunding:Crowdfunding:ContributorsNumber contributorsLength="{{ crowdfunding.contributors|length }}"/>
 
-            {# The two dates the days below are counted against, said once beside the amounts they run for - out entirely where the campaign carries none, both columns being nullable and Twig's date filter turning a null into today #}
+            {# Both dates shown only if set, as nullable columns would print as today through Twig's date filter #}
             {% if crowdfunding.beginDate and crowdfunding.endDate %}
                 <p class="crowdfunding-funding__range">
                     <twig:c975LUi:Image:Icon src="bundles/c975lcrowdfunding/icons/calendar-check.svg" width="20" height="20"/>
@@ -41,14 +41,14 @@
                 </p>
             {% endif %}
 
-            {# A campaign that cannot be joined says so, it does not offer a button that refuses the click: a disabled control reads as something broken where there is nothing wrong - the tiers carry the same word where a visitor goes looking for it (see components/Crowdfunding/CounterParts.html.twig) #}
+            {# A closed campaign says so instead of showing a disabled button that looks broken (same word on tiers) #}
             {% if false == state.isStarted %}
                 {# The second line only where there is a date to name: "beginDate" is nullable and Twig's date filter turns a null into today (same guard as components/Crowdfunding/CounterParts.html.twig) #}
                 <p class="crowdfunding-funding__state">{{ 'label.crowdfunding_not_started'|trans({}, 'crowdfunding') }}{% if crowdfunding.beginDate %}<br>{{ 'label.come_back_on'|trans({}, 'crowdfunding')|capitalize }} {{ crowdfunding.beginDate|date('d/m/Y') }}{% endif %}</p>
             {% elseif state.isEnded %}
                 <p class="crowdfunding-funding__state">{{ 'label.crowdfunding_ended'|trans({}, 'crowdfunding') }}</p>
             {% else %}
-                {# The one way in and no price beside it, the tiers saying what they cost where they are joined, and the anchor reaches them wherever they are laid out - composed as a block or rendered by the page, both carry it #}
+                {# One contribute link with no price, anchored to the tiers whether composed as a block or rendered by the page #}
                 <twig:c975LUi:Button:Button label="{{ 'label.contribute'|trans({}, 'crowdfunding') }}" url="#counterparts"/>
             {% endif %}
         </div>

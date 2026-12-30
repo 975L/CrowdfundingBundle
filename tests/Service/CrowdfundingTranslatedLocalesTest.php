@@ -24,7 +24,7 @@ class CrowdfundingTranslatedLocalesTest extends TestCase
         $this->assertSame(['fr', 'en', 'es'], $this->locales()->forIndex());
     }
 
-    // A campaign page and its draw answer in every language the site declares: "/en" is the language the site is read in, not a claim about the row - a title still in French under an English interface is a page half translated, not another page
+    // Campaign and draw pages answer every declared language; a half-translated title is still the same page
     public function testACampaignPageAnswersInEveryLanguageTheSiteDeclares(): void
     {
         $this->assertSame(['fr', 'en', 'es'], $this->locales()->forCrowdfunding(new Crowdfunding()));

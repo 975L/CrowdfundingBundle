@@ -14,13 +14,7 @@ use c975L\ConfigBundle\Management\StatusProviderInterface;
 use c975L\CrowdfundingBundle\Repository\LotteryPrizeRepository;
 use Doctrine\ORM\QueryBuilder;
 
-/**
- * The two numbers a maintainer does something about the morning they read them, across every site at once.
- *
- * Deliberately not the count of campaigns, of counterparts or of contributors: a number nothing is done about is
- * read once, decides nothing and buries what matters (see ECOSYSTEM.md §20). A prize whose draw date has passed and
- * which holds no winner is somebody waiting; a campaign's own progress is on its page, where its author reads it.
- */
+// Only actionable numbers across sites: here, past-draw prizes without winner (ECOSYSTEM.md §20)
 class CrowdfundingStatusProvider implements StatusProviderInterface
 {
     public function __construct(

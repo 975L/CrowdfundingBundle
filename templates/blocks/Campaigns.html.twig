@@ -1,4 +1,4 @@
-{# Adapter for the dynamic Block system - the campaigns are resolved live (see CrowdfundingBlockExtension), the block only storing how many to show and the head it shows them under, and the cards are looped here rather than through components/Crowdfunding/Crowdfundings.html.twig, which writes the /crowdfunding page's own section and pencil that the Blocks wrapper already draws #}
+{# Block adapter: campaigns are resolved live, cards looped here to avoid the page's section and pencil the wrapper already draws #}
 {% set campaigns = crowdfunding_block_campaigns(max ?? null) %}
 {% if campaigns is not empty %}
     {# Matched, not interpolated: the value comes from stored block data and must not write any class name #}

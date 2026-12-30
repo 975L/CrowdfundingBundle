@@ -1,4 +1,4 @@
-{# "editUrl" is the presentation's own, narrowed to the videos field: the overlay hands the pencil to the innermost [data-block-edit-url] under the cursor, so a video leads to the videos and the text around it to the story #}
+{# "editUrl" narrowed to the videos field, the overlay choosing the innermost url so videos and story differ #}
 {% if videos is not empty %}
     <div{% if editUrl|default('') %} data-block-edit-url="{{ editUrl }}"{% endif %}>
         {% for video in videos %}

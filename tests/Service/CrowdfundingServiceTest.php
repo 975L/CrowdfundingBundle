@@ -27,7 +27,7 @@ class CrowdfundingServiceTest extends TestCase
         $this->assertInstanceOf(CrowdfundingServiceInterface::class, $this->createService());
     }
 
-    // A news is written from the campaign page by its author and reaches the database in one flush, its dates being CrowdfundingNewsListener's so one added from the back office is stamped too (see CrowdfundingNewsListenerTest)
+    // News posted on the campaign page are dated by CrowdfundingNewsListener, also covering back-office ones
     public function testAddNewsTiesTheNewsToItsCampaignAndSavesIt(): void
     {
         $crowdfunding = new Crowdfunding();

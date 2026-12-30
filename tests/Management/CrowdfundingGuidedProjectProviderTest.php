@@ -75,7 +75,7 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // A parcours offered below the bar of the screens it walks ends on a 403: the CRUD sits behind the editor's role (see CrowdfundingCrudController::configureActions), and only the recycle bin's own two actions and PaymentBundle's orders screen are stricter
+    // Parcours must match the screens' editor role; only bin actions and orders are stricter
     public function testEveryProjectCarriesTheRoleOfTheScreensItWalks(): void
     {
         foreach ($this->createProvider()->getGuidedProjects() as $project) {
@@ -111,7 +111,7 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // This bundle contributes a single CRUD, a campaign carrying its media, its counterparts, its lottery and its blocks on its own form: every parcours opens there and is told apart by the fieldset it walks to - but for the posting of the counterparts, done on PaymentBundle's orders, a contribution being a basket
+    // Single CRUD, so parcours are told apart by fieldset, except counterpart posting on PaymentBundle's orders
     public function testEveryProjectOpensOnTheCampaignsScreen(): void
     {
         $controllers = [];
@@ -144,7 +144,7 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // An action of this CRUD is highlighted by the "action-<name>" class EasyAdmin builds from its own name: renamed in configureActions() or taken off it, the step goes on showing its panel and outlines nothing
+    // Actions are highlighted by "action-<name>", so renaming one leaves the step outlining nothing
     public function testEveryActionHighlightedIsStillDeclared(): void
     {
         // PaymentBundle's orders screen read beside this bundle's own, the counterparts being posted from there
@@ -167,12 +167,12 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
                 continue;
             }
 
-            // Every way of declaring one is read - Action::new() and every helper named after an action (ContentLocaleScreen's action(), PaymentBundle's statusFilterAction() and sendAction()), which carry their name the very same way
+            // Reads every way of declaring an action, Action::new() and helpers such as ContentLocaleScreen's action()
             $this->assertMatchesRegularExpression(sprintf("/(?:Action::new|->\\w*[aA]ction)\\('%s'/", $action), $controller, sprintf('The screen declares no "%s" action any more', $action));
         }
     }
 
-    // A CollectionField prints no id, so its row carries a marker instead - one laid in a controller or a form type here, not in a template, and renamed there it would leave its step highlighting nothing while the panel goes on showing itself
+    // CollectionField rows carry a marker, so renaming it would leave the step highlighting nothing
     public function testEveryDataAttributeHighlightedIsStillDeclared(): void
     {
         $sources = file_get_contents(\dirname(__DIR__, 2) . '/src/Controller/Management/CrowdfundingCrudController.php');
@@ -227,7 +227,7 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // The filming itself is a procedure and not a parcours - it happens on the public page, outside any screen a step could highlight - so the two parcours touching the draw name it rather than trying to walk it
+    // Filming the draw is a procedure outside any highlightable screen, so parcours only name it
     public function testTheDrawIsHandedOverToTheProcedureThatCoversIt(): void
     {
         $slugs = array_column(json_decode((string) file_get_contents(\dirname(__DIR__, 2) . '/config/procedures.json'), true), 'slug');
@@ -238,7 +238,7 @@ class CrowdfundingGuidedProjectProviderTest extends TestCase
         $this->assertStringContainsString('Filmer et publier un tirage de loterie', $catalogue, 'The lottery parcours points at the procedure by its own title');
     }
 
-    // EasyAdmin folds every entry of a collection into a Bootstrap accordion item (see its crud/form_theme.html.twig): a field nested in one is in the page and invisible, and highlighting it outlines nothing anybody can see. Whichever parcours points inside an entry opens it first, on an earlier step
+    // Collection entries are folded accordions, so parcours open them first before highlighting inside
     public function testNoStepPointsInsideACollectionEntryBeforeOpeningIt(): void
     {
         // The class the fold is opened by, EasyAdmin's own: renamed at a version bump, both steps opening an entry would highlight nothing

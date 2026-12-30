@@ -620,7 +620,7 @@ The campaigns bring their tools to the site's MCP endpoint, `/api/mcp`, which c9
 | `crowdfunding_purge` | Admin: a campaign of the bin removed for good through `Service\CrowdfundingTrash`, shared with the campaign screen, its url answering 410 for good |
 | `crowdfunding_news_add` | Admin: a news added, a news having no draft (shown at once and postable to the networks), dated today or on the `day` given |
 | `crowdfunding_news_delete` | Admin: a news deleted |
-| `crowdfunding_counterpart_save` | A counterpart added (admin, its title, description and price required) or only the `fields` given changed: title, description, expectedDelivery for an editor; price, limitedQuantity, currency, requiresShipping, lotteryTickets for an administrator |
+| `crowdfunding_counterpart_save` | A counterpart added (admin, its title, description and price required) or only the `fields` given changed: title, description, expectedDelivery for an editor; price, limitedQuantity (`null` for no limit, `0` to withdraw it from sale), currency, requiresShipping, lotteryTickets for an administrator |
 | `crowdfunding_counterpart_delete` | Admin: a counterpart deleted, one a contributor paid for refused |
 | `crowdfunding_lottery_save` | Admin: a lottery added or its `identifier`, `drawDay`, `active` switch and `prizes` changed, the prizes refused once a ticket is drawn |
 | `crowdfunding_lottery_delete` | Admin: a lottery deleted, one holding tickets refused |

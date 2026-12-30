@@ -15,7 +15,7 @@ use Twig\Environment;
 use Twig\Loader\ArrayLoader;
 use Twig\TwigFilter;
 
-// A campaign page's title: the label then the campaign's name while the whole stays within 65 characters, the name alone past that. The lines setting it are taken out of the page and rendered on their own, the rest of the page asking for a whole kernel
+// Campaign title: label plus name within 65 characters, else name alone; lines are rendered in isolation
 class DisplayTitleLengthTest extends TestCase
 {
     private const string DISPLAY = __DIR__ . '/../../templates/crowdfunding/display.html.twig';

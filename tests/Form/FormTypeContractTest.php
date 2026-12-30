@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\Form\AbstractType;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// What every form type of this bundle has to hold, checked over the lot rather than restated in each of their own tests: a data_class naming an entity that exists, and labels resolved in this bundle's own catalogue
+// Checks all form types at once: data_class exists and labels resolve in the bundle catalogue
 class FormTypeContractTest extends TestCase
 {
     /** @return iterable<string, array{class-string<AbstractType>}> */

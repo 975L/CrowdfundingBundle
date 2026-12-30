@@ -23,7 +23,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The campaigns on the site's MCP endpoint, for an account that edits them on the back office: listed, read with their progress, their texts and their news written, money, dates, visibility and the lottery left to a human
+// Campaigns on MCP for back-office editors, with money, dates, visibility and lottery left to humans
 class CrowdfundingMcpProvider implements McpToolProviderInterface
 {
     // Campaigns a list gives at most

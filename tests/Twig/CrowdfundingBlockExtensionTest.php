@@ -67,7 +67,7 @@ class CrowdfundingBlockExtensionTest extends TestCase
         $this->assertNull($this->extension($repository, $stack)->getCampaign());
     }
 
-    // The preview is the campaign's own page, minus the block cache: the kinds of this bundle compose it there as they do on the public route, or an editor would read a page with every one of its blocks blank
+    // Preview is the campaign page without block cache, its kinds composing there as on the public route
     public function testTheCampaignIsAlsoReadOnThePreviewRoute(): void
     {
         $repository = $this->createMock(CrowdfundingRepository::class);

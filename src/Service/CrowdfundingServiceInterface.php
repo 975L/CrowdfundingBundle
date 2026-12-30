@@ -16,9 +16,8 @@ use Symfony\Component\Form\FormInterface;
 
 interface CrowdfundingServiceInterface
 {
+    // Builds one of the bundle's own forms by name, bound to the given entity.
     /**
-     * Builds one of the bundle's own forms by name, bound to the given entity.
-     *
      * @param string $name   the form's short name
      * @param mixed  $object the entity the form is bound to
      */
@@ -35,8 +34,6 @@ interface CrowdfundingServiceInterface
 
     public function findOneById(int $id): ?Crowdfunding;
 
-    /**
-     * Adds a news to a crowdfunding.
-     */
+    // Adds a news to a crowdfunding.
     public function addNews(Crowdfunding $crowdfunding, CrowdfundingNews $news): void;
 }

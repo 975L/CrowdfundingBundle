@@ -17,7 +17,7 @@ use c975L\UiBundle\Service\EmailService;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Translation\Translator;
 
-// A lottery email goes out from a draw an admin clicked, not from a request of the contributor's: the language it is written in has to be fetched from the contribution rather than from whoever is on the site
+// Lottery email language comes from the contribution, as the draw request is the admin's
 class CrowdfundingEmailSenderTest extends TestCase
 {
     public function testItBuildsTheEmailInTheContributorLanguage(): void

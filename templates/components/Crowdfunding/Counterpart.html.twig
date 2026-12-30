@@ -1,5 +1,5 @@
 {% trans_default_domain 'crowdfunding' %}
-{# One row per tier, only one open at a time: the shared "name" is HTML's own exclusive accordion, so the bundle ships no controller for it - the same row ShopBundle gives a product's items, and the highlighting and the low-stock badge are the counterparts block's own settings, defaulted here so a page rendering this row without a block keeps the row it would have had #}
+{# One row per tier with HTML exclusive accordion via "name", block settings defaulted so bare pages keep the same row #}
 {% set highlighted = highlighted|default(false) %}
 {% set lowStockThreshold = lowStockThreshold|default(0) %}
 
@@ -14,7 +14,7 @@
 {# Read from the same two keys PaymentBundle's Item:Type prints, and written as a span: what a summary accepts is phrasing content, where that component wraps its label in a paragraph #}
 {% set kind = counterpart.requiresShipping ? 'label.counterpart_with_shipping' : 'label.counterpart_without_shipping' %}
 
-{# Whether the row opens on a band or on its own title, said as a class rather than left to CSS to find out: ":has()" would have carried it, and a browser without it drops the very rule that keeps the text off the picture #}
+{# Whether the row opens on a band is a class, as browsers without ":has()" would drop the rule keeping text off the picture #}
 {% set hasPicture = counterpart.media != null and counterpart.media.name != null %}
 <details class="crowdfunding-counterpart{{ highlighted ? ' crowdfunding-counterpart--highlighted' : '' }}{{ hasPicture ? ' crowdfunding-counterpart--pictured' : '' }}" name="counterparts" id="{{ counterpart.slug }}"{% if open|default(false) %} open{% endif %}>
     <summary class="crowdfunding-counterpart__summary">

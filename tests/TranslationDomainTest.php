@@ -12,7 +12,7 @@ namespace c975L\CrowdfundingBundle\Tests;
 
 use PHPUnit\Framework\TestCase;
 
-// This bundle spoke the "shop" domain and shipped no catalog of its own until 07/09/2026, while requiring neither ShopBundle nor its catalog: a site running a campaign without the shop showed raw keys on every page. These tests keep it from coming back
+// Guards against the old "shop" domain without own catalogue, which showed raw keys without ShopBundle
 class TranslationDomainTest extends TestCase
 {
     private const array LOCALES = ['en', 'fr', 'es'];
@@ -36,7 +36,7 @@ class TranslationDomainTest extends TestCase
         }
     }
 
-    // What a template writes between the tags of a component is compiled as an embedded template, which "trans_default_domain" does not reach: a key named there without its domain prints raw, in either quote
+    // Component tag content is an embedded template ignoring "trans_default_domain", so keys need a domain
     public function testNoKeyBetweenComponentTagsReliesOnTheDefaultDomain(): void
     {
         foreach ($this->sourceFiles() as $file) {
@@ -141,7 +141,7 @@ class TranslationDomainTest extends TestCase
             $keys = array_merge($keys, $this->yamlKeys($contents));
         }
 
-        // The email chain names its keys as bare arguments - a subject key handed to the sender, a sentence handed to the template provider - which no trans() call spells out. Both directories only ever name this bundle's own catalogue
+        // E-mail keys are bare arguments no trans() call spells out, both directories naming only this bundle's catalogue
         if (str_contains($file, '/src/Email/') || str_contains($file, '/src/MessageHandler/')) {
             $keys = array_merge($keys, $this->emailKeys($contents));
         }
@@ -155,7 +155,7 @@ class TranslationDomainTest extends TestCase
             $keys = array_merge($keys, ['label.crowdfunding_social', 'label.crowdfunding_social_date_format', 'label.crowdfunding_social_reserved', 'label.crowdfunding_social_published']);
         }
 
-        // A form type resolving its own labels in the bundle's domain, and the menu and guided-project providers naming theirs the same way, carry no domain of their own; "narration" is left out, resolved in the "_narration" domain NarrationCatalogueTest holds
+        // Labels resolved in the class's domain carry none; "narration" uses "_narration" (NarrationCatalogueTest)
         if (preg_match("/(?:'translation_domain' =>|TRANSLATION_DOMAIN =) 'crowdfunding'/", $contents)) {
             $keys = array_merge($keys, $this->declaredLabelKeys($contents));
             $keys = array_merge($keys, $this->traitLabelKeys($contents));
@@ -189,7 +189,7 @@ class TranslationDomainTest extends TestCase
         return $keys;
     }
 
-    // The fields a form type opts into rather than writes: UiBundle's traits add them, and their labels are looked up in the domain the type itself names - so this bundle ships them without a single one of its own files spelling them out
+    // Fields added by UiBundle traits have labels looked up in the type's domain, with no file here naming them
     /** @return list<string> */
     private function traitLabelKeys(string $contents): array
     {
@@ -215,7 +215,7 @@ class TranslationDomainTest extends TestCase
         return $keys;
     }
 
-    // Twig: 'key'|trans({}, 'crowdfunding'), or without a domain in a file declaring the default one - the parentheses being optional, "'key'|trans" is how the emails named theirs and a regexp asking for them missed every one. Either quote, Twig taking both: "label.name" in Prize.html.twig was named nowhere this test could see it, and printed raw
+    // Matches Twig 'key'|trans with optional parentheses and either quote, as emails and Prize.html.twig used both
     /** @return list<string> */
     private function twigKeys(string $contents): array
     {
@@ -233,7 +233,7 @@ class TranslationDomainTest extends TestCase
         return $keys;
     }
 
-    // PHP: trans('key', [...], 'crowdfunding') and the t() the CRUD fields take, in either quote as in Twig above - the parameters are read as anything but a closing bracket, a key handed placeholders being named no differently from one handed none
+    // Matches PHP trans() and t() in either quote, parameters being anything but a closing bracket
     /** @return list<string> */
     private function phpKeys(string $contents): array
     {
@@ -241,7 +241,10 @@ class TranslationDomainTest extends TestCase
         // A violation an entity builds itself, its message translated in this domain
         preg_match_all("/buildViolation\\(\\s*'([a-zA-Z0-9_.]+)'\\s*\\)\\s*->setTranslationDomain\\(\\s*'crowdfunding'\\s*\\)/", $contents, $violations);
 
-        return [...$matches[1], ...$violations[1]];
+        // The rows the editor may not remove, named to the CRUD controller's own helper
+        preg_match_all("/->flashKept\\(\\s*'([a-zA-Z0-9_.]+)'/", $contents, $kept);
+
+        return [...$matches[1], ...$violations[1], ...$kept[1]];
     }
 
     // The subject prefix reads its own word in PaymentBundle's catalogue, the bundle that declares the "shop-name" key beside it
@@ -256,7 +259,7 @@ class TranslationDomainTest extends TestCase
         ));
     }
 
-    // The labels a form type or a provider declares as plain array values, resolved in the domain the class itself names - a ChoiceType naming its own the other way round, the key standing left of the value it stores
+    // Array value labels resolve in the class's domain, ChoiceType keys being on the left of stored values
     /** @return list<string> */
     private function declaredLabelKeys(string $contents): array
     {

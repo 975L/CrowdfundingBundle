@@ -13,7 +13,7 @@ namespace c975L\CrowdfundingBundle\Management;
 use c975L\ConfigBundle\Management\BackupPath;
 use c975L\ConfigBundle\Management\BackupPathProviderInterface;
 
-// Where the campaign and counterpart uploads land, the only content of this bundle a git clone and a database dump cannot bring back - ConfigBundle backs up nothing it was not declared, so a bundle staying silent here is a campaign backed up nowhere
+// Declares campaign uploads to ConfigBundle's backup, as git and database dumps cannot restore them
 class CrowdfundingBackupPathProvider implements BackupPathProviderInterface
 {
     // One root rather than four: "crowdfundings" and "counterparts" both sit under it (see each Media's getVichMediaPath), and the collector drops a path nested inside another already declared

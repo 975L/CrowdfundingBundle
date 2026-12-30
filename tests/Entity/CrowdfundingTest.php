@@ -179,7 +179,7 @@ class CrowdfundingTest extends TestCase
         $this->assertSame(125000, $crowdfunding->getAmountAchieved());
     }
 
-    // Without the cascade the database refused to delete a funded campaign at all, its contributors still pointing at the row being deleted - and the recycle bin, which removes nothing, is what keeps a campaign
+    // Cascade allows deleting a funded campaign; the recycle bin removes nothing, keeping it
     public function testTheContributionsAreCascadedWithTheCampaign(): void
     {
         $attribute = new \ReflectionProperty(Crowdfunding::class, 'contributors')

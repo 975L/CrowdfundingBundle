@@ -16,14 +16,10 @@ use c975L\UiBundle\Service\EmailTemplateRenderer;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Builds the EmailSendRequest the three campaign emails share - same envelope, same subject shape - so the sending itself is left to UiBundle's EmailService. Deliberately not an interface: it carries no extension point, unlike the EmailServiceInterface it replaces, the composing having moved to the back office
+// Shared EmailSendRequest builder for the three campaign emails, sent by UiBundle's EmailService, deliberately no interface
 class CrowdfundingEmailFactory
 {
-    /**
-     * The fragments a campaign email can hold, each rendered by a template of templates/emails/slots/ and each
-     * responsible for coming out empty when it has nothing to show - an EmailBlock naming an empty slot renders
-     * nothing at all, which is what keeps a contribution shipping nothing from printing a blank address.
-     */
+    // Campaign email fragments from templates/emails/slots/, each rendering empty when it has nothing to show
     private const array SLOTS = [
         'order_link',
         'counterparts',
@@ -40,13 +36,8 @@ class CrowdfundingEmailFactory
     ) {
     }
 
+    // Composes from the site's EmailTemplate row or CrowdfundingEmailTemplateProvider's wording, with no Twig body to keep in step
     /**
-     * Builds the request for one campaign email.
-     *
-     * Always composed from the EmailTemplate of that name: the site's own row when it has one, the wording
-     * CrowdfundingEmailTemplateProvider declares when it does not. This bundle ships no Twig body beside them any
-     * more - a second copy of the same sentences is a second copy to keep in step.
-     *
      * @param array<string, mixed> $context what the slots are rendered from
      *
      * @throws \LogicException when neither exists, which no installed CrowdfundingBundle can produce: the
@@ -75,10 +66,8 @@ class CrowdfundingEmailFactory
         );
     }
 
+    // Fragments for the slot blocks and scalars for the "{{ key }}" placeholders
     /**
-     * What the composed template is given: the fragments its slot blocks stand in for, and the scalars its
-     * "{{ key }}" placeholders resolve against.
-     *
      * @param array<string, mixed> $context
      *
      * @return array<string, scalar|array<string, mixed>>
@@ -103,7 +92,7 @@ class CrowdfundingEmailFactory
         return '' === $suffix ? $subject : $subject . ' - ' . $suffix;
     }
 
-    // A key left blank comes back as null rather than as an empty string, so UiBundle falls back on the site-wide "email-*" address instead of building a broken one - trimmed, a key holding a space alone being blank too
+    // Blank keys (even spaces) become null so UiBundle falls back on the site-wide "email-*" address
     private function config(string $key): ?string
     {
         return trim((string) $this->configService->get($key)) ?: null;

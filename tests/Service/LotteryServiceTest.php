@@ -19,6 +19,7 @@ use c975L\CrowdfundingBundle\Entity\LotteryTicket;
 use c975L\CrowdfundingBundle\Message\LotteryWinningTicketMessage;
 use c975L\CrowdfundingBundle\Repository\LotteryTicketRepository;
 use c975L\CrowdfundingBundle\Service\LotteryService;
+use Doctrine\DBAL\LockMode;
 use Doctrine\ORM\EntityManagerInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Messenger\Envelope;
@@ -159,6 +160,30 @@ class LotteryServiceTest extends TestCase
         $this->assertSame($winner, $this->createService(messageBus: $messageBus)->drawWinner($lottery, 1));
     }
 
+    // Another request drew the prize while this one waited for the lock: its winner is read back, never drawn over nor mailed again
+    public function testDrawWinnerKeepsTheWinnerDrawnWhileItWaited(): void
+    {
+        $lottery = $this->createLottery(prizeRanks: [1]);
+        $winner = $this->createTicket('AB-1234-CDE');
+
+        $locks = [];
+        $entityManager = $this->createStub(EntityManagerInterface::class);
+        $entityManager->method('wrapInTransaction')->willReturnCallback(static fn (callable $draw): mixed => $draw());
+        $entityManager->method('refresh')->willReturnCallback(static function (object $entity, ?LockMode $lockMode = null) use (&$locks, $winner): void {
+            $locks[] = [$entity::class, $lockMode];
+            if ($entity instanceof LotteryPrize) {
+                $entity->setWinningTicket($winner);
+            }
+        });
+        $messageBus = $this->createMock(MessageBusInterface::class);
+        $messageBus->expects($this->never())->method('dispatch');
+
+        $drawn = $this->createService($entityManager, new LotteryTicketRepositoryFixture(tickets: [$this->createTicket('FG-5678-HJK')]), $messageBus)->drawWinner($lottery, 1);
+
+        $this->assertSame($winner, $drawn);
+        $this->assertSame([[Lottery::class, LockMode::PESSIMISTIC_WRITE], [LotteryPrize::class, LockMode::NONE]], $locks);
+    }
+
     public function testDrawWinnerHoldsTheDrawnTicketOnThePrizeAndDatesIt(): void
     {
         $lottery = $this->createLottery(prizeRanks: [1]);
@@ -218,11 +243,8 @@ class LotteryServiceTest extends TestCase
         return new LotteryTicket()->setNumber($number);
     }
 
-    /**
-     * A prize being drawn has been through the database, and its id is what the winner's email is asked for - assigned here as Doctrine would, the setter having none.
-     *
-     * @param list<int> $prizeRanks
-     */
+    // A prize being drawn has been through the database, and its id is what the winner's email is asked for - assigned here as Doctrine would, the setter having none.
+    /** @param list<int> $prizeRanks */
     private function createLottery(array $prizeRanks = []): Lottery
     {
         $lottery = new Lottery();
@@ -256,39 +278,15 @@ class LotteryServiceTest extends TestCase
             $messageBus->method('dispatch')->willReturnCallback(static fn (object $message): Envelope => new Envelope($message));
         }
 
+        if (null === $entityManager) {
+            $entityManager = $this->createStub(EntityManagerInterface::class);
+            $entityManager->method('wrapInTransaction')->willReturnCallback(static fn (callable $draw): mixed => $draw());
+        }
+
         return new LotteryService(
-            $entityManager ?? $this->createStub(EntityManagerInterface::class),
+            $entityManager,
             $ticketRepository ?? new LotteryTicketRepositoryFixture(),
             $messageBus,
         );
-    }
-}
-
-// findOneBy() and findBy() are resolved by Doctrine's own EntityRepository internals, which need a real EntityManager - overridden here instead, parent constructor never invoked, as GalleryBundle does for its own repositories
-class LotteryTicketRepositoryFixture extends LotteryTicketRepository
-{
-    public int $lookups = 0;
-
-    /** @param list<LotteryTicket> $tickets */
-    public function __construct(
-        private readonly array $tickets = [],
-        private readonly int $refusals = 0,
-    ) {
-    }
-
-    // Answers "this number is taken" for the first $refusals lookups, so the retry loop is exercised without a database
-    #[\Override]
-    public function findOneBy(array $criteria, ?array $orderBy = null): ?object
-    {
-        ++$this->lookups;
-
-        return $this->lookups <= $this->refusals ? new LotteryTicket() : null;
-    }
-
-    /** @return list<LotteryTicket> */
-    #[\Override]
-    public function findBy(array $criteria, ?array $orderBy = null, ?int $limit = null, ?int $offset = null): array
-    {
-        return $this->tickets;
     }
 }

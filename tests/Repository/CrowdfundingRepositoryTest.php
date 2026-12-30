@@ -10,14 +10,12 @@
 
 namespace c975L\CrowdfundingBundle\Tests\Repository;
 
-use c975L\CrowdfundingBundle\Entity\Crowdfunding;
-use c975L\CrowdfundingBundle\Repository\CrowdfundingRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\Query;
 use Doctrine\ORM\QueryBuilder;
 use PHPUnit\Framework\TestCase;
 
-// The three methods are read for the joins they carry rather than for the rows they bring back: each page they serve draws the campaign's medias, counterparts, news and contributors, and a join dropped here turns one page into one query per collection and per campaign
+// The three methods are tested for their joins, as a dropped one causes a query per collection and campaign
 class CrowdfundingRepositoryTest extends TestCase
 {
     // The index draws every campaign with its cover, in the order the admin arranged
@@ -128,60 +126,5 @@ class CrowdfundingRepositoryTest extends TestCase
         $repository->useEntityManager($entityManager);
 
         return $repository;
-    }
-}
-
-// The parent's constructor is never invoked, ServiceEntityRepository asking a ManagerRegistry for metadata this has no use for
-class CrowdfundingRepositoryDqlFixture extends CrowdfundingRepository
-{
-    public string $dql = '';
-
-    private ?QueryBuilder $queryBuilder = null;
-
-    private EntityManagerInterface $stubbedEntityManager;
-
-    public function __construct()
-    {
-    }
-
-    public function useEntityManager(EntityManagerInterface $entityManager): void
-    {
-        $this->stubbedEntityManager = $entityManager;
-    }
-
-    // The value bound to a named placeholder, read off the builder the last call used
-    public function parameter(string $name): mixed
-    {
-        return $this->queryBuilder?->getParameter($name)?->getValue();
-    }
-
-    #[\Override]
-    public function createQueryBuilder(string $alias, ?string $indexBy = null): QueryBuilder
-    {
-        $this->queryBuilder = new QueryBuilder($this->stubbedEntityManager)->select($alias)->from(Crowdfunding::class, $alias, $indexBy);
-
-        return $this->queryBuilder;
-    }
-}
-
-// Every terminal call answers an empty result: everything this test reads has already been assembled by the time the query is run
-class QueryAnsweringNothing extends Query
-{
-    #[\Override]
-    public function getResult($hydrationMode = self::HYDRATE_OBJECT): array
-    {
-        return [];
-    }
-
-    #[\Override]
-    public function getSingleColumnResult(): array
-    {
-        return [];
-    }
-
-    #[\Override]
-    public function getOneOrNullResult($hydrationMode = null): mixed
-    {
-        return null;
     }
 }

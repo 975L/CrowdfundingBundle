@@ -52,7 +52,7 @@ class LotteryController extends AbstractController
     )]
     public function display(Lottery $lottery, Request $request): Response
     {
-        // A draw is read through the campaign it belongs to: one whose campaign is in the recycle bin answers 410 as that campaign's own page does, and one whose campaign is not opened yet answers 404 - the url is otherwise a way round what the campaign page hides
+        // A draw follows its campaign (410 trashed, 404 unopened), else the url would bypass what the campaign page hides
         $crowdfunding = $lottery->getCrowdfunding();
         if (null !== $crowdfunding && $crowdfunding->isDeleted()) {
             throw new GoneHttpException();
@@ -64,7 +64,7 @@ class LotteryController extends AbstractController
 
         $locales = $this->translatedLocales->forLottery($lottery);
 
-        // A localised url answers for every language the site declares: the guard stays as the one place that would refuse one, and refuses nothing while these screens are read in all of them (see CrowdfundingTranslatedLocales)
+        // Guard kept as the one place that would refuse a language, refusing nothing while all are read (CrowdfundingTranslatedLocales)
         if (!$this->negotiator->isTranslated($request, $locales)) {
             throw $this->createNotFoundException();
         }

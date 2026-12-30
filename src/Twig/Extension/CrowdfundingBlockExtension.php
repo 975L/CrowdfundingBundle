@@ -19,10 +19,10 @@ use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Contracts\Service\ResetInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// Resolves, at render time, the campaigns the block templates of this bundle display - a Block only ever stores how to show it (a number of columns, a threshold), never the campaign itself, so a block never goes stale against the funding. Same split as ShopBundle's ShopBlockExtension and BookBundle's BookBlockExtension
+// Resolves campaigns at render time, blocks storing only display options so they never go stale
 class CrowdfundingBlockExtension implements ResetInterface
 {
-    // The routes a campaign is served under, and the ones a block reads its campaign from, whichever of the pair answered (see LocalizedRouteNegotiator::bareRoute) - the kinds of this bundle only ever compose that page, and the preview joins the public route so a campaign is composed and read before it is opened
+    // Routes blocks read their campaign from, preview included so a campaign is composed before opening
     private const array CROWDFUNDING_ROUTES = ['crowdfunding_display', 'crowdfunding_preview'];
 
     /** @var array<string, ?Crowdfunding> */
@@ -58,7 +58,7 @@ class CrowdfundingBlockExtension implements ResetInterface
         return $this->bySlug[$slug] ??= $this->crowdfundingRepository->findOneBySlug($slug);
     }
 
-    // The campaigns an ordinary page lists, the ones a visitor may read and in the order the back office puts them - the same query the /crowdfunding page runs, so a listing block and that page never name two different sets. Read straight from the repository and not through getCampaign(), which answers null off a campaign's own route
+    // Visible campaigns in back-office order, same query as /crowdfunding, read from the repository off campaign routes
     /**
      * @return list<Crowdfunding>
      */

@@ -13,7 +13,7 @@ namespace c975L\CrowdfundingBundle\Form\Type;
 use Symfony\Component\Form\AbstractType;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// Not bound to any real Crowdfunding property - renders entirely through its own form theme block (c975l_crowdfunding_qrcode_widget in management/crowdfunding_crud_form_theme.html.twig), which reads the campaign through the form's own data. Under "Form/Type" and not beside the bundle's other types, which are each bound to an entity - a contract a test locks (see tests/Form/FormTypeContractTest.php) and that a panel bound to nothing cannot hold. Same pattern, and same place, as SiteBundle's PageQrCodeType
+// Unmapped QR code panel rendered via its theme block, outside "Form/Type" whose types are entity-bound (FormTypeContractTest)
 class CrowdfundingQrCodeType extends AbstractType
 {
     #[\Override]

@@ -18,7 +18,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Bundle\SecurityBundle\Security;
 use Twig\Attribute\AsTwigFunction;
 
-// Sends an editor from a section of the campaign page to the very field that section is written in. What a composed block gets for free through CrowdfundingBlockEditUrlProvider, the page's own hardcoded sections had nothing for: they are not blocks, so the "Edit this block" overlay had nothing to hang on and the campaign's story, its use of the funds and its author were only reachable by hunting down the right field on a form holding dozens
+// Adds edit links to hardcoded campaign page sections, which block overlays cannot reach
 class CrowdfundingEditExtension
 {
     public function __construct(
@@ -28,7 +28,7 @@ class CrowdfundingEditExtension
     ) {
     }
 
-    // The campaign's edit screen, opened on one named field: UiBundle's field-focus.js reads "focusField", shows the tab that field sits in, scrolls to it and puts the caret in it. Answers null to anyone but an editor, so the URL is never written into a page a visitor reads
+    // Edit screen url on a named field (field-focus.js "focusField"), null for non-editors
     #[AsTwigFunction('crowdfunding_edit_url')]
     public function getEditUrl(?Crowdfunding $crowdfunding, string $field): ?string
     {

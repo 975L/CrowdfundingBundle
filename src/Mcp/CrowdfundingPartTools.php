@@ -21,7 +21,7 @@ use c975L\CrowdfundingBundle\Repository\CrowdfundingRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// What a campaign holds, as its screen writes it: news added by an administrator, a news having no draft, counterparts whose words an editor writes and whose price and stock an administrator sets, lotteries an administrator keeps; what a contributor paid for or a draw already gave never deleted
+// Mirrors screen rights: admins add news and set price and stock, editors write texts; paid or drawn items are never deleted
 class CrowdfundingPartTools
 {
     use McpDayTrait;
@@ -41,7 +41,7 @@ class CrowdfundingPartTools
     {
         yield new McpTool('crowdfunding_news_add', 'Add a news', 'For an administrator, a news having no draft: adds a news to a campaign with its title and content, dated today or on the day given, at once on the site when the campaign is visible.', $this->addNews(...), true);
         yield new McpTool('crowdfunding_news_delete', 'Delete a news', 'For an administrator: deletes a news of a campaign.', $this->deleteNews(...), true, true);
-        yield new McpTool('crowdfunding_counterpart_save', 'Save a counterpart', 'Adds a counterpart to a campaign or changes only the fields given of one: title, description, expectedDelivery for an editor; price in cents, limitedQuantity, currency, requiresShipping, lotteryTickets for an administrator, a new one needing its price.', $this->saveCounterpart(...), true);
+        yield new McpTool('crowdfunding_counterpart_save', 'Save a counterpart', 'Adds a counterpart to a campaign or changes only the fields given of one: title, description, expectedDelivery for an editor; price in cents, limitedQuantity (null for no limit, 0 to withdraw it from sale), currency, requiresShipping, lotteryTickets for an administrator, a new one needing its price.', $this->saveCounterpart(...), true);
         yield new McpTool('crowdfunding_counterpart_delete', 'Delete a counterpart', 'For an administrator: deletes a counterpart no contributor paid for.', $this->deleteCounterpart(...), true, true);
         yield new McpTool('crowdfunding_lottery_save', 'Save a lottery', 'For an administrator: adds a lottery to a campaign or changes only its identifier, draw day (YYYY-MM-DD) or active switch, and its prizes, which replace the others while no ticket is drawn.', $this->saveLottery(...), true);
         yield new McpTool('crowdfunding_lottery_delete', 'Delete a lottery', 'For an administrator: deletes a lottery holding no ticket.', $this->deleteLottery(...), true, true);
@@ -236,14 +236,14 @@ class CrowdfundingPartTools
     private static function fillCounterpart(CrowdfundingCounterpart $row, array $fields): void
     {
         $text = static fn (string $key): string => \is_scalar($fields[$key]) ? trim((string) $fields[$key]) : '';
-        $number = static fn (string $key): int => is_numeric($fields[$key]) ? (int) $fields[$key] : throw new ToolCallException(sprintf('The %s is a whole number.', $key));
+        $number = static fn (string $key): int => filter_var($fields[$key], \FILTER_VALIDATE_INT, \FILTER_NULL_ON_FAILURE) ?? throw new ToolCallException(sprintf('The %s is a whole number.', $key));
         $setters = [
             'title' => static fn () => $row->setTitle($text('title')),
             'description' => static fn () => $row->setDescription($text('description')),
             'expectedDelivery' => static fn () => $row->setExpectedDelivery($text('expectedDelivery') ?: null),
             'currency' => static fn () => $row->setCurrency(strtolower($text('currency'))),
             'price' => static fn () => $row->setPrice($number('price')),
-            'limitedQuantity' => static fn () => $row->setLimitedQuantity($number('limitedQuantity') ?: null),
+            'limitedQuantity' => static fn () => $row->setLimitedQuantity(null === $fields['limitedQuantity'] ? null : $number('limitedQuantity')),
             'lotteryTickets' => static fn () => $row->setLotteryTickets($number('lotteryTickets')),
             'requiresShipping' => static fn () => $row->setRequiresShipping((bool) $fields['requiresShipping']),
         ];

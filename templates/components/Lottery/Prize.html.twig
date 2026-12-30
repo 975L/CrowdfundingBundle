@@ -1,6 +1,6 @@
 {% trans_default_domain 'crowdfunding' %}
 
-{# "ticketClass" and not "class": Card declares a "class" prop, and a component's slot is rendered in the component's own context - a "class" set here is shadowed by the card's empty one, which is what left the drawn ticket without its gold #}
+{# "ticketClass", not "class", as Card's "class" prop shadows it in slot context, which lost the drawn ticket's gold #}
 {% set ticketClass = "not-drawn" %}
 {% set number = "XX-0000-YYY" %}
 {% if true == winner %}
@@ -10,7 +10,7 @@
     {% set disabled = "disabled" %}
 {% endif %}
 <twig:c975LUi:Card:Card tag="article" id="prize-{{ prize.id }}" class="crowdfunding-prize" title="#{{ prize.rank }} - {{ prize.title }}">
-    {# No ".card-data": UiBundle pins a whole tail to the bottom of the body (sass/_cards.scss), where only the draw belongs there and the description has to keep reading from the top. This bundle does that pinning itself, on the block below #}
+    {# No ".card-data", which would pin the whole tail; only the draw is pinned, the description reading from the top #}
     <div class="text-center" data-prize-rank="{{ prize.rank }}">
         <p class="text-left">{{ prize.description|default('')|sanitize_html('c975l.rich')|nl2br }}</p>
         {# The draw itself, in a block of its own: it is pinned to the bottom of the card (see sass/_lottery.scss), so the winning tickets of prizes described in three lines and in six read on one line #}

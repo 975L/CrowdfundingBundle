@@ -1,5 +1,5 @@
 {# <twig:c975LCrowdfunding:CrowdfundingCounterpart:AddButton crowdfundingCounterpart="{{ counterpart }}" [type="primary"] [quantity="1"]/> #}
-{# Rendered on an open campaign and on no other (see components/Crowdfunding/Counterpart.html.twig): what a closed or unopened campaign says is said once above the run of tiers, and not as a dead button on every row #}
+{# Rendered only on open campaigns; closed or unopened ones say so once above the tiers, not as dead buttons #}
 {% set type = type | default('primary') %}
 {% set quantity = quantity | default(1) %}
 {% set label = 'label.i_contribute'|trans({}, 'crowdfunding') %}

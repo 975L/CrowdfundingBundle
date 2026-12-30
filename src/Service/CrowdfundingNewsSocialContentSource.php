@@ -16,7 +16,7 @@ use c975L\UiBundle\Contract\BrowsableSocialContentSourceInterface;
 use c975L\UiBundle\Contract\SocialContentSourceInterface;
 use c975L\UiBundle\Model\SocialContent;
 
-// Hands SocialBundle's publication the news of the running campaigns, most recent first - a news has no page, image nor visibility of its own, borrowing its campaign's as CrowdfundingSocialContentSource hands it and linking to itself on that page
+// Gives SocialBundle running campaigns' news, newest first, borrowing campaign image and visibility
 class CrowdfundingNewsSocialContentSource implements BrowsableSocialContentSourceInterface, SocialContentSourceInterface
 {
     // A news is news for a month: past that, posting it would announce what the followers already lived through

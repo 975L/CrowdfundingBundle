@@ -99,6 +99,37 @@ class CrowdfundingToolsTest extends TestCase
         $this->assertStringContainsString('paid for', $this->refusal(fn (): array => $this->partTools()->deleteCounterpart(1, 4)));
     }
 
+    // Zero withdraws a counterpart from sale, it never lifts its limit as null does
+    public function testAZeroQuantityWithdrawsTheCounterpart(): void
+    {
+        $counterpart = $this->limitedCounterpart();
+
+        $this->partTools()->saveCounterpart(1, 4, ['limitedQuantity' => 0]);
+        $this->assertSame(0, $counterpart->getLimitedQuantity());
+
+        $this->partTools()->saveCounterpart(1, 4, ['limitedQuantity' => null]);
+        $this->assertNull($counterpart->getLimitedQuantity());
+    }
+
+    // A counterpart of the campaign, id 4, offered five times
+    private function limitedCounterpart(): CrowdfundingCounterpart
+    {
+        $counterpart = new CrowdfundingCounterpart()->setTitle('item-2')->setDescription('description-2')->setPrice(1000)->setLimitedQuantity(5);
+        new \ReflectionProperty(CrowdfundingCounterpart::class, 'id')->setValue($counterpart, 4);
+        $this->campaign->addCounterpart($counterpart);
+
+        return $counterpart;
+    }
+
+    // A decimal is refused rather than cut down to the whole number below
+    public function testADecimalQuantityIsRefused(): void
+    {
+        $counterpart = $this->limitedCounterpart();
+
+        $this->assertStringContainsString('whole number', $this->refusal(fn (): array => $this->partTools()->saveCounterpart(1, 4, ['limitedQuantity' => '1.9'])));
+        $this->assertSame(5, $counterpart->getLimitedQuantity());
+    }
+
     // A lottery's prizes replaced while no ticket is drawn, a lottery holding tickets never deleted
     public function testLotteries(): void
     {

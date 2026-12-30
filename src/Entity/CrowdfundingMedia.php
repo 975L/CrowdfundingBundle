@@ -21,7 +21,7 @@ use Vich\UploaderBundle\Mapping\Attribute as Vich;
 #[Vich\Uploadable]
 class CrowdfundingMedia extends Media implements VichImageResizableInterface, VichMediaNamableInterface
 {
-    // What the file is for, set by the field it was dropped on rather than picked from a list (see Crowdfunding::addCover(), addHero() and addSlide()). One file, one use: a campaign wanting the same image as its cover and in its slider uploads it on both fields, so moving one never moves the other
+    // File use set by the field it was dropped on; one file per use, so moving one never moves another
     public const string KIND_COVER = 'cover';
     public const string KIND_HERO = 'hero';
     public const string KIND_SLIDE = 'slide';

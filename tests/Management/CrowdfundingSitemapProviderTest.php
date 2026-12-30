@@ -175,7 +175,7 @@ class CrowdfundingSitemapProviderTest extends TestCase
         $this->assertSame($urls[2]['alternates'], $urls[3]['alternates']);
     }
 
-    // A campaign whose title was never translated is declared once, at its bare url: its localised url answers, but naming it in a group would hand a search engine the writing language's words under another language's address
+    // Untranslated campaigns are declared only at the bare url, not grouped as localised ones
     public function testAnUntranslatedCampaignIsDeclaredOnceWithNoGroup(): void
     {
         $urls = $this->createProvider('https://example.com', [$this->createCrowdfunding('un-projet')], ['fr', 'en'])->getUrls();

@@ -16,12 +16,12 @@ use Doctrine\ORM\Event\PrePersistEventArgs;
 use Doctrine\ORM\Event\PreUpdateEventArgs;
 use Doctrine\ORM\Events;
 
-// The dates of a news, wherever it is written: the campaign page, where its author posts it, and the campaign's edit form, where an editor corrects it. They used to be stamped by CrowdfundingService::addNews(), which the back office never goes through - a news added there would have reached a table declaring all three columns not-null
+// Dates news from both the campaign page and back office, which never goes through addNews()
 #[AsEntityListener(event: Events::preUpdate, method: 'preUpdate', entity: CrowdfundingNews::class)]
 #[AsEntityListener(event: Events::prePersist, method: 'prePersist', entity: CrowdfundingNews::class)]
 class CrowdfundingNewsListener
 {
-    // "preUpdate" and not "preFlush": Doctrine calls an entity's preFlush listener for the whole identity map, so every news the campaign page had merely read was stamped again on any later flush of the same request. UnitOfWork recomputes the change set itself right after calling this, so nothing has to be recomputed here
+    // "preUpdate" not "preFlush", which fired for every loaded news and restamped them
     public function preUpdate(CrowdfundingNews $entity, PreUpdateEventArgs $event): void
     {
         $entity->setModification(new \DateTimeImmutable());

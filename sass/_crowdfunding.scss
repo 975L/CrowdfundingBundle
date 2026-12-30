@@ -1,12 +1,18 @@
-/* CROWDFUNDING */
-/* The listing is a row of UiBundle cards now (see components/Crowdfunding/Crowdfundings.html.twig), which brings the layout the ".crowdfundings" rule used to restate: what is left here is what a campaign card says on top of a card - its state. The class stays on the markup as the hook a site's own sheet may already be written against */
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
 
-/* The campaign's cover shown whole. UiBundle's "stat" card crops its picture to a square so a row of them lines up (see the bundle's sass/_cards.scss), which cut the ends off a cover drawn as a banner - and a cover is the one image whose framing its author chose. Both classes named, the rule being the exact weight of the one it undoes, which a single class would have lost to depending on the order the two sheets happen to load in */
+/* CROWDFUNDING */
+// The listing is UiBundle cards now, leaving only campaign state here, the class kept as a hook for site sheets
+
+// Cover shown whole, overriding UiBundle's square "stat" crop with both classes named so sheet order does not matter
 .crowdfunding-card.card--stat .card-body img {
     aspect-ratio: auto;
 }
 
-/* The card's own picture is its cover and nothing else: UiBundle sizes every image inside a "stat" card's body to the card's full width (see its sass/_cards.scss), which blew the calendar of the status line below up to the width of the card. The size is restated and not released to "auto" - these icons are Font Awesome files carrying a viewBox and no dimensions of their own, so "auto" is the 300px every sizeless replaced element falls back on. The ecosystem's own icon measure (UiBundle sass/_images.scss), which the rule undone outranks */
+// Restates the status line icon size, which UiBundle's "stat" card images rule blew up and "auto" would make 300px
 .crowdfunding-card.card--stat .card-body img.icon {
     width: 24px;
     height: 24px;
@@ -20,7 +26,7 @@
     font-weight: bold;
 }
 
-/* The dates the campaign runs over, kept at the weight they had beside the title before moving under the card's bar (see UiBundle --card-header-aside-size), so the card still reads as a name then a range */
+// Campaign dates keep their weight under the card bar (--card-header-aside-size), reading as name then range
 .crowdfunding-card__dates {
     margin: 0.5em 0 0;
     text-align: center;
@@ -43,7 +49,7 @@
     text-align: center;
 }
 
-/* The ecosystem's own vertical step between the campaign page's bands (see UiBundle sass/_page-sections.scss), read through the token so a site retunes the rhythm from its theme.css. On the column, the blanket "margin: 0 auto" below wiping any vertical margin a band brings of its own. Kept on the modifier rather than moved onto ".crowdfunding" itself, the two rules being what the page wrapper wears together (see crowdfunding/display.html.twig) */
+// Page band step read from the UiBundle token, set on the column since "margin: 0 auto" wipes bands' own margins
 .crowdfunding--page {
     gap: var(--section-space, clamp(48px, 8vw, 84px));
 }
@@ -61,7 +67,7 @@
     font-size: 1em;
 }
 
-/* Every section but the ones painting past the column: a type selector outranks their own class, so "margin: 0 auto" and "width: 100%" undid the full-bleed recipe and the hero opened 695px to the right of the page */
+// Excludes full-bleed sections, as the type selector outranked their class and pushed the hero 695px right
 $breakout: ":not(.crowdfunding-hero, .section--bg-muted, .section--bg-primary, .section--bg-dark)";
 
 .crowdfunding section#{$breakout} {
@@ -74,14 +80,14 @@ $breakout: ":not(.crowdfunding-hero, .section--bg-muted, .section--bg-primary, .
     width: 100%;
 }
 
-/* The lines a campaign says beside what it shows - who signed a message and when, what a form asks for. Its own class and not the ".text-muted" they carried: that one is written by SiteBundle, which this bundle does not require (see composer.json), so on an app without it these lines had no style at all. The ecosystem's own recipe for a muted line, mixed out of the two tokens so it follows any palette in either mode - at 70% and not the 62% UiBundle reads by, which lands at 4.46:1 on a pale ground, under the 4.5 WCAG AA asks of a line this size */
+// Muted lines with own class, as ".text-muted" is SiteBundle's and not required, mixed at 70% to pass WCAG AA 4.5:1
 .crowdfunding-meta {
     color: color-mix(in srgb, var(--text) 70%, var(--background));
     font-size: 0.9em;
     font-style: italic;
 }
 
-/* A campaign's own films, kept to a measure a page can be read at: UiBundle draws them "img-responsive", so a portrait file took the column's whole width and ran a thousand pixels tall, one video filling the screen before the next. Both dimensions left to "auto" so either cap can be the one that binds - stated, the width would win and the height cap would never apply */
+// Campaign videos capped in size, both dimensions "auto", as portrait files ran a thousand pixels tall
 .crowdfunding video {
     display: block;
     width: auto;

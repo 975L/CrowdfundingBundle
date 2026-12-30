@@ -17,7 +17,7 @@ use c975L\CrowdfundingBundle\Entity\LotteryPrize;
 use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\AbstractRowTranslator;
 
-// What a campaign, its tiers, its follow-ups and its prizes say in another language, living beside the one row they belong to as a page's translations do (see SiteBundle's PageTranslator) - only what a visitor reads, never a slug, an amount, a name or a ticket number, and nothing at all on a single-language site
+// Per-language campaign, tier, follow-up and prize texts, never slugs, amounts or names; nothing on single-language sites
 class CrowdfundingTranslator extends AbstractRowTranslator
 {
     // The vocabulary this bundle's rows are named with, the way Page and Block name theirs - a plain string, no foreign key ever pointing at it (see UiBundle's Translation)

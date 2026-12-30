@@ -21,7 +21,7 @@ use Doctrine\ORM\Event\PostRemoveEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Takes a row's translations away with the row, as SiteBundle's PageTranslationPurgeListener does for a page: they name their owner without a foreign key, so a campaign deleted for good - or a tier, a follow-up or a prize removed by orphanRemoval - would otherwise leave them to the next row landing on its id
+// Removes translations with their row, as they have no foreign key and the next id would inherit them
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postRemove)]
 class CrowdfundingTranslationPurgeListener

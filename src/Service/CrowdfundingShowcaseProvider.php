@@ -16,7 +16,7 @@ use c975L\UiBundle\Service\BlockFixtureMediaAttacher;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Shows this bundle's slider in a block showcase (see UiBundle's GalleryShowcaseRegistry), no kind of it fitting BlockFixtureProviderInterface since their templates resolve a live campaign a showcase has none of; the counterparts and the lottery are left out, both drawing PaymentBundle's basket around a tier a visitor could click
+// Slider in block showcases only, as campaign kinds need live data and others draw a clickable basket
 class CrowdfundingShowcaseProvider implements GalleryShowcaseProviderInterface
 {
     public function __construct(

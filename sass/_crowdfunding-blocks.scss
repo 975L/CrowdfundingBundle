@@ -1,12 +1,18 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* CROWDFUNDING BLOCKS */
 
-/* The campaign's opening image, its name over it, painting edge to edge under a full-width navbar - no margin of its own, the page's column spacing its bands with the shared step (see sass/_crowdfunding.scss) */
+// Full-bleed opening image with name, no own margin, bands spaced by the column (_crowdfunding.scss)
 .crowdfunding-hero {
     position: relative;
     overflow: hidden;
 }
 
-/* The page is a flex column centering its children (see .crowdfunding), where the ecosystem's own breakout recipe lands beside the page: "left: 50%" is measured against the column while the negative margins are folded into the centering itself. Stretched to the column and pulled out of it by its own margins instead - the same edge, reached the way a flex item reaches it */
+// Stretched and pulled out by margins, as the "left: 50%" breakout lands off in a centering flex column
 .crowdfunding > .crowdfunding-hero,
 .crowdfunding > .section--bg-muted,
 .crowdfunding > .section--bg-primary,
@@ -32,7 +38,7 @@
     bottom: 0;
     left: 0;
     padding: 32px 16px 20px;
-    /* Ink under the whole caption, not only under the title: at "transparent" to "0.75" the meta line above sat on the bare image, which a bright image leaves it unreadable on. The middle stop carries the meta line and is set by what WCAG asks of it - measured over a pale campaign cover, 0.45 left that line at 4.3:1, under the 4.5 a 16px run needs */
+    // Scrim under the whole caption so the meta line stays readable, middle stop set to meet 4.5:1
     background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.62) 30%, rgba(0, 0, 0, 0.85));
     color: #fff;
 }
@@ -60,7 +66,7 @@
     width: 100%;
 }
 
-/* The tight step inside the story, the wide one separating the page's bands: the sections here are read as one continuous account, and this is the room the slider and the lottery lacked - the blanket "margin: 0 auto" on ".crowdfunding section" outranks the 3em UiBundle's own ".slider" asks for, so nothing but the column itself can space them */
+// Tight step within the story, wide between bands, spaced by the column as section margins are overridden
 .crowdfunding-main {
     display: flex;
     flex-direction: column;
@@ -71,7 +77,7 @@
     order: 2;
 }
 
-/* Phone: the rail steps aside and its three pieces become items of the column itself, which is what lets them be ordered around the band between them - only siblings order against each other. The column then reads the way a campaign is read on a phone: the opening, the funding, the story (".crowdfunding-main", order 2), what the money pays for and who asks for it (".crowdfunding-support", order 3), and only then the draw and the tiers */
+// On phones the rail's pieces become column items so they can be ordered around the main band
 .crowdfunding-rail {
     display: contents;
 }
@@ -172,7 +178,7 @@
     min-width: 0;
 }
 
-/* The tiers, as rows only one of which opens at a time - the exclusivity is the shared "name" of the <details> elements, so nothing here needs a controller (the same row ShopBundle gives a product's items) */
+// Tier rows with one open at a time through the shared <details> "name", needing no controller (like ShopBundle's product rows)
 /* The section is a centered flex column (see sass/_crowdfunding.scss), where a flex item is as wide as its own content: without this the rows shrink to their longest word */
 .crowdfunding-counterparts > div,
 .crowdfunding-counterparts__rows {
@@ -208,7 +214,7 @@
     box-shadow: inset 0 0 0 2px var(--primary-ink);
 }
 
-/* The row opens on its picture and says the tier under it: the words are read on the card's own ground, where a plate laid over the file needed a veil opaque enough to hide the very picture it was there to show. What the picture keeps is its last stretch, which fades out under the first lines rather than stopping on a rule */
+// The row opens on its picture with the tier below on the card ground, as a veil would hide the picture; only its end fades out
 .crowdfunding-counterpart__summary {
     /* The stretch the picture is shown whole on. Read by the mask below as much as by the room left above the text, so the two never drift apart - a breakpoint retunes the band and nothing else */
     --counterpart-band: 170px;
@@ -232,7 +238,7 @@
     list-style: none;
 }
 
-/* The room above the text, and only where there is a picture to put in it: a tier without one opens on its own title rather than on a band of nothing. Read off the class the template writes and not off ":has()" - a browser lacking it dropped this rule and laid the text over the band at full strength */
+// Top room only when the tier has a picture, read from a template class since browsers lacking ":has()" laid text over the band
 .crowdfunding-counterpart--pictured .crowdfunding-counterpart__summary {
     /* The first line starts where the fade below has finished, not inside it: read over a picture still at half strength it would have needed a plate of its own */
     padding-top: calc(var(--counterpart-band) + 88px);
@@ -249,7 +255,7 @@
     }
 }
 
-/* The picture covers the whole row and is taken out of the flow doing so: shown whole down to the band, then held at a wash the text is read over. Empty it paints nothing, which is what a tier without a picture shows */
+// The picture covers the whole row out of flow, full to the band then washed; with none it paints nothing
 .crowdfunding-counterpart__visual {
     position: absolute;
     inset: 0;
@@ -264,12 +270,12 @@
     object-fit: cover;
     /* Cropped from the top down and not from the middle out: what a tier's picture is framed on is at its head, and the row takes what it can hold of it */
     object-position: 50% 0;
-    /* Full through the band, then down to a wash the text is read over, and out before the foot. Four stops rather than two: the fade starts inside the band and lands in three steps, a single one from full to the wash reading as the very edge it replaces. It ends on nothing, so the picture leaves the row the way it entered it instead of stopping on a line where the panel opens */
+    // Mask fades in four stops from inside the band to nothing, avoiding a visible edge where the panel opens
     -webkit-mask-image: var(--counterpart-mask);
     mask-image: var(--counterpart-mask);
 }
 
-/* No mask, no wash - the picture would run at full strength under the text, which no ink is read on. Held to its band instead, the row then reading as the one it already is above its first line. Both spellings asked for: a browser doing the job under the prefix must not be sent here */
+// Without mask support the picture is held to its band, as full strength under text is unreadable; prefixed support counts
 @supports not ((mask-image: linear-gradient(#000, #000)) or (-webkit-mask-image: linear-gradient(#000, #000))) {
     .crowdfunding-counterpart__visual {
         bottom: auto;
@@ -340,7 +346,7 @@
     text-decoration: underline;
 }
 
-/* The one column every row lines its figures up in - what the accordion buys over a grid of cards. A solid flat of the campaign's hue: the price is the figure the row is read for, and an outline of it went unnoticed over the wash the picture leaves behind the text */
+// Figures column shared by all rows, a solid campaign-hue flat since an outlined price went unnoticed over the wash
 .crowdfunding-counterpart__price {
     display: flex;
     flex-direction: column;
@@ -414,7 +420,7 @@
         padding: 32px;
     }
 
-    /* Tablet up: the band a row opens on has the room to be taller. Asked of the picture and not of the row - a <details> given a height leaves what its summary does not take under it, and the closed row read as a band of text stuck to the top of a tall box */
+    // Tablet up, taller band set on the picture, as a height on <details> leaves empty space under a closed summary
     .crowdfunding-counterpart__summary {
         --counterpart-band: 210px;
     }
@@ -429,7 +435,7 @@
         align-items: start;
     }
 
-    /* The rail is a column of its own again, beside the story. It scrolls with the page: holding the funding, every tier and the draws, it is taller than the screen on any real campaign - kept sticky it would rest at the top with its end out of reach, and capped with a scrollbar of its own it put a second one beside the page's */
+    // The rail scrolls with the page, being taller than the screen; sticky or own scrollbar would hide its end or add a second one
     .crowdfunding-rail {
         grid-column: 2;
         /* Beside all three blocks of the story's column, not only the first: on row 1 alone the row grew to the rail's own height and the story ended under the slider with the page still running */
@@ -445,7 +451,7 @@
         grid-column: 1;
     }
 
-    /* The band paints across the page on a phone, where it is the whole width. Beside a rail it cannot: the three custom properties are the hooks UiBundle offers for exactly that (see its sass/_page-sections.scss), so the flat comes back to the column it sits in rather than over the tiers. The two answers a tier is weighed against then read side by side and weigh the same: at "1.2fr 1fr" the shorter of the two floated in a column wider than its text */
+    // Beside the rail the flat stays in its column via UiBundle's three hooks (_page-sections.scss), the two answers read side by side
     .crowdfunding-support {
         --section-flat-offset: 0;
         --section-flat-width: 100%;
@@ -457,7 +463,7 @@
         padding: 48px;
     }
 
-    /* What actually has to stay in sight, and the only thing short enough to: the amounts, the gauge and the way in. "position: sticky" always opens a stacking context, so it is worn by the card and not by the column - on the column it swallowed the basket bar the tiers carry, which the slider of the story then painted over */
+    // Sticky on the card, not the column, since its stacking context swallowed the tiers' basket bar under the story slider
     .crowdfunding-rail .crowdfunding-funding {
         position: sticky;
         /* The clearance the ecosystem's own sticky elements use, so the card comes to rest under the site's header rather than behind it */

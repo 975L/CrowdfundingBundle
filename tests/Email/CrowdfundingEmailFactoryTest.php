@@ -56,7 +56,7 @@ class CrowdfundingEmailFactoryTest extends TestCase
         $this->assertSame('camille@example.com', $request->to);
     }
 
-    // A key left blank comes back null rather than as an empty string, so UiBundle falls back on the site-wide "email-*" address instead of building a broken one - trimmed, a key holding a space alone being blank too
+    // Blank keys (even spaces) become null so UiBundle falls back on the site-wide "email-*" address
     public function testABlankAddressIsHandedOverAsNullForUiBundleToFallBackOn(): void
     {
         $request = $this->createFactory(['shop-name' => 'Ma boutique', 'shop-email-bcc' => '   '])->create('lottery_tickets', 'label.lottery_tickets', 'camille@example.com');

@@ -20,7 +20,7 @@ use c975L\CrowdfundingBundle\Service\CrowdfundingTranslator;
 use Symfony\Component\Routing\Exception\ExceptionInterface as RoutingExceptionInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Declares the crowdfunding index and each campaign page (public/sitemap-crowdfunding.xml) - CrowdfundingBundle's contribution to the site's sitemap-index.xml, written by ConfigBundle's SitemapWriter (c975l:sitemaps:create) with no command of its own to run. Lotteries are deliberately left out: their url is keyed by a 13-character identifier rather than a readable slug, and a drawn lottery is over - neither is worth submitting to a search engine
+// Adds crowdfunding pages to sitemap-crowdfunding.xml, excluding lotteries with id urls
 class CrowdfundingSitemapProvider implements SitemapProviderInterface
 {
     public function __construct(
@@ -38,7 +38,7 @@ class CrowdfundingSitemapProvider implements SitemapProviderInterface
         return 'crowdfunding';
     }
 
-    // A sitemap only accepts absolute urls, so there's nothing to declare before "site-url" is configured. Each page is declared once per language it really answers in, every entry carrying the whole group: a language's url is only ever crawled if the sitemap names it, and the group alone leaves the other languages undeclared (see SitePageSitemapProvider, whose reading this follows)
+    // Absolute urls only once "site-url" is set, each language version declaring the whole group
     public function getUrls(): array
     {
         $urlRoot = rtrim((string) $this->configService->get('site-url'), '/');
@@ -65,7 +65,7 @@ class CrowdfundingSitemapProvider implements SitemapProviderInterface
             // A campaign still collecting changes often (news, counters); a finished one is an archive page that no longer moves
             $isRunning = null === $crowdfunding->getEndDate() || $crowdfunding->getEndDate() >= new \DateTimeImmutable('today');
 
-            // The group names only the languages the campaign's own title is written in, the url answering in every one of them regardless (see CrowdfundingTranslator::translatedLocales): naming the others would hand a search engine the writing language's words under another language's address
+            // Group names only languages the title is written in, else search engines get writing-language words as others
             $urls = [...$urls, ...$this->localized([
                 'lastmod' => ($crowdfunding->getModification() ?? $crowdfunding->getCreation())?->format('Y-m-d') ?? date('Y-m-d'),
                 'changefreq' => $isRunning ? 'daily' : 'yearly',
@@ -76,7 +76,7 @@ class CrowdfundingSitemapProvider implements SitemapProviderInterface
         return $urls;
     }
 
-    // The same page once per language, each entry carrying the whole group. The writing language comes first (see SiteLocales::all()), so the entry a single-language site has always had stays byte for byte the first one
+    // One entry per language with the whole group, writing language first so single-language output is unchanged
     /**
      * @param array<string, mixed>  $url
      * @param array<string, string> $alternates
@@ -91,7 +91,7 @@ class CrowdfundingSitemapProvider implements SitemapProviderInterface
         );
     }
 
-    // One absolute url per language the page really answers in, hreflang => url - empty for a single language, a group naming itself alone saying nothing, and asked of the router rather than of LocalizedUrlGenerator::path(), the sitemap being written from a cron command with no request
+    // hreflang => url per language, empty for one; uses the router since cron has no request
     /**
      * @param array<string, mixed> $parameters
      * @param list<string>         $locales

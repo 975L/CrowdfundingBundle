@@ -1,4 +1,4 @@
-{# The pencil UiBundle's overlay draws on any [data-block-edit-url] (see block-edit-overlay.js): the form below only ever adds a news, correcting or removing one being the campaign's edit form, and the collection may well be empty - which is when an editor most needs the way there. Answers null to anyone but an editor #}
+{# Edit pencil to the campaign form, the only place to correct or remove news, even with an empty list #}
 {% set editUrl = crowdfunding_edit_url(crowdfunding, 'news') %}
 <section id="news"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>
     <h2>{{ 'label.news'|trans({}, 'crowdfunding') }}</h2>

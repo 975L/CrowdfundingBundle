@@ -39,7 +39,7 @@ class CrowdfundingCounterpart implements \Stringable, TranslatedRowInterface
     #[ORM\Column]
     private ?int $id = null;
 
-    // Required on the entity and not only on the form: a row added to the campaign reaches the server without the browser's own check, and the slug is written off this title when it is saved (see CrowdfundingCounterpartListener)
+    // Required on the entity too, as added rows skip the browser check and the slug comes from the title
     #[ORM\Column(length: 50)]
     #[Assert\NotBlank]
     #[Assert\Length(max: 50)]
@@ -106,7 +106,7 @@ class CrowdfundingCounterpart implements \Stringable, TranslatedRowInterface
         return get_object_vars($this);
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see CrowdfundingTranslator, the only thing that sets it)
+    // Translated text laid over the row's texts for rendering only, unmapped so it is never written back
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -270,14 +270,14 @@ class CrowdfundingCounterpart implements \Stringable, TranslatedRowInterface
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only CrowdfundingTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Applies translated texts for the current render only; only CrowdfundingTranslator calls it, on the front
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see CrowdfundingTranslator)
+    // The row's own text, whatever the language, offered for translation and telling untouched fields apart
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

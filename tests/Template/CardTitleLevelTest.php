@@ -16,7 +16,7 @@ use Twig\Loader\FilesystemLoader;
 use Twig\TwigFilter;
 use Twig\TwigFunction;
 
-// The rank of a campaign card's title: <h3> under the head the block draws, <h2> when it draws none and the cards sit straight under the page's <h1> - an <h3> there skips a level, which is RGAA criterion 9.1 failing on the /crowdfunding page
+// Card title level: <h3> under a head, else <h2> to avoid skipping a level (RGAA 9.1)
 class CardTitleLevelTest extends TestCase
 {
     // The case this exists for: a block with no head sits straight under the page's <h1>

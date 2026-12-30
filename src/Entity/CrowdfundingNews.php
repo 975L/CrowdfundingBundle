@@ -52,7 +52,7 @@ class CrowdfundingNews implements \Stringable, TranslatedRowInterface
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see CrowdfundingTranslator, the only thing that sets it)
+    // Translated text laid over the row's texts for rendering only, unmapped so it is never written back
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -109,14 +109,14 @@ class CrowdfundingNews implements \Stringable, TranslatedRowInterface
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only CrowdfundingTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Applies translated texts for the current render only; only CrowdfundingTranslator calls it, on the front
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see CrowdfundingTranslator)
+    // The row's own text, whatever the language, offered for translation and telling untouched fields apart
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

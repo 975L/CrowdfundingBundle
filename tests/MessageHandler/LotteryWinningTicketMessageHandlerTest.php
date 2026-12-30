@@ -22,7 +22,7 @@ use PHPUnit\Framework\TestCase;
 
 class LotteryWinningTicketMessageHandlerTest extends TestCase
 {
-    // The draw writes the winner then hands the prize's id to the bus: the email is built from the row, not from what the drawing request held - and it is written in the language the contribution was made in, months after that request is gone
+    // Draw writes the winner then dispatches the prize id, so the email uses the row and contribution language
     public function testItTellsTheHolderOfTheDrawnTicketTheyWon(): void
     {
         $prize = $this->createDrawnPrize('gagnant@example.com', 'es');
