@@ -141,7 +141,7 @@ The field a file is dropped on is what sets the kind — `Crowdfunding::addHero(
 
 ## The three emails
 
-Composed in the back office, not in a Twig file: `Email\CrowdfundingEmailTemplateProvider` declares `crowdfunding_contribution`, `lottery_tickets` and `lottery_ticket_winner` as `EmailTemplate` rows, seeded by `c975l:ui:email-templates:ensure` and rendered by UiBundle's renderer, which falls back on the declaration when a row was deleted.
+Composed in the back office, not in a Twig file: `Email\CrowdfundingEmailTemplateProvider` declares `crowdfunding_contribution`, `lottery_tickets` and `lottery_ticket_winner` as `EmailTemplate` rows, seeded by `c975l:ui:email-templates:ensure` and rendered by UiBundle's renderer, which falls back on the declaration when a row was deleted. The languages declared come from ConfigBundle's `CatalogueLocalesInterface::shipping('crowdfunding')`: those the site offers that have a `crowdfunding` catalogue, never a list written in the provider.
 
 What the code computes lives in `templates/emails/slots/` — the counterparts taken, the ticket numbers, the prize won — and is handed to the template under its slot name. The sentences around them belong to the admin.
 

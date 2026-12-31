@@ -10,6 +10,7 @@
 
 namespace c975L\CrowdfundingBundle\Tests\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocalesInterface;
 use c975L\CrowdfundingBundle\Email\CrowdfundingEmailTemplateProvider;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use PHPUnit\Framework\TestCase;
@@ -26,14 +27,25 @@ class CrowdfundingEmailTemplateProviderTest extends TestCase
     }
 
     // A locale missing from the declaration is a site seeding nothing for it, and a visitor reading the default language
-    public function testEachEmailIsDeclaredInTheThreeShippedLocales(): void
+    public function testEachEmailIsDeclaredInEveryLocaleShipped(): void
     {
         foreach ($this->createProvider()->getEmailTemplates() as $name => $locales) {
             $this->assertSame(['fr', 'en', 'es'], array_keys($locales), sprintf('"%s" is not declared in every locale.', $name));
         }
     }
 
-    // Listed rather than read from kernel.enabled_locales: the translator answers every locale by falling back, so iterating a site's languages would seed a Spanish row holding French sentences
+    // A site offering a single language is not given rows in the others the bundle ships
+    public function testALanguageTheSiteDoesNotOfferIsNotDeclared(): void
+    {
+        $templates = $this->createProvider(['en'])->getEmailTemplates();
+
+        $this->assertSame(self::TEMPLATES, array_keys($templates));
+        foreach ($templates as $name => $locales) {
+            $this->assertSame(['en'], array_keys($locales), sprintf('"%s" is declared in a language the site does not offer.', $name));
+        }
+    }
+
+    // The locale is handed to the translator, which would otherwise write every row in the language of the request
     public function testEachLocaleIsTranslatedInItsOwnLanguage(): void
     {
         $templates = $this->createProvider()->getEmailTemplates();
@@ -85,13 +97,17 @@ class CrowdfundingEmailTemplateProviderTest extends TestCase
         $this->assertInstanceOf(EmailTemplateProviderInterface::class, $this->createProvider());
     }
 
-    private function createProvider(): CrowdfundingEmailTemplateProvider
+    /** @param list<string> $locales */
+    private function createProvider(array $locales = ['fr', 'en', 'es']): CrowdfundingEmailTemplateProvider
     {
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(
             static fn (string $id, array $parameters = [], ?string $domain = null, ?string $locale = null): string => $id . '@' . $locale
         );
 
-        return new CrowdfundingEmailTemplateProvider($translator);
+        $catalogueLocales = $this->createStub(CatalogueLocalesInterface::class);
+        $catalogueLocales->method('shipping')->willReturnMap([['crowdfunding', $locales]]);
+
+        return new CrowdfundingEmailTemplateProvider($translator, $catalogueLocales);
     }
 }

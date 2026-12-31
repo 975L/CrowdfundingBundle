@@ -500,7 +500,8 @@ and buries what matters. A campaign's own progress belongs on its page, where it
 Three emails, all composed in the back office rather than in a Twig file: the contribution's thank-you (sent on every paid basket holding counterparts, never for a test one),
 the lottery tickets a contribution earned, and the winning ticket. `Email\CrowdfundingEmailTemplateProvider`
 declares them, `c975l:ui:email-templates:ensure` seeds the rows an admin then rewrites, and the renderer
-falls back on the declaration itself if a row is ever deleted.
+falls back on the declaration itself if a row is ever deleted. They are declared in the languages the site
+offers (`framework.enabled_locales`) that have a `crowdfunding` catalogue.
 
 ```bash
 php bin/console c975l:ui:email-templates:ensure

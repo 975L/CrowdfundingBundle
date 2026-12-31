@@ -10,24 +10,23 @@
 
 namespace c975L\CrowdfundingBundle\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocalesInterface;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
 // The three campaign emails as editable templates: sentences from translations, computed fragments as slots, empty ones hidden
 class CrowdfundingEmailTemplateProvider implements EmailTemplateProviderInterface
 {
-    // Shipped languages are listed, not from kernel.enabled_locales, else fallback would seed rows in the wrong language
-    private const array LOCALES = ['fr', 'en', 'es'];
-
     public function __construct(
         private readonly TranslatorInterface $translator,
+        private readonly CatalogueLocalesInterface $catalogueLocales,
     ) {
     }
 
     public function getEmailTemplates(): array
     {
         $templates = [];
-        foreach (self::LOCALES as $locale) {
+        foreach ($this->catalogueLocales->shipping('crowdfunding') as $locale) {
             foreach ($this->structure($locale) as $name => $blocks) {
                 $templates[$name][$locale] = $blocks;
             }
