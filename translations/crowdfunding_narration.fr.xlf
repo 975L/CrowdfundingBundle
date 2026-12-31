@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="TBRFdVf">
                 <source>narration.guided_step_crowdfunding_blocks_listing</source>
-                <target>Un quatrième bloc porte le nom « Campagnes ». Celui-là ne va pas sur la fiche d'une campagne mais sur une page ordinaire du site, où il liste les campagnes ouvertes avec leur avancement - une campagne ouverte ou fermée depuis le back-office y apparaît ou en disparaît toute seule.</target>
+                <target>Un quatrième bloc porte le nom « Financements participatifs ». Celui-là ne va pas sur la fiche d'une campagne mais sur une page ordinaire du site, où il liste les campagnes ouvertes avec leur avancement - une campagne ouverte ou fermée depuis le back-office y apparaît ou en disparaît toute seule.</target>
             </trans-unit>
             <trans-unit id="K.pUwda">
                 <source>narration.guided_step_crowdfunding_blocks_open</source>
@@ -164,7 +164,7 @@
             </trans-unit>
             <trans-unit id="DhIgb5x">
                 <source>narration.guided_step_crowdfunding_lottery_add</source>
-                <target>Dans la section « Loterie », ajoutez-en une. Cochez « Activer » et fixez la date du tirage : le bouton de tirage reste grisé tant qu'elle n'est pas passée.</target>
+                <target>Dans la section « Loterie », ajoutez-en une. Cochez « Activer la loterie » et fixez la date du tirage : le bouton de tirage reste grisé tant qu'elle n'est pas passée.</target>
             </trans-unit>
             <trans-unit id="69mg1rJ">
                 <source>narration.guided_step_crowdfunding_lottery_done</source>
@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="NeYgYnQ">
                 <source>narration.guided_step_crowdfunding_lottery_expand</source>
-                <target>Une loterie qui vient d'être ajoutée s'affiche ouverte ; une fois enregistrée, elle se replie sur son titre, et un clic la rouvre. « Activer », l'identifiant, la date du tirage et les lots sont tous à l'intérieur.</target>
+                <target>Une loterie qui vient d'être ajoutée s'affiche ouverte ; une fois enregistrée, elle se replie sur son titre, et un clic la rouvre. « Activer la loterie », l'identifiant, la date du tirage et les lots sont tous à l'intérieur.</target>
             </trans-unit>
             <trans-unit id="yVh0c_B">
                 <source>narration.guided_step_crowdfunding_lottery_open</source>

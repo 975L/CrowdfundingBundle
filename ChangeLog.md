@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.19.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Lottery wheel and procedures: in the same languages (31/12/2026)
+- Guided projects, their narrations and procedures: buttons, blocks and screens quoted under their real names (31/12/2026)
+- French and English: typos of two labels corrected (31/12/2026)
+
 ## v1.18.6
 
 Seeded e-mails follow the languages of the site

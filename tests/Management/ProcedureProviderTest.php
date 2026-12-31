@@ -15,6 +15,8 @@ use PHPUnit\Framework\TestCase;
 
 class ProcedureProviderTest extends TestCase
 {
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+
     // Reads the bundle's own config/procedures.json and turns each row into a slug + title + body entry
     public function testGetProceduresReturnsOneEntryPerJsonRow(): void
     {
@@ -28,11 +30,11 @@ class ProcedureProviderTest extends TestCase
         $this->assertNotSame('', $entries[0]['body']);
     }
 
-    // Every procedure is written in the three languages the back-office is read in, a missing one falling back to English and reading as an oversight
+    // Every procedure is written in every language the back-office is read in, a missing one falling back to English and reading as an oversight
     public function testEveryProcedureIsTranslatedInEveryLocale(): void
     {
         foreach ($this->rawEntries() as $entry) {
-            foreach (['fr', 'en', 'es'] as $locale) {
+            foreach (self::LOCALES as $locale) {
                 $this->assertArrayHasKey($locale, $entry['title'], $entry['slug']);
                 $this->assertArrayHasKey($locale, $entry['body'], $entry['slug']);
             }
@@ -56,7 +58,50 @@ class ProcedureProviderTest extends TestCase
 
         $this->assertSame('publier-actualite-campagne', $entry['slug']);
         $this->assertStringContainsString('page publique', $entry['body']['fr']);
-        $this->assertStringContainsString('Actualités', $entry['body']['fr']);
+        $this->assertStringContainsString('Nouvelles', $entry['body']['fr']);
+    }
+
+    // A procedure sends its reader to the menu entry and the section by name, so both are the ones the screen shows
+    public function testEveryProcedureNamesTheScreenAsTheCatalogDoes(): void
+    {
+        $sections = ['filmer-tirage-loterie' => 'label.lottery', 'publier-actualite-campagne' => 'label.news'];
+
+        foreach (self::LOCALES as $locale) {
+            $catalog = $this->catalog($locale);
+
+            foreach ($this->rawEntries() as $entry) {
+                $this->assertStringContainsString(' → ' . $catalog['label.crowdfundings'] . '**', $entry['body'][$locale], $entry['slug'] . ' ' . $locale);
+                $this->assertStringContainsString('**' . $catalog[$sections[$entry['slug']]] . '**', $entry['body'][$locale], $entry['slug'] . ' ' . $locale);
+            }
+        }
+    }
+
+    // The last step of two guided projects names the procedure to read next, under the title it is listed with
+    public function testTheGuidedStepsQuoteTheProceduresByTheirTitle(): void
+    {
+        $steps = ['filmer-tirage-loterie' => 'lottery_done', 'publier-actualite-campagne' => 'news_done'];
+
+        foreach (self::LOCALES as $locale) {
+            $catalog = $this->catalog($locale);
+
+            foreach ($this->rawEntries() as $entry) {
+                $this->assertStringContainsString($entry['title'][$locale], $catalog['description.guided_step_crowdfunding_' . $steps[$entry['slug']]], $entry['slug'] . ' ' . $locale);
+            }
+        }
+    }
+
+    // The catalog of one locale, source => target
+    private function catalog(string $locale): array
+    {
+        $xliff = simplexml_load_file(\dirname(__DIR__, 2) . '/translations/crowdfunding.' . $locale . '.xlf');
+        $this->assertNotFalse($xliff);
+
+        $catalog = [];
+        foreach ($xliff->file->body->{'trans-unit'} as $unit) {
+            $catalog[(string) $unit->source] = (string) $unit->target;
+        }
+
+        return $catalog;
     }
 
     private function rawEntries(): array

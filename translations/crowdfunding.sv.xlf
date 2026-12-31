@@ -1,0 +1,1491 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sv" datatype="plaintext" original="crowdfunding.en.xlf">
+        <body>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Förhandsgranska</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Återställ</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Översätt</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Papperskorg</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Visa på webbplatsen</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Kampanjen ”%title%”, dess medier, belöningar, dragningar och mottagna bidrag tas bort för gott. Inget kan få dem tillbaka.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Kampanjen ”%title%” flyttas från listan till papperskorgen, med allt innehåll kvar. Den kan återställas därifrån.</target>
+            </trans-unit>
+            <trans-unit id="sQAXnjB">
+                <source>description.counterparts_oversold</source>
+                <target>%count% belöning(ar) har betalats utöver sin upplaga (%titles%), eftersom två betalningar kom in samtidigt. Bidragsgivarna har betalat: bestäm vad de ska få och höj sedan belöningens gräns.</target>
+            </trans-unit>
+            <trans-unit id="m0zKYk1">
+                <source>description.guided_project_crowdfunding_blocks</source>
+                <target>Allt som formulärets fält inte säger skrivs i block, med samma redigerare som används för webbplatsens sidor.</target>
+            </trans-unit>
+            <trans-unit id="LqUplER">
+                <source>description.guided_project_crowdfunding_campaign</source>
+                <target>Målet, datumen, presentationen och upphovspersonen: det som en kampanj är innan den har något att erbjuda.</target>
+            </trans-unit>
+            <trans-unit id="Bo1XOJ3">
+                <source>description.guided_project_crowdfunding_counterpart</source>
+                <target>Det som en bidragsgivare får i utbyte mot sin gåva, med belopp och, om det behövs, antalet tillgängliga exemplar.</target>
+            </trans-unit>
+            <trans-unit id="fZI4Y5X">
+                <source>description.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Posta belöningarna som bidragsgivarna har rätt till och markera dem sedan som skickade så att var och en får besked</target>
+            </trans-unit>
+            <trans-unit id=".E7he3K">
+                <source>description.guided_project_crowdfunding_draw_video</source>
+                <target>När dragningen har filmats läggs videon upp på lotteriet eller, om filen är för stor, på kampanjen med en YouTube-adress.</target>
+            </trans-unit>
+            <trans-unit id="rFPdrwq">
+                <source>description.guided_project_crowdfunding_lottery</source>
+                <target>Ett dragningsdatum och vinster. Lotterna säljs som belöningar, och dragningen sker på lotteriets offentliga sida.</target>
+            </trans-unit>
+            <trans-unit id="urDtbec">
+                <source>description.guided_project_crowdfunding_media</source>
+                <target>Fotona och videorna på den offentliga sidan: en kampanj som inte syns är en kampanj som ingen finansierar.</target>
+            </trans-unit>
+            <trans-unit id="eFr0snj">
+                <source>description.guided_project_crowdfunding_news</source>
+                <target>En nyhet publiceras från kampanjens offentliga sida, av den som driver kampanjen. Den rättas och tas bort här, på kampanjens redigeringssida.</target>
+            </trans-unit>
+            <trans-unit id="sgyVhOY">
+                <source>description.guided_project_crowdfunding_publish</source>
+                <target>En kampanj skrivs dold: utanför listan, webbplatskartan och varukorgen, och dess sida svarar 404. Du ser den så som besökaren kommer att läsa den, och sedan slutar du dölja den.</target>
+            </trans-unit>
+            <trans-unit id="uvTTZEI">
+                <source>description.guided_project_crowdfunding_translate</source>
+                <target>Samma kampanj på ett annat språk: bara texterna är dess egna, medan målet, valutan och datumen är desamma överallt.</target>
+            </trans-unit>
+            <trans-unit id="_lmRooz">
+                <source>description.guided_project_crowdfunding_trash</source>
+                <target>Att ta bort kräver två steg på två skärmar: det första kan ångras från papperskorgen, det andra kan inte ångras.</target>
+            </trans-unit>
+            <trans-unit id="wJ18L1_">
+                <source>description.guided_step_crowdfunding_blocks_add</source>
+                <target>Avsnittet ”Block”, längst ner i formuläret. Texter, bilder, knappar, tabeller: samma som på en av webbplatsens sidor – plus en kategori ”Gräsrotsfinansiering”. Tre av blocken där hör till just den här kampanjen och läser den i stället för att kopiera den: Kampanjens bilder, Kampanjens belöningar och Kampanjens lotteri.</target>
+            </trans-unit>
+            <trans-unit id="gxuhOnD">
+                <source>description.guided_step_crowdfunding_blocks_done</source>
+                <target>Blocken visas på den offentliga sidan, under presentationen och belöningarna.</target>
+            </trans-unit>
+            <trans-unit id="DDEqPtb">
+                <source>description.guided_step_crowdfunding_blocks_edit</source>
+                <target>Pennan, på raden för kampanjen som ska kompletteras.</target>
+            </trans-unit>
+            <trans-unit id="mjiMXgY">
+                <source>description.guided_step_crowdfunding_blocks_listing</source>
+                <target>Ett fjärde block, ”Gräsrotsfinansieringar”, placeras inte här utan på en vanlig sida på webbplatsen: där listar det de öppna kampanjerna med hur långt de har kommit, och uppdateras av sig självt.</target>
+            </trans-unit>
+            <trans-unit id="kmrhQv4">
+                <source>description.guided_step_crowdfunding_blocks_open</source>
+                <target>En kampanjs block byggs på dess redigeringssida, under fälten som beskriver den.</target>
+            </trans-unit>
+            <trans-unit id="6pMhcxi">
+                <source>description.guided_step_crowdfunding_campaign_author</source>
+                <target>Vem som driver projektet. Namnet, presentationen och webbplatsen visas tillsammans på sidan: en bidragsgivare ger till någon, inte till en insamlingsbössa.</target>
+            </trans-unit>
+            <trans-unit id="_t4ilip">
+                <source>description.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Före det här datumet tar kampanjen inte emot några bidrag: dess belöningar kan ännu inte läggas i varukorgen.</target>
+            </trans-unit>
+            <trans-unit id="Hgr3gSY">
+                <source>description.guided_step_crowdfunding_campaign_currency</source>
+                <target>Koden på tre bokstäver för kampanjens valuta (EUR). Fältet är obligatoriskt: utan det går det inte att spara.</target>
+            </trans-unit>
+            <trans-unit id="HRKqvMA">
+                <source>description.guided_step_crowdfunding_campaign_description</source>
+                <target>Ingressen, överst på den offentliga sidan. Säg på några rader vad du vill göra och varför; detaljerna byggs längre ner, i block.</target>
+            </trans-unit>
+            <trans-unit id="fHTZh3T">
+                <source>description.guided_step_crowdfunding_campaign_done</source>
+                <target>Kampanjen är online så snart den finns, och synlig mellan sina två datum. De följande guiderna kompletterar den: dess bilder, belöningar och lotteri.</target>
+            </trans-unit>
+            <trans-unit id="aYILjEa">
+                <source>description.guided_step_crowdfunding_campaign_end_date</source>
+                <target>Efter det här datumet tar kampanjen inte längre emot bidrag: dess belöningar kan inte längre läggas i varukorgen.</target>
+            </trans-unit>
+            <trans-unit id="_M0S4bg">
+                <source>description.guided_step_crowdfunding_campaign_goal</source>
+                <target>Beloppet som ska nås. Det är det som mätaren på den offentliga sidan jämför med summan av de bidrag som redan har kommit in.</target>
+            </trans-unit>
+            <trans-unit id="L5sz.S5">
+                <source>description.guided_step_crowdfunding_campaign_new</source>
+                <target>Knappen ovanför listan öppnar ett tomt formulär. Det innehåller allt: kampanjen, dess medier, belöningar, lotteri och block.</target>
+            </trans-unit>
+            <trans-unit id="8E51Ewv">
+                <source>description.guided_step_crowdfunding_campaign_open</source>
+                <target>Webbplatsens alla kampanjer listas här, med den som avslutas senast överst.</target>
+            </trans-unit>
+            <trans-unit id="8MwwlvA">
+                <source>description.guided_step_crowdfunding_campaign_slug</source>
+                <target>Den fylls i av sig själv utifrån titeln. Ändra den inte när kampanjen väl har delats: länkarna som redan har spridits skulle sluta fungera.</target>
+            </trans-unit>
+            <trans-unit id="jpUn2Je">
+                <source>description.guided_step_crowdfunding_campaign_title</source>
+                <target>Det är namnet som kampanjen visas under överallt: i listan, på dess sida, i varukorgen och i e-postmeddelandena till bidragsgivarna.</target>
+            </trans-unit>
+            <trans-unit id="QQuS8Ai">
+                <source>description.guided_step_crowdfunding_counterpart_add</source>
+                <target>Avsnittet ”Belöningar”. Ge den en titel, ett belopp och en beskrivning: det är det som en bidragsgivare läser före sitt val.</target>
+            </trans-unit>
+            <trans-unit id=".x5B8xo">
+                <source>description.guided_step_crowdfunding_counterpart_done</source>
+                <target>Belöningen läggs i varukorgen som vilken artikel som helst. Det är butiken som tar betalt: det här bundlet rör aldrig pengarna.</target>
+            </trans-unit>
+            <trans-unit id="BKuv7RS">
+                <source>description.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Pennan, på raden för kampanjen som belöningen hör till.</target>
+            </trans-unit>
+            <trans-unit id="J25OJ4u">
+                <source>description.guided_step_crowdfunding_counterpart_expand</source>
+                <target>En tillagd belöning fälls ihop till sin titel. Öppna den: priset, det begränsade antalet och leveransdatumet finns alla där inne. Titeln och priset föreslår vanliga värden så snart du börjar skriva: de är bara förslag, inget tvingar dig att använda dem.</target>
+            </trans-unit>
+            <trans-unit id="qWM59CT">
+                <source>description.guided_step_crowdfunding_counterpart_open</source>
+                <target>En belöning hör till en kampanj och skapas på dess redigeringssida: det finns ingen egen skärm för belöningar.</target>
+            </trans-unit>
+            <trans-unit id="_0dRlZp">
+                <source>description.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Ett begränsat antal tar belöningen ur försäljning när den är slut, och varukorgen vägrar att beställa fler än vad som finns kvar. Lämna tomt för att inte begränsa: noll tar den ur försäljning.</target>
+            </trans-unit>
+            <trans-unit id="R0CBLKw">
+                <source>description.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Bocka för rutan om belöningen är ett föremål som ska postas: beställningen hamnar då bland dem som skickas från varukorgsskärmen. Utan den är belöningen digital. Den planerade leveransen säger till bidragsgivarna när de kan vänta sig den.</target>
+            </trans-unit>
+            <trans-unit id="i7ZTeEy">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Ett markerat bidrag lämnar beställningarna som väntar på att skickas. En beställning som också innehåller produkter från butiken avslutas först när även de har skickats, med knappen bredvid.</target>
+            </trans-unit>
+            <trans-unit id="GfSdpun">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Bara ett betalt bidrag ger rätt till en belöning; det här filtret sorterar bort pågående varukorgar och beställningar som aldrig har betalats.</target>
+            </trans-unit>
+            <trans-unit id="zWDTKXW">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Ett ark som öppnas i en annan flik, för allt som återstår att posta: belöningarna finns där tillsammans med butikens produkter.</target>
+            </trans-unit>
+            <trans-unit id="Xod9Z.C">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Ett bidrag är en beställning som alla andra: dess belöningar skickas från varukorgsskärmen, inte från kampanjskärmen.</target>
+            </trans-unit>
+            <trans-unit id="xXlZzJx">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>På raden för bidraget som du just har packat. Knappen visas bara på en betald beställning vars belöningar ska postas och ännu inte är markerade; klicket registrerar försändelsen och meddelar bidragsgivaren med e-post.</target>
+            </trans-unit>
+            <trans-unit id="pBi5ebg">
+                <source>description.guided_step_crowdfunding_draw_video_done</source>
+                <target>Vinnarna har redan fått sitt e-postmeddelande, som skickades vid dragningen. Videon är det som alla andra ser: det återstår att berätta om den, för hand, på de sociala nätverken.</target>
+            </trans-unit>
+            <trans-unit id="nozqyBG">
+                <source>description.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Pennan, på raden för kampanjen vars lotteri just har dragits.</target>
+            </trans-unit>
+            <trans-unit id="uJINwgx">
+                <source>description.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Avsnittet ”Lotteri”, det som du just har dragit. Öppna det: dess fält ”Videor” ligger hopfällt där inne.</target>
+            </trans-unit>
+            <trans-unit id="yUyQkUz">
+                <source>description.guided_step_crowdfunding_draw_video_open</source>
+                <target>Videon från dragningen laddas upp på kampanjen som har lotteriet, precis som allt annat.</target>
+            </trans-unit>
+            <trans-unit id="LjfF0xf">
+                <source>description.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Dess fält ”Videor” tar bara emot en uppladdad fil. Videon visas då under vinsterna, på dragningens sida, där bidragsgivarna letar efter den.</target>
+            </trans-unit>
+            <trans-unit id="vEi1b6q">
+                <source>description.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>För en fil som är för stor: publicera den på en videoplattform (YouTube, Vimeo, Dailymotion …) och klistra sedan in dess adress bland kampanjens videor, avsnittet ”Medier”. Det är det enda av de två fälten som tar emot den.</target>
+            </trans-unit>
+            <trans-unit id="13LRffH">
+                <source>description.guided_step_crowdfunding_lottery_add</source>
+                <target>Avsnittet ”Lotteri”. Bocka för ”Slå på lotteriet” och bestäm dragningsdatumet: dragningsknappen är gråtonad så länge det inte har passerat.</target>
+            </trans-unit>
+            <trans-unit id="l5evlUU">
+                <source>description.guided_step_crowdfunding_lottery_done</source>
+                <target>Själva dragningen görs inte här: den sker på lotteriets offentliga sida, på det bestämda datumet, och bara du ser knappen där. Filma den: anvisningen ”Filma och publicera en lotteridragning” säger hur, och varför det inte finns någon omtagning.</target>
+            </trans-unit>
+            <trans-unit id="inMyLuT">
+                <source>description.guided_step_crowdfunding_lottery_edit</source>
+                <target>Pennan, på raden för kampanjen som har lotteriet.</target>
+            </trans-unit>
+            <trans-unit id="kTuxs8s">
+                <source>description.guided_step_crowdfunding_lottery_expand</source>
+                <target>Ett lotteri som just har lagts till visas öppet; när det är sparat fälls det ihop till sin titel, som öppnas igen med ett klick. ”Slå på lotteriet”, identifieraren, dragningsdatumet och vinsterna finns alla där inne.</target>
+            </trans-unit>
+            <trans-unit id="sWi8KFW">
+                <source>description.guided_step_crowdfunding_lottery_open</source>
+                <target>Ett lotteri hör till en kampanj: dess lotter är bidrag, och dragningen belönar dem som har gett.</target>
+            </trans-unit>
+            <trans-unit id="yv7V5uv">
+                <source>description.guided_step_crowdfunding_lottery_prizes</source>
+                <target>En vinst per plats, från den första till den sista. En lott vinner bara en gång: en lott som redan har dragits tas bort från de följande dragningarna. Vinstens titel föreslår också några namn när du skriver, som du är fri att byta ut.</target>
+            </trans-unit>
+            <trans-unit id="AcMOgkG">
+                <source>description.guided_step_crowdfunding_media_cover</source>
+                <target>En enda bild, den som katalogen och de sociala nätverken visar av kampanjen. Den visas i sin helhet och beskärs aldrig.</target>
+            </trans-unit>
+            <trans-unit id="PvP917x">
+                <source>description.guided_step_crowdfunding_media_done</source>
+                <target>Den offentliga sidan visar dina bilder. Inget mer att publicera: det som är sparat är online.</target>
+            </trans-unit>
+            <trans-unit id="zOOKTt9">
+                <source>description.guided_step_crowdfunding_media_edit</source>
+                <target>Pennan, på raden för kampanjen som ska illustreras.</target>
+            </trans-unit>
+            <trans-unit id="wO25COi">
+                <source>description.guided_step_crowdfunding_media_hero</source>
+                <target>En enda bild, den som kampanjens sida öppnas på, under dess titel.</target>
+            </trans-unit>
+            <trans-unit id="OyJ02qF">
+                <source>description.guided_step_crowdfunding_media_open</source>
+                <target>En kampanjs bilder laddas upp på dess egen redigeringssida: det är ett enda formulär, där allt som ingår i kampanjen hålls samman.</target>
+            </trans-unit>
+            <trans-unit id="eZVMvUv">
+                <source>description.guided_step_crowdfunding_media_photos</source>
+                <target>Avsnittet ”Medier”. Varje tillagd bild visas på den offentliga sidan, i den ordning du lägger dem. Den första är den som syns först.</target>
+            </trans-unit>
+            <trans-unit id="h8uTQLk">
+                <source>description.guided_step_crowdfunding_media_videos</source>
+                <target>Precis under. En kampanjvideo tar emot en uppladdad fil eller, enklare, ett YouTube-id, det som kommer efter v= i videons adress: det är vägen att välja för en stor fil.</target>
+            </trans-unit>
+            <trans-unit id="h56Q.Qc">
+                <source>description.guided_step_crowdfunding_news_done</source>
+                <target>Rättelsen syns genast på kampanjens sida. För att publicera en ny nyhet använder du den offentliga sidan och inte den här skärmen: se anvisningen ”Publicera en kampanjnyhet”.</target>
+            </trans-unit>
+            <trans-unit id="LDsJslP">
+                <source>description.guided_step_crowdfunding_news_edit</source>
+                <target>Öppna kampanjen som har nyheten som ska rättas.</target>
+            </trans-unit>
+            <trans-unit id="34zwwM1">
+                <source>description.guided_step_crowdfunding_news_expand</source>
+                <target>En nyhet fälls ihop till sin titel. Öppna den: titeln och texten finns där inne och ändras som vilket annat fält som helst.</target>
+            </trans-unit>
+            <trans-unit id="3XzUlLc">
+                <source>description.guided_step_crowdfunding_news_fieldset</source>
+                <target>Kampanjens alla nyheter finns här, med den senaste överst. Det är också härifrån som en nyhet tas bort.</target>
+            </trans-unit>
+            <trans-unit id="MEKl1be">
+                <source>description.guided_step_crowdfunding_news_open</source>
+                <target>Nyheterna hör till en kampanj och ändras på dess redigeringssida: det finns ingen egen skärm för nyheter.</target>
+            </trans-unit>
+            <trans-unit id="l6S1nwM">
+                <source>description.guided_step_crowdfunding_publish_done</source>
+                <target>Den kan när som helst döljas igen med samma reglage: den lämnar listan och dess sida svarar åter 404, utan att förlora något av sitt innehåll.</target>
+            </trans-unit>
+            <trans-unit id="vKwabam">
+                <source>description.guided_step_crowdfunding_publish_edit</source>
+                <target>Tillbaka i listan öppnar pennan kampanjens formulär.</target>
+            </trans-unit>
+            <trans-unit id="Oy9jAW1">
+                <source>description.guided_step_crowdfunding_publish_hidden</source>
+                <target>Precis under titeln. Stäng av det, så hamnar kampanjen i listan, webbplatskartan och varukorgen, och dess sida svarar.</target>
+            </trans-unit>
+            <trans-unit id="8MqHMdX">
+                <source>description.guided_step_crowdfunding_publish_open</source>
+                <target>Webbplatsens alla kampanjer, öppna eller inte: den som ska publiceras finns bland dem.</target>
+            </trans-unit>
+            <trans-unit id="GOb7cyi">
+                <source>description.guided_step_crowdfunding_publish_preview</source>
+                <target>Knappen med ett öga öppnar kampanjens sida i en ny flik, så som besökaren kommer att läsa den – utan blockens cacheminne, och med ett band som säger att den inte är öppen ännu.</target>
+            </trans-unit>
+            <trans-unit id="8ZMso2I">
+                <source>description.guided_step_crowdfunding_publish_qrcode</source>
+                <target>Koden som leder till den offentliga sidan, att trycka på en affisch eller ett flygblad.</target>
+            </trans-unit>
+            <trans-unit id="CFl_OS0">
+                <source>description.guided_step_crowdfunding_publish_reopen</source>
+                <target>När du sparade kom du tillbaka till listan. Öppna kampanjen igen med pennan: QR-koden ritas bara på dess formulär.</target>
+            </trans-unit>
+            <trans-unit id="8GOQRdX">
+                <source>description.guided_step_crowdfunding_publish_social</source>
+                <target>Kolumnen Sociala nätverk säger för varje kampanj om ett inläggsutkast har reserverat den eller vilket datum den publicerades.</target>
+            </trans-unit>
+            <trans-unit id="XNWHIBI">
+                <source>description.guided_step_crowdfunding_publish_visit</source>
+                <target>Knappen för förhandsgranskning har ersatts av en extern länk: kampanjens sida är nu den som alla läser.</target>
+            </trans-unit>
+            <trans-unit id="knjiybj">
+                <source>description.guided_step_crowdfunding_translate_action</source>
+                <target>Knappen öppnar kampanjen direkt på det första språket att översätta. Den visas bara om webbplatsen har fler än ett språk.</target>
+            </trans-unit>
+            <trans-unit id="CQUjcHf">
+                <source>description.guided_step_crowdfunding_translate_assistant</source>
+                <target>Under berättelsen finns den här knappen som ber assistenten översätta texten till det språket. Läs igenom förslaget innan du sparar. Knappen visas bara om assistenten är konfigurerad.</target>
+            </trans-unit>
+            <trans-unit id="6sdOqaV">
+                <source>description.guided_step_crowdfunding_translate_author</source>
+                <target>Namnet och webbplatsen är desamma på alla språk: bara presentationen översätts.</target>
+            </trans-unit>
+            <trans-unit id="FgKT0M2">
+                <source>description.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Varje belöning översätts här, sedan nyheterna och vinsterna. Inget läggs till eller tas bort här: det skulle gälla alla språk på en gång.</target>
+            </trans-unit>
+            <trans-unit id="3hM5z33">
+                <source>description.guided_step_crowdfunding_translate_description</source>
+                <target>Kampanjens berättelse. Det som står kvar inom hakparentes visas på originalspråket.</target>
+            </trans-unit>
+            <trans-unit id="J5it9BS">
+                <source>description.guided_step_crowdfunding_translate_done</source>
+                <target>Kampanjen går att läsa på det språket på sin översatta adress.</target>
+            </trans-unit>
+            <trans-unit id="_vLONVV">
+                <source>description.guided_step_crowdfunding_translate_open</source>
+                <target>En översättning börjar från listan över kampanjer.</target>
+            </trans-unit>
+            <trans-unit id="g87OOMd">
+                <source>description.guided_step_crowdfunding_translate_tabs</source>
+                <target>Flikarna växlar mellan språken, där det första är det som kampanjen skrevs på.</target>
+            </trans-unit>
+            <trans-unit id="9XCXN6D">
+                <source>description.guided_step_crowdfunding_translate_title</source>
+                <target>Titeln inom hakparentes är originalspråkets. Så länge den inte är översatt anmäls kampanjen inte till sökmotorerna på det språket.</target>
+            </trans-unit>
+            <trans-unit id="iNzzZZT">
+                <source>description.guided_step_crowdfunding_trash_bin</source>
+                <target>Ovanför listan visar knappen Papperskorg kampanjerna som har tagits ur listan, och bara dem.</target>
+            </trans-unit>
+            <trans-unit id="0tj3CPQ">
+                <source>description.guided_step_crowdfunding_trash_delete</source>
+                <target>Knappen med en låda på kampanjens rad. Den ber om bekräftelse och tar sedan bort kampanjen från listan: dess sida svarar 410 och den behåller allt sitt innehåll. Bocka för flera kampanjer och välj ”Flytta till papperskorgen” för att flytta dem dit tillsammans.</target>
+            </trans-unit>
+            <trans-unit id="5CL1y0.">
+                <source>description.guided_step_crowdfunding_trash_done</source>
+                <target>Så länge en kampanj ligger i papperskorgen kan den komma tillbaka. Att tömma den är ett eget beslut, som tas rad för rad.</target>
+            </trans-unit>
+            <trans-unit id="We..oY8">
+                <source>description.guided_step_crowdfunding_trash_open</source>
+                <target>Kampanjen som ska tas bort finns i den här listan.</target>
+            </trans-unit>
+            <trans-unit id="kZI5Ik8">
+                <source>description.guided_step_crowdfunding_trash_purge</source>
+                <target>Det sista steget, och det enda som inte kan ångras: kampanjen, dess medier, belöningar, dragningar och mottagna bidrag försvinner för gott, och en gone-omdirigering lämnas kvar på dess adress. Bocka för flera kampanjer för att tömma papperskorgen på en gång.</target>
+            </trans-unit>
+            <trans-unit id="UI0HAAt">
+                <source>description.guided_step_crowdfunding_trash_restore</source>
+                <target>Tar tillbaka kampanjen med allt som den fortfarande innehåller. Den kommer tillbaka dold, eftersom dess eget reglage slogs på när den flyttades till papperskorgen.</target>
+            </trans-unit>
+            <trans-unit id="W6mSS0W">
+                <source>flash.counterparts_kept_subscribed</source>
+                <target>Belöningarna har behållits, bidragsgivare har redan valt dem: %counterparts%</target>
+            </trans-unit>
+            <trans-unit id="_8DWjT5">
+                <source>flash.crowdfunding_deleted_permanently</source>
+                <target>Kampanjen har tagits bort för gott, med allt som den innehöll.</target>
+            </trans-unit>
+            <trans-unit id="lKWAzmQ">
+                <source>flash.crowdfunding_restored</source>
+                <target>Kampanjen har återställts, dold: öppna den när dess sida är färdigbyggd igen.</target>
+            </trans-unit>
+            <trans-unit id="O5f2GCG">
+                <source>flash.lotteries_kept_drawn</source>
+                <target>Lotterierna har behållits, lotter har redan sålts: %lotteries%</target>
+            </trans-unit>
+            <trans-unit id="Gc5WKsr">
+                <source>label.add_news</source>
+                <target>Lägg till nyheten</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>har lagts till!</target>
+            </trans-unit>
+            <trans-unit id="8F16cl6">
+                <source>label.allocated</source>
+                <target>Tilldelade lotter</target>
+            </trans-unit>
+            <trans-unit id="f7uZKuS">
+                <source>label.amount_achieved</source>
+                <target>Insamlat belopp</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankare</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kort identifierare för att länka menyn till avsnittet (t.ex. "finansieringar"). Tomt = tas från titeln.</target>
+            </trans-unit>
+            <trans-unit id="rB0F4ao">
+                <source>label.anonymous</source>
+                <target>Anonym</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Författare</target>
+            </trans-unit>
+            <trans-unit id="oe3QmTO">
+                <source>label.author_presentation</source>
+                <target>Presentation av upphovspersonen</target>
+            </trans-unit>
+            <trans-unit id="akzzLrP">
+                <source>label.begin_date</source>
+                <target>Startdatum</target>
+            </trans-unit>
+            <trans-unit id="ZYSu8_e">
+                <source>label.block_campaigns</source>
+                <target>Gräsrotsfinansieringar</target>
+            </trans-unit>
+            <trans-unit id="lSGVTVq">
+                <source>label.block_campaigns_description</source>
+                <target>De öppna kampanjerna, var och en på sitt kort med mätare och slutdatum, uppdateras av sig själva.</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Beskrivning</target>
+            </trans-unit>
+            <trans-unit id="7QcgnDK">
+                <source>label.block_counterparts</source>
+                <target>Kampanjens belöningar</target>
+            </trans-unit>
+            <trans-unit id="qb7ukag">
+                <source>label.block_counterparts_description</source>
+                <target>Kampanjens belöningar, som utfällbara rader, med en framhävd nivå och återstående antal.</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Överrubrik</target>
+            </trans-unit>
+            <trans-unit id="_GdsAH3">
+                <source>label.block_highlighted_counterpart</source>
+                <target>Framhävd belöning</target>
+            </trans-unit>
+            <trans-unit id="1UCcf5f">
+                <source>label.block_highlighted_counterpart_help</source>
+                <target>Slugen för belöningen som ska ramas in, lämna tomt för att inte framhäva någon.</target>
+            </trans-unit>
+            <trans-unit id="JwjYlDA">
+                <source>label.block_intro</source>
+                <target>Inledning</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Avsnittslänkens etikett</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Avsnittslänkens adress</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Länken placeras i slutet av rubrikraden. Båda fälten behövs: det ena utan det andra visar ingenting.</target>
+            </trans-unit>
+            <trans-unit id="bOvLcOe">
+                <source>label.block_lottery</source>
+                <target>Kampanjens lotteri</target>
+            </trans-unit>
+            <trans-unit id=".KdhgZq">
+                <source>label.block_lottery_description</source>
+                <target>Kampanjens dragningar och deras vinster, lästa från själva lotterierna.</target>
+            </trans-unit>
+            <trans-unit id="mx.fFeq">
+                <source>label.block_low_stock_threshold</source>
+                <target>Gräns för lågt lager</target>
+            </trans-unit>
+            <trans-unit id="N3IDrzI">
+                <source>label.block_max_campaigns</source>
+                <target>Antal kampanjer (tomt = alla)</target>
+            </trans-unit>
+            <trans-unit id="XmO5Zkc">
+                <source>label.block_ratio</source>
+                <target>Bildernas format</target>
+            </trans-unit>
+            <trans-unit id="rwP.74_">
+                <source>label.block_ratio_free</source>
+                <target>Fritt</target>
+            </trans-unit>
+            <trans-unit id="rfAWgmE">
+                <source>label.block_ratio_landscape</source>
+                <target>Liggande</target>
+            </trans-unit>
+            <trans-unit id="PdHOL3E">
+                <source>label.block_ratio_square</source>
+                <target>Fyrkantig</target>
+            </trans-unit>
+            <trans-unit id="MRwAZ7t">
+                <source>label.block_show_tickets_count</source>
+                <target>Visa antalet tilldelade lotter</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Tid per bild (ms)</target>
+            </trans-unit>
+            <trans-unit id="qY3htPq">
+                <source>label.block_slider</source>
+                <target>Kampanjens bilder</target>
+            </trans-unit>
+            <trans-unit id="tg4Ac7t">
+                <source>label.block_slider_description</source>
+                <target>Kampanjens bilder i ett bildspel, utan att du behöver ladda upp dem igen.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Block</target>
+            </trans-unit>
+            <trans-unit id="3Lb2a5V">
+                <source>label.campaign</source>
+                <target>Kampanj</target>
+            </trans-unit>
+            <trans-unit id="Yhua9nL">
+                <source>label.campaigns</source>
+                <target>Kampanjer</target>
+            </trans-unit>
+            <trans-unit id="pXoyqkP">
+                <source>label.category_crowdfunding</source>
+                <target>Gräsrotsfinansiering</target>
+            </trans-unit>
+            <trans-unit id="x_zkKv9">
+                <source>label.come_back_on</source>
+                <target>kom tillbaka den</target>
+            </trans-unit>
+            <trans-unit id="f7w7ZE0">
+                <source>label.content</source>
+                <target>Innehåll</target>
+            </trans-unit>
+            <trans-unit id="7mK4okl">
+                <source>label.contribute</source>
+                <target>Jag bidrar</target>
+            </trans-unit>
+            <trans-unit id="uNApWfl">
+                <source>label.contribution_counterparts_reminder</source>
+                <target>Belöningarna som du valde:</target>
+            </trans-unit>
+            <trans-unit id="E5qz2An">
+                <source>label.contribution_thanks</source>
+                <target>Tack för ditt bidrag och ditt förtroende!</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Bidragsgivare</target>
+            </trans-unit>
+            <trans-unit id="gKeV_mF">
+                <source>label.counterpart_name_alchemist</source>
+                <target>Alkemist</target>
+            </trans-unit>
+            <trans-unit id="1xGGDMu">
+                <source>label.counterpart_name_ambassador</source>
+                <target>Ambassadör</target>
+            </trans-unit>
+            <trans-unit id="sd_ttCF">
+                <source>label.counterpart_name_apprentice</source>
+                <target>Lärling</target>
+            </trans-unit>
+            <trans-unit id="3UiIg.m">
+                <source>label.counterpart_name_builder</source>
+                <target>Byggare</target>
+            </trans-unit>
+            <trans-unit id="PtGgzc.">
+                <source>label.counterpart_name_enchanter</source>
+                <target>Trollkarl</target>
+            </trans-unit>
+            <trans-unit id="nPIznWz">
+                <source>label.counterpart_name_maestro</source>
+                <target>Maestro</target>
+            </trans-unit>
+            <trans-unit id="1Bl7ZRv">
+                <source>label.counterpart_name_oracle</source>
+                <target>Orakel</target>
+            </trans-unit>
+            <trans-unit id="QbVyfpW">
+                <source>label.counterpart_name_pioneer</source>
+                <target>Pionjär</target>
+            </trans-unit>
+            <trans-unit id="tm7x5A6">
+                <source>label.counterpart_name_scout</source>
+                <target>Spejare</target>
+            </trans-unit>
+            <trans-unit id="6VEAuWL">
+                <source>label.counterpart_name_visionary</source>
+                <target>Visionär</target>
+            </trans-unit>
+            <trans-unit id="wW2Rykr">
+                <source>label.counterparts</source>
+                <target>Belöningar</target>
+            </trans-unit>
+            <trans-unit id="jlclC00">
+                <source>label.counterparts_oversold</source>
+                <target>Belöningar sålda utöver sin upplaga</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Kampanjens omslagsbild</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Skapande</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Gräsrotsfinansiering</target>
+            </trans-unit>
+            <trans-unit id="DDD762x">
+                <source>label.crowdfunding_contribution</source>
+                <target>Bidrag till gräsrotsfinansiering</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Finansieringen är avslutad</target>
+            </trans-unit>
+            <trans-unit id="by.JcZR">
+                <source>label.crowdfunding_not_started</source>
+                <target>Finansieringen har inte börjat</target>
+            </trans-unit>
+            <trans-unit id="AazpE_9">
+                <source>label.crowdfunding_social</source>
+                <target>Sociala nätverk</target>
+            </trans-unit>
+            <trans-unit id="j5XunPw">
+                <source>label.crowdfunding_social_date_format</source>
+                <target>d/m</target>
+            </trans-unit>
+            <trans-unit id="TSio615">
+                <source>label.crowdfunding_social_published</source>
+                <target>Publicerad %date%</target>
+            </trans-unit>
+            <trans-unit id="4YMGZMx">
+                <source>label.crowdfunding_social_reserved</source>
+                <target>Reserverad %date%</target>
+            </trans-unit>
+            <trans-unit id="ppQ3IHB">
+                <source>label.crowdfundings</source>
+                <target>Gräsrotsfinansieringar</target>
+            </trans-unit>
+            <trans-unit id="AdZ6CDL">
+                <source>label.currency</source>
+                <target>Valuta</target>
+            </trans-unit>
+            <trans-unit id="3oRGY77">
+                <source>label.dates</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="yDl2fKN">
+                <source>label.days_left</source>
+                <target>Dagar kvar</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Beskrivning</target>
+            </trans-unit>
+            <trans-unit id="VnW7Zhx">
+                <source>label.draw</source>
+                <target>Dragning</target>
+            </trans-unit>
+            <trans-unit id="yaZhoxM">
+                <source>label.draw_date</source>
+                <target>Dragningsdatum</target>
+            </trans-unit>
+            <trans-unit id="jBpUgmt">
+                <source>label.enable_lottery</source>
+                <target>Slå på lotteriet</target>
+            </trans-unit>
+            <trans-unit id="T1IX8vB">
+                <source>label.end_date</source>
+                <target>Slutdatum</target>
+            </trans-unit>
+            <trans-unit id="7YIlu03">
+                <source>label.expected_delivery</source>
+                <target>Beräknad leverans</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>På det här språket (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>De här texterna hör bara till det här språket. Resten – mål, valuta, datum, slug – är detsamma överallt och ändras på originalspråkets skärm.</target>
+            </trans-unit>
+            <trans-unit id="DCH0Xrv">
+                <source>label.follow_up</source>
+                <target>Vi återkommer mycket snart.</target>
+            </trans-unit>
+            <trans-unit id="WUDdLAg">
+                <source>label.funding</source>
+                <target>Finansiering</target>
+            </trans-unit>
+            <trans-unit id="B3UCgwK">
+                <source>label.goal</source>
+                <target>Mål</target>
+            </trans-unit>
+            <trans-unit id="OA0H3bI">
+                <source>label.good_luck</source>
+                <target>Lycka till!</target>
+            </trans-unit>
+            <trans-unit id="mCTG_Kk">
+                <source>label.guided_project_crowdfunding_blocks</source>
+                <target>Bygg resten av sidan</target>
+            </trans-unit>
+            <trans-unit id="Yd3LkjK">
+                <source>label.guided_project_crowdfunding_campaign</source>
+                <target>Skapa en kampanj</target>
+            </trans-unit>
+            <trans-unit id="3_2DV_Z">
+                <source>label.guided_project_crowdfunding_counterpart</source>
+                <target>Erbjud en belöning</target>
+            </trans-unit>
+            <trans-unit id="TmOoaSD">
+                <source>label.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Skicka belöningarna</target>
+            </trans-unit>
+            <trans-unit id="GztwfM0">
+                <source>label.guided_project_crowdfunding_draw_video</source>
+                <target>Publicera videon från dragningen</target>
+            </trans-unit>
+            <trans-unit id="cx_q9.J">
+                <source>label.guided_project_crowdfunding_lottery</source>
+                <target>Öppna ett lotteri</target>
+            </trans-unit>
+            <trans-unit id="3kvYf07">
+                <source>label.guided_project_crowdfunding_media</source>
+                <target>Illustrera kampanjen</target>
+            </trans-unit>
+            <trans-unit id="BU0nB.g">
+                <source>label.guided_project_crowdfunding_news</source>
+                <target>Rätta en nyhet</target>
+            </trans-unit>
+            <trans-unit id="TQxRx26">
+                <source>label.guided_project_crowdfunding_publish</source>
+                <target>Öppna kampanjen för allmänheten</target>
+            </trans-unit>
+            <trans-unit id="zYvHP_e">
+                <source>label.guided_project_crowdfunding_translate</source>
+                <target>Översätt en kampanj</target>
+            </trans-unit>
+            <trans-unit id="On0Ss.9">
+                <source>label.guided_project_crowdfunding_trash</source>
+                <target>Ta bort en kampanj</target>
+            </trans-unit>
+            <trans-unit id="MG1lau0">
+                <source>label.guided_step_crowdfunding_blocks_add</source>
+                <target>Lägg till block</target>
+            </trans-unit>
+            <trans-unit id="EgFe_pG">
+                <source>label.guided_step_crowdfunding_blocks_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="DMiqtI_">
+                <source>label.guided_step_crowdfunding_blocks_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="cbIbuxK">
+                <source>label.guided_step_crowdfunding_blocks_listing</source>
+                <target>Lista kampanjerna på andra ställen</target>
+            </trans-unit>
+            <trans-unit id="XxPn7h8">
+                <source>label.guided_step_crowdfunding_blocks_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="y6908zv">
+                <source>label.guided_step_crowdfunding_blocks_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="xT38DBt">
+                <source>label.guided_step_crowdfunding_campaign_author</source>
+                <target>Upphovspersonen</target>
+            </trans-unit>
+            <trans-unit id="Wx.Js62">
+                <source>label.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Startdatumet</target>
+            </trans-unit>
+            <trans-unit id="Jb6pXC_">
+                <source>label.guided_step_crowdfunding_campaign_currency</source>
+                <target>Valutan</target>
+            </trans-unit>
+            <trans-unit id="gaDAn30">
+                <source>label.guided_step_crowdfunding_campaign_description</source>
+                <target>Presentationen</target>
+            </trans-unit>
+            <trans-unit id=".rDKH9V">
+                <source>label.guided_step_crowdfunding_campaign_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id=".E25z.I">
+                <source>label.guided_step_crowdfunding_campaign_end_date</source>
+                <target>Slutdatumet</target>
+            </trans-unit>
+            <trans-unit id="Y0TLiku">
+                <source>label.guided_step_crowdfunding_campaign_goal</source>
+                <target>Målet</target>
+            </trans-unit>
+            <trans-unit id="0BpmxEC">
+                <source>label.guided_step_crowdfunding_campaign_new</source>
+                <target>Lägg till en kampanj</target>
+            </trans-unit>
+            <trans-unit id="2Ku_c9D">
+                <source>label.guided_step_crowdfunding_campaign_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="wTRt9xJ">
+                <source>label.guided_step_crowdfunding_campaign_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="YHLyaPS">
+                <source>label.guided_step_crowdfunding_campaign_slug</source>
+                <target>Sidans adress</target>
+            </trans-unit>
+            <trans-unit id="EqjHrxc">
+                <source>label.guided_step_crowdfunding_campaign_title</source>
+                <target>Titeln</target>
+            </trans-unit>
+            <trans-unit id="Gd8U_Bz">
+                <source>label.guided_step_crowdfunding_counterpart_add</source>
+                <target>Lägg till en belöning</target>
+            </trans-unit>
+            <trans-unit id="E5J5ryF">
+                <source>label.guided_step_crowdfunding_counterpart_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="eCIGVQv">
+                <source>label.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="f8biVPd">
+                <source>label.guided_step_crowdfunding_counterpart_expand</source>
+                <target>Fäll ut belöningen</target>
+            </trans-unit>
+            <trans-unit id="leZR2g_">
+                <source>label.guided_step_crowdfunding_counterpart_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="OcYkZI6">
+                <source>label.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Det begränsade antalet</target>
+            </trans-unit>
+            <trans-unit id="GsHraQp">
+                <source>label.guided_step_crowdfunding_counterpart_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="8Xbm7Bu">
+                <source>label.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Frakten och leveransen</target>
+            </trans-unit>
+            <trans-unit id="hgQyHDg">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Försändelsen är klar</target>
+            </trans-unit>
+            <trans-unit id="xNp120N">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Visa betalda beställningar</target>
+            </trans-unit>
+            <trans-unit id="S5p7EeZ">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Skriv ut etiketterna</target>
+            </trans-unit>
+            <trans-unit id="loSS9MS">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Öppna varukorgarna</target>
+            </trans-unit>
+            <trans-unit id="TFA1vFY">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>Markera belöningarna som skickade</target>
+            </trans-unit>
+            <trans-unit id="DXu9CXs">
+                <source>label.guided_step_crowdfunding_draw_video_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="81ZTecp">
+                <source>label.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="8UKzmwC">
+                <source>label.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Fäll ut lotteriet</target>
+            </trans-unit>
+            <trans-unit id="YayYWpV">
+                <source>label.guided_step_crowdfunding_draw_video_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="tMXXy86">
+                <source>label.guided_step_crowdfunding_draw_video_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="VRIi4aB">
+                <source>label.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Ladda upp videon på lotteriet</target>
+            </trans-unit>
+            <trans-unit id="wmjl5ST">
+                <source>label.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>Eller använd en videoplattform</target>
+            </trans-unit>
+            <trans-unit id="ElxQNB0">
+                <source>label.guided_step_crowdfunding_lottery_add</source>
+                <target>Lägg till lotteriet</target>
+            </trans-unit>
+            <trans-unit id="uHErnL1">
+                <source>label.guided_step_crowdfunding_lottery_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="wK2a0oP">
+                <source>label.guided_step_crowdfunding_lottery_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="nGl.xzQ">
+                <source>label.guided_step_crowdfunding_lottery_expand</source>
+                <target>Vad lotteriet innehåller</target>
+            </trans-unit>
+            <trans-unit id="6WPGw5q">
+                <source>label.guided_step_crowdfunding_lottery_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="fmpjvMO">
+                <source>label.guided_step_crowdfunding_lottery_prizes</source>
+                <target>Vinsterna</target>
+            </trans-unit>
+            <trans-unit id="XiQEN7x">
+                <source>label.guided_step_crowdfunding_lottery_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="pwVa2mi">
+                <source>label.guided_step_crowdfunding_media_cover</source>
+                <target>Omslagsbilden</target>
+            </trans-unit>
+            <trans-unit id="49.9gFs">
+                <source>label.guided_step_crowdfunding_media_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="xH_WYSz">
+                <source>label.guided_step_crowdfunding_media_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="2ph0PBB">
+                <source>label.guided_step_crowdfunding_media_hero</source>
+                <target>Öppningsbilden</target>
+            </trans-unit>
+            <trans-unit id="BRCuw7c">
+                <source>label.guided_step_crowdfunding_media_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="eiB_Bfr">
+                <source>label.guided_step_crowdfunding_media_photos</source>
+                <target>Fotona</target>
+            </trans-unit>
+            <trans-unit id="IUbfdAN">
+                <source>label.guided_step_crowdfunding_media_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="WJs2doU">
+                <source>label.guided_step_crowdfunding_media_videos</source>
+                <target>Videorna</target>
+            </trans-unit>
+            <trans-unit id="cxvRzIZ">
+                <source>label.guided_step_crowdfunding_news_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="lIzpyWf">
+                <source>label.guided_step_crowdfunding_news_edit</source>
+                <target>Redigera kampanjen</target>
+            </trans-unit>
+            <trans-unit id="7eV9COe">
+                <source>label.guided_step_crowdfunding_news_expand</source>
+                <target>Fäll ut nyheten</target>
+            </trans-unit>
+            <trans-unit id="UhuQj3a">
+                <source>label.guided_step_crowdfunding_news_fieldset</source>
+                <target>Rutan Nyheter</target>
+            </trans-unit>
+            <trans-unit id="_aQo4q1">
+                <source>label.guided_step_crowdfunding_news_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="X3.0lsm">
+                <source>label.guided_step_crowdfunding_news_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="aahJWRJ">
+                <source>label.guided_step_crowdfunding_publish_done</source>
+                <target>Kampanjen är öppen</target>
+            </trans-unit>
+            <trans-unit id="yNVhJzv">
+                <source>label.guided_step_crowdfunding_publish_edit</source>
+                <target>Öppna kampanjen</target>
+            </trans-unit>
+            <trans-unit id="O6VP7K8">
+                <source>label.guided_step_crowdfunding_publish_hidden</source>
+                <target>Reglaget Dold</target>
+            </trans-unit>
+            <trans-unit id="yoc46C1">
+                <source>label.guided_step_crowdfunding_publish_open</source>
+                <target>Kampanjskärmen</target>
+            </trans-unit>
+            <trans-unit id="9zddXhO">
+                <source>label.guided_step_crowdfunding_publish_preview</source>
+                <target>Förhandsgranska</target>
+            </trans-unit>
+            <trans-unit id="9MQ3uq0">
+                <source>label.guided_step_crowdfunding_publish_qrcode</source>
+                <target>QR-koden</target>
+            </trans-unit>
+            <trans-unit id="HuDqn0M">
+                <source>label.guided_step_crowdfunding_publish_reopen</source>
+                <target>Öppna kampanjen igen</target>
+            </trans-unit>
+            <trans-unit id="NoXwuPH">
+                <source>label.guided_step_crowdfunding_publish_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="jjfCbnT">
+                <source>label.guided_step_crowdfunding_publish_social</source>
+                <target>Följ inläggen</target>
+            </trans-unit>
+            <trans-unit id="hxq6JX7">
+                <source>label.guided_step_crowdfunding_publish_visit</source>
+                <target>Visa på webbplatsen</target>
+            </trans-unit>
+            <trans-unit id="HaeQ8pW">
+                <source>label.guided_step_crowdfunding_translate_action</source>
+                <target>Öppna språkskärmen</target>
+            </trans-unit>
+            <trans-unit id="qqCJgKY">
+                <source>label.guided_step_crowdfunding_translate_assistant</source>
+                <target>Låt assistenten översätta</target>
+            </trans-unit>
+            <trans-unit id="9Wg5PhG">
+                <source>label.guided_step_crowdfunding_translate_author</source>
+                <target>Översätt presentationen av upphovspersonen</target>
+            </trans-unit>
+            <trans-unit id="wxoZLD7">
+                <source>label.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Översätt belöningarna</target>
+            </trans-unit>
+            <trans-unit id="ayXuXdd">
+                <source>label.guided_step_crowdfunding_translate_description</source>
+                <target>Översätt beskrivningen</target>
+            </trans-unit>
+            <trans-unit id="PyrSajB">
+                <source>label.guided_step_crowdfunding_translate_done</source>
+                <target>Klart</target>
+            </trans-unit>
+            <trans-unit id="UkVbssN">
+                <source>label.guided_step_crowdfunding_translate_open</source>
+                <target>Dina kampanjer</target>
+            </trans-unit>
+            <trans-unit id="GwgCaQY">
+                <source>label.guided_step_crowdfunding_translate_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id=".f80QjT">
+                <source>label.guided_step_crowdfunding_translate_tabs</source>
+                <target>Välj språk</target>
+            </trans-unit>
+            <trans-unit id="cVnTIoX">
+                <source>label.guided_step_crowdfunding_translate_title</source>
+                <target>Översätt titeln</target>
+            </trans-unit>
+            <trans-unit id="i99y59p">
+                <source>label.guided_step_crowdfunding_trash_bin</source>
+                <target>Öppna papperskorgen</target>
+            </trans-unit>
+            <trans-unit id="2XSjGoo">
+                <source>label.guided_step_crowdfunding_trash_delete</source>
+                <target>Flytta till papperskorgen</target>
+            </trans-unit>
+            <trans-unit id="MWCl.8k">
+                <source>label.guided_step_crowdfunding_trash_done</source>
+                <target>Inget går förlorat av misstag</target>
+            </trans-unit>
+            <trans-unit id="a0hA5Ux">
+                <source>label.guided_step_crowdfunding_trash_open</source>
+                <target>Kampanjskärmen</target>
+            </trans-unit>
+            <trans-unit id="NPhUOMU">
+                <source>label.guided_step_crowdfunding_trash_purge</source>
+                <target>Ta bort permanent</target>
+            </trans-unit>
+            <trans-unit id="XOsvtWe">
+                <source>label.guided_step_crowdfunding_trash_restore</source>
+                <target>Återställ</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Öppningsbild</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Dold</target>
+            </trans-unit>
+            <trans-unit id="CXV._FX">
+                <source>label.i_contribute</source>
+                <target>Jag bidrar!</target>
+            </trans-unit>
+            <trans-unit id="Cp6DNFT">
+                <source>label.info_crowdfunding</source>
+                <target>Lista över alla kampanjer för gräsrotsfinansiering. Skapa, ändra eller ta bort en kampanj: mål, datum, presentation, belöningar, nyheter, medier och dess lotteri.</target>
+            </trans-unit>
+            <trans-unit id="dNmXFy9">
+                <source>label.last_day</source>
+                <target>Sista dagen!</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Begränsat antal</target>
+            </trans-unit>
+            <trans-unit id="k9iKpUW">
+                <source>label.limited_quantity_reached</source>
+                <target>Det begränsade antalet är slut</target>
+            </trans-unit>
+            <trans-unit id="1EQKEoy">
+                <source>label.lottery</source>
+                <target>Lotteri</target>
+            </trans-unit>
+            <trans-unit id="1AwkSUy">
+                <source>label.lottery_identifier</source>
+                <target>Lotteriets identifierare</target>
+            </trans-unit>
+            <trans-unit id="Iy19Ook">
+                <source>label.lottery_tickets</source>
+                <target>Lotter</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Medier</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Ändring</target>
+            </trans-unit>
+            <trans-unit id=".B3ED5Q">
+                <source>label.most_chosen</source>
+                <target>Mest vald</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Namn</target>
+            </trans-unit>
+            <trans-unit id="QiGcdrp">
+                <source>label.news</source>
+                <target>Nyheter</target>
+            </trans-unit>
+            <trans-unit id="l7Zf_4n">
+                <source>label.next_smiley</source>
+                <target>Jag bidrar till nästa smiley!</target>
+            </trans-unit>
+            <trans-unit id="XgVuHWL">
+                <source>label.no_contributor</source>
+                <target>Inga bidragsgivare</target>
+            </trans-unit>
+            <trans-unit id="3tvL1ry">
+                <source>label.no_counterpart</source>
+                <target>Inga belöningar</target>
+            </trans-unit>
+            <trans-unit id="pXagOfJ">
+                <source>label.no_crowdfunding</source>
+                <target>Inga gräsrotsfinansieringar</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Det finns tyvärr inga fler artiklar kvar</target>
+            </trans-unit>
+            <trans-unit id="z.q_kcu">
+                <source>label.no_news</source>
+                <target>Inga nyheter</target>
+            </trans-unit>
+            <trans-unit id="iPDiOQk">
+                <source>label.not_yet_drawn</source>
+                <target>Inte dragen ännu</target>
+            </trans-unit>
+            <trans-unit id="muuZZsq">
+                <source>label.only_left</source>
+                <target>Bara %count% kvar</target>
+            </trans-unit>
+            <trans-unit id="834lNkE">
+                <source>label.only_those_left_message</source>
+                <target>Bara de som har lämnat ett meddelande visas här</target>
+            </trans-unit>
+            <trans-unit id="ulZFQM6">
+                <source>label.ordered_quantity</source>
+                <target>Beställt antal</target>
+            </trans-unit>
+            <trans-unit id="z25PhN8">
+                <source>label.our_crowdfundings</source>
+                <target>Våra gräsrotsfinansieringar</target>
+            </trans-unit>
+            <trans-unit id="6BF3TkV">
+                <source>label.outof</source>
+                <target>av</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Position</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Presentation</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Kampanjen är inte öppen ännu: du är den enda som kan läsa sidan.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Pris</target>
+            </trans-unit>
+            <trans-unit id="f9Zrtfc">
+                <source>label.prize_name_crystal</source>
+                <target>Kristall</target>
+            </trans-unit>
+            <trans-unit id="u9IB2UX">
+                <source>label.prize_name_diamond</source>
+                <target>Diamant</target>
+            </trans-unit>
+            <trans-unit id="3mgQJly">
+                <source>label.prize_name_emerald</source>
+                <target>Smaragd</target>
+            </trans-unit>
+            <trans-unit id="f71KHwG">
+                <source>label.prize_name_platinum</source>
+                <target>Platina</target>
+            </trans-unit>
+            <trans-unit id="NAruLQv">
+                <source>label.prize_name_ruby</source>
+                <target>Rubin</target>
+            </trans-unit>
+            <trans-unit id="OLEiQQo">
+                <source>label.prize_rank</source>
+                <target>Vinstens plats</target>
+            </trans-unit>
+            <trans-unit id="vQtGepC">
+                <source>label.prizes</source>
+                <target>Vinster</target>
+            </trans-unit>
+            <trans-unit id="1QBj5KM">
+                <source>label.project</source>
+                <target>Projekt</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-kod</target>
+            </trans-unit>
+            <trans-unit id="SxGGYuv">
+                <source>label.quantity</source>
+                <target>Antal</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Återstående antal</target>
+            </trans-unit>
+            <trans-unit id="PcJ4rF3">
+                <source>label.requires_shipping</source>
+                <target>Kräver frakt</target>
+            </trans-unit>
+            <trans-unit id="BisWpdc">
+                <source>label.sample_contributor_message_1</source>
+                <target>Längtar efter att få händerna i leran!</target>
+            </trans-unit>
+            <trans-unit id="uMyQwAe">
+                <source>label.sample_contributor_message_2</source>
+                <target>Länge leve verkstaden.</target>
+            </trans-unit>
+            <trans-unit id="sB4EBWh">
+                <source>label.sample_contributor_message_3</source>
+                <target>För lördagskurserna, som mina barn älskar.</target>
+            </trans-unit>
+            <trans-unit id="T4J8VVm">
+                <source>label.sample_counterpart_bowl_description</source>
+                <target>En skål som är drejad och glaserad för hand, bränd i den nya ugnen och skickad hem till dig.</target>
+            </trans-unit>
+            <trans-unit id="sKHCEwG">
+                <source>label.sample_counterpart_bowl_title</source>
+                <target>En glaserad skål</target>
+            </trans-unit>
+            <trans-unit id="RYUBv5M">
+                <source>label.sample_counterpart_day_description</source>
+                <target>En dag vid drejskivan med oss, från lera till glasyr, och föremålen som du har gjort.</target>
+            </trans-unit>
+            <trans-unit id="EUTlK3z">
+                <source>label.sample_counterpart_day_title</source>
+                <target>En dag i verkstaden</target>
+            </trans-unit>
+            <trans-unit id="oK7ZflP">
+                <source>label.sample_counterpart_thanks_description</source>
+                <target>Ditt namn på verkstadens vägg och nyheter om ugnen vid varje bränning.</target>
+            </trans-unit>
+            <trans-unit id="vMmVF9E">
+                <source>label.sample_counterpart_thanks_title</source>
+                <target>Tack!</target>
+            </trans-unit>
+            <trans-unit id="zc41ew0">
+                <source>label.sample_crowdfunding_author</source>
+                <target>Två keramiker som sedan tio år håller till i en gammal lada, drejar bruksföremål och lär ut hantverket.</target>
+            </trans-unit>
+            <trans-unit id="cCVfEh6">
+                <source>label.sample_crowdfunding_description</source>
+                <target>Vår gamla ugn har bränt sina sista föremål. Hjälp oss att installera en ny, större och energisnålare, så att vi kan fortsätta dreja, glasera och hålla lördagskurserna.</target>
+            </trans-unit>
+            <trans-unit id="W3GGNVn">
+                <source>label.sample_crowdfunding_title</source>
+                <target>En ny ugn till keramikverkstaden</target>
+            </trans-unit>
+            <trans-unit id="GZpo4Hi">
+                <source>label.sample_crowdfunding_use_for</source>
+                <target>Den elektriska ugnen på 120 liter, inkopplingen av en elektriker och de eldfasta hyllorna som ska in i den.</target>
+            </trans-unit>
+            <trans-unit id="svywq0f">
+                <source>label.sample_news_content</source>
+                <target>Tack vare er har vi kunnat beställa: ugnen levereras i vår. Tack till er alla!</target>
+            </trans-unit>
+            <trans-unit id="FtHh_84">
+                <source>label.sample_news_title</source>
+                <target>Ugnen är beställd</target>
+            </trans-unit>
+            <trans-unit id="ZMs9.pW">
+                <source>label.sample_prize_description</source>
+                <target>Dras bland bidragsgivarna när kampanjen avslutas: ett serveringsfat som är format och glaserat i verkstaden.</target>
+            </trans-unit>
+            <trans-unit id="eJLUpBO">
+                <source>label.sample_prize_title</source>
+                <target>Ett stort signerat fat</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Avsnittets bakgrund</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Mörk</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Färgar avsnittet i full bredd – texterna, linjerna och knapparna i det inverteras automatiskt så att de går att läsa.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Ljusgrå</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Ingen (sidans bakgrund)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Huvudfärg</target>
+            </trans-unit>
+            <trans-unit id="WTG_sdU">
+                <source>label.slides</source>
+                <target>Bildspel</target>
+            </trans-unit>
+            <trans-unit id="B3H3lVW">
+                <source>label.ticket_number</source>
+                <target>Lottnummer</target>
+            </trans-unit>
+            <trans-unit id="ZYvVtBC">
+                <source>label.tickets_used</source>
+                <target>Bara några av lotterna visas i animationen, men alla är förstås med i dragningen.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Inte tillgänglig</target>
+            </trans-unit>
+            <trans-unit id="IYGCM0P">
+                <source>label.use</source>
+                <target>Användning</target>
+            </trans-unit>
+            <trans-unit id="9E9CdsW">
+                <source>label.use_for</source>
+                <target>Används till</target>
+            </trans-unit>
+            <trans-unit id="4aBckcp">
+                <source>label.video_url</source>
+                <target>Videons adress</target>
+            </trans-unit>
+            <trans-unit id="ruhhHj3">
+                <source>label.video_url_unknown</source>
+                <target>Adressen hör inte till någon känd videoplattform (YouTube, Vimeo, Dailymotion, TikTok).</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Videor</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Webbplats</target>
+            </trans-unit>
+            <trans-unit id="fYqAHL0">
+                <source>label.winner_ticket</source>
+                <target>Vinstlott</target>
+            </trans-unit>
+            <trans-unit id="hro5Y9n">
+                <source>label.winning_ticket</source>
+                <target>Vinstlott!</target>
+            </trans-unit>
+            <trans-unit id="7jzpD3i">
+                <source>label.youtube_or_upload</source>
+                <target>ANTINGEN videons adress på en plattform (YouTube, Vimeo, Dailymotion …) ELLER en videofil nedan</target>
+            </trans-unit>
+            <trans-unit id="1fbQEIp">
+                <source>text.counterparts_ended</source>
+                <target>Finansieringen är avslutad: de här belöningarna är inte längre tillgängliga.</target>
+            </trans-unit>
+            <trans-unit id="hyFlSD_">
+                <source>text.counterparts_not_started</source>
+                <target>Finansieringen har inte börjat ännu: de här belöningarna blir tillgängliga från och med den</target>
+            </trans-unit>
+            <trans-unit id="w_F5eaP">
+                <source>text.cover</source>
+                <target>Bilden som representerar kampanjen överallt där den nämns utan att vara öppnad: kortet i katalogen och länken som delas på sociala nätverk. Visas i sin helhet, beskärs aldrig. Bara en per kampanj.</target>
+            </trans-unit>
+            <trans-unit id="lMuHD.4">
+                <source>text.crowdfundings</source>
+                <target>Webbplatsens gräsrotsfinansieringar: upptäck varje projekt och dess belöningar, och stöd det online.</target>
+            </trans-unit>
+            <trans-unit id="ExVqe8o">
+                <source>text.hero</source>
+                <target>Bilden som kampanjens sida öppnas på, under dess titel. Katalogen och de sociala nätverken visar omslagsbilden ovan. Bara en per kampanj.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>En dold kampanj visas varken i listan, i webbplatskartan eller i varukorgen, och dess sida svarar 404: den läses med åtgärden Förhandsgranska.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Lägg till element UTAN medier/filer och lägg till dem efteråt, annars fungerar det inte.</target>
+            </trans-unit>
+            <trans-unit id="QsMOM4Y">
+                <source>text.lottery_information</source>
+                <target>Vissa belöningar ger rätt till ett antal lotter, vars vinster anges nedan.</target>
+            </trans-unit>
+            <trans-unit id="oBbhXg0">
+                <source>text.lottery_reminder</source>
+                <target>Genom att bidra till en gräsrotsfinansiering har du fått lotterna nedan:</target>
+            </trans-unit>
+            <trans-unit id="9pUi4A6">
+                <source>text.lottery_ticket_winner</source>
+                <target>Du har deltagit i ett lotteri kopplat till en gräsrotsfinansiering och du har vunnit!</target>
+            </trans-unit>
+            <trans-unit id="4wLfKIy">
+                <source>text.meta_crowdfundings</source>
+                <target>Gräsrotsfinansieringarna på %site%: upptäck varje projekt och dess belöningar, och stöd det online.</target>
+            </trans-unit>
+            <trans-unit id="KpQXqZC">
+                <source>text.qrcode</source>
+                <target>Att trycka på en affisch eller ett flygblad: den leder till kampanjens offentliga sida.</target>
+            </trans-unit>
+            <trans-unit id="mX8rxjn">
+                <source>text.slides</source>
+                <target>Bilderna som visas i sidans bildspel. För att visa samma bild som öppningsbild och i bildspelet laddar du upp den i båda fälten.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

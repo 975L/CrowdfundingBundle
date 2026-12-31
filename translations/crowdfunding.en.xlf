@@ -92,7 +92,7 @@
             </trans-unit>
             <trans-unit id="mjiMXgY">
                 <source>description.guided_step_crowdfunding_blocks_listing</source>
-                <target>A fourth block, "Campaigns", is not placed here but on an ordinary page of the site: it lists the open campaigns there with their progress, and keeps itself up to date.</target>
+                <target>A fourth block, "Crowdfunding campaigns", is not placed here but on an ordinary page of the site: it lists the open campaigns there with their progress, and keeps itself up to date.</target>
             </trans-unit>
             <trans-unit id="kmrhQv4">
                 <source>description.guided_step_crowdfunding_blocks_open</source>
@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="13LRffH">
                 <source>description.guided_step_crowdfunding_lottery_add</source>
-                <target>The "Lottery" section. Tick "Enable" and set the draw's date: the draw button stays greyed out until it has passed.</target>
+                <target>The "Lottery" section. Tick "Enable lottery" and set the draw's date: the draw button stays greyed out until it has passed.</target>
             </trans-unit>
             <trans-unit id="l5evlUU">
                 <source>description.guided_step_crowdfunding_lottery_done</source>
@@ -228,7 +228,7 @@
             </trans-unit>
             <trans-unit id="kTuxs8s">
                 <source>description.guided_step_crowdfunding_lottery_expand</source>
-                <target>A lottery just added shows open; once saved, it folds onto its title, which a click opens again. "Enable", the identifier, the draw's date and the prizes are all inside.</target>
+                <target>A lottery just added shows open; once saved, it folds onto its title, which a click opens again. "Enable lottery", the identifier, the draw's date and the prizes are all inside.</target>
             </trans-unit>
             <trans-unit id="sWi8KFW">
                 <source>description.guided_step_crowdfunding_lottery_open</source>
@@ -648,7 +648,7 @@
             </trans-unit>
             <trans-unit id="by.JcZR">
                 <source>label.crowdfunding_not_started</source>
-                <target>Crowdfuding not started</target>
+                <target>Crowdfunding not started</target>
             </trans-unit>
             <trans-unit id="AazpE_9">
                 <source>label.crowdfunding_social</source>

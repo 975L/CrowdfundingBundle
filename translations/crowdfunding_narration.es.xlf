@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="TBRFdVf">
                 <source>narration.guided_step_crowdfunding_blocks_listing</source>
-                <target>Un cuarto bloque lleva el nombre «Campañas». Ese no va en la ficha de una campaña sino en una página ordinaria del sitio, donde lista las campañas abiertas con su avance: una campaña abierta o cerrada desde el back-office aparece o desaparece de él sola.</target>
+                <target>Un cuarto bloque lleva el nombre «Financiación participativa». Ese no va en la ficha de una campaña sino en una página ordinaria del sitio, donde lista las campañas abiertas con su avance: una campaña abierta o cerrada desde el back-office aparece o desaparece de él sola.</target>
             </trans-unit>
             <trans-unit id="K.pUwda">
                 <source>narration.guided_step_crowdfunding_blocks_open</source>
@@ -164,7 +164,7 @@
             </trans-unit>
             <trans-unit id="DhIgb5x">
                 <source>narration.guided_step_crowdfunding_lottery_add</source>
-                <target>En la sección «Lotería», añada una. Marque «Activar» y fije la fecha del sorteo: el botón de sorteo queda atenuado mientras no haya pasado.</target>
+                <target>En la sección «Lotería», añada una. Marque «Activar la lotería» y fije la fecha del sorteo: el botón de sorteo queda atenuado mientras no haya pasado.</target>
             </trans-unit>
             <trans-unit id="69mg1rJ">
                 <source>narration.guided_step_crowdfunding_lottery_done</source>
@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="NeYgYnQ">
                 <source>narration.guided_step_crowdfunding_lottery_expand</source>
-                <target>Una lotería recién añadida se muestra abierta; una vez guardada, se pliega sobre su título, y un clic la vuelve a abrir. «Activar», el identificador, la fecha del sorteo y los premios están todos dentro.</target>
+                <target>Una lotería recién añadida se muestra abierta; una vez guardada, se pliega sobre su título, y un clic la vuelve a abrir. «Activar la lotería», el identificador, la fecha del sorteo y los premios están todos dentro.</target>
             </trans-unit>
             <trans-unit id="yVh0c_B">
                 <source>narration.guided_step_crowdfunding_lottery_open</source>

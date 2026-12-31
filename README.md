@@ -82,7 +82,7 @@ Add CrowdfundingBundle on top of the shared [UiBundle](https://github.com/975L/U
 - Sitemap generation (index and campaign pages), via ConfigBundle's `SitemapProviderInterface`
 - Running campaigns and their news offered to SocialBundle's publication, via UiBundle's
   `SocialContentSourceInterface` — see [posting a campaign](#posting-a-campaign-and-its-news)
-- Its own `crowdfunding` translation catalogue, in English, French and Spanish
+- Its own `crowdfunding` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish
 - A demo dataset (UiBundle's `DemoFixtureProviderInterface`): an open campaign with its pictures, three tiers, a news and eight contributors — pictures keyed `crowdfunding/<slug>` by the site, the generic placeholder pool otherwise
 - Stylesheet and Stimulus barrel contributed to UiBundle's registries — nothing to register by hand
 - Campaign pages composed in the back office with UiBundle's block kinds (`HasBlocksInterface`), plus
@@ -526,7 +526,7 @@ this bundle uploads nothing there any more.
 
 ## Translations
 
-The bundle ships `translations/crowdfunding.{en,fr,es}.xlf` and resolves every label in its own
+The bundle ships `translations/crowdfunding.<locale>.xlf` and resolves every label in its own
 **`crowdfunding`** domain. Its wordings were read from ShopBundle's `shop` domain until 07/09/2026, which
 left every page showing raw keys on a site running a campaign without the shop — see
 [UPGRADE.md](UPGRADE.md) if you had overridden any of them.

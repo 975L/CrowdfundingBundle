@@ -92,7 +92,7 @@
             </trans-unit>
             <trans-unit id="mjiMXgY">
                 <source>description.guided_step_crowdfunding_blocks_listing</source>
-                <target>Un quatrième bloc, « Campagnes », ne se pose pas ici mais sur une page ordinaire du site : il y liste les campagnes ouvertes avec leur avancement, et se met à jour tout seul.</target>
+                <target>Un quatrième bloc, « Financements participatifs », ne se pose pas ici mais sur une page ordinaire du site : il y liste les campagnes ouvertes avec leur avancement, et se met à jour tout seul.</target>
             </trans-unit>
             <trans-unit id="kmrhQv4">
                 <source>description.guided_step_crowdfunding_blocks_open</source>
@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="13LRffH">
                 <source>description.guided_step_crowdfunding_lottery_add</source>
-                <target>Section « Loterie ». Cochez « Activer » et fixez la date du tirage : le bouton de tirage reste grisé tant qu'elle n'est pas passée.</target>
+                <target>Section « Loterie ». Cochez « Activer la loterie » et fixez la date du tirage : le bouton de tirage reste grisé tant qu'elle n'est pas passée.</target>
             </trans-unit>
             <trans-unit id="l5evlUU">
                 <source>description.guided_step_crowdfunding_lottery_done</source>
@@ -228,7 +228,7 @@
             </trans-unit>
             <trans-unit id="kTuxs8s">
                 <source>description.guided_step_crowdfunding_lottery_expand</source>
-                <target>Une loterie qui vient d'être ajoutée s'affiche ouverte ; enregistrée, elle se replie sur son titre, qu'un clic rouvre. « Activer », l'identifiant, la date du tirage et les lots sont tous à l'intérieur.</target>
+                <target>Une loterie qui vient d'être ajoutée s'affiche ouverte ; enregistrée, elle se replie sur son titre, qu'un clic rouvre. « Activer la loterie », l'identifiant, la date du tirage et les lots sont tous à l'intérieur.</target>
             </trans-unit>
             <trans-unit id="sWi8KFW">
                 <source>description.guided_step_crowdfunding_lottery_open</source>
@@ -1188,7 +1188,7 @@
             </trans-unit>
             <trans-unit id="pXagOfJ">
                 <source>label.no_crowdfunding</source>
-                <target>Pas de financements participatif</target>
+                <target>Pas de financement participatif</target>
             </trans-unit>
             <trans-unit id="nGq_qPJ">
                 <source>label.no_more_items_available</source>

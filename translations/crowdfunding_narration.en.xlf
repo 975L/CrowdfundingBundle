@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="TBRFdVf">
                 <source>narration.guided_step_crowdfunding_blocks_listing</source>
-                <target>A fourth block is named "Campaigns". That one does not go on a campaign's own page but on an ordinary page of the site, where it lists the open campaigns with their progress - a campaign opened or closed from the back office shows up or drops off on its own.</target>
+                <target>A fourth block is named "Crowdfunding campaigns". That one does not go on a campaign's own page but on an ordinary page of the site, where it lists the open campaigns with their progress - a campaign opened or closed from the back office shows up or drops off on its own.</target>
             </trans-unit>
             <trans-unit id="K.pUwda">
                 <source>narration.guided_step_crowdfunding_blocks_open</source>
@@ -164,7 +164,7 @@
             </trans-unit>
             <trans-unit id="DhIgb5x">
                 <source>narration.guided_step_crowdfunding_lottery_add</source>
-                <target>In the "Lottery" section, add one. Tick "Enable" and set the draw's date: the draw button stays greyed out until it has passed.</target>
+                <target>In the "Lottery" section, add one. Tick "Enable lottery" and set the draw's date: the draw button stays greyed out until it has passed.</target>
             </trans-unit>
             <trans-unit id="69mg1rJ">
                 <source>narration.guided_step_crowdfunding_lottery_done</source>
@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="NeYgYnQ">
                 <source>narration.guided_step_crowdfunding_lottery_expand</source>
-                <target>A lottery just added shows open; once saved, it folds onto its title, and a click opens it again. "Enable", the identifier, the draw's date and the prizes are all inside.</target>
+                <target>A lottery just added shows open; once saved, it folds onto its title, and a click opens it again. "Enable lottery", the identifier, the draw's date and the prizes are all inside.</target>
             </trans-unit>
             <trans-unit id="yVh0c_B">
                 <source>narration.guided_step_crowdfunding_lottery_open</source>
