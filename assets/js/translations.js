@@ -67,5 +67,17 @@ export default {
         "draw.date": "Arvontapäivä",
         "failed.draw.winner": "Voittajaa ei voitu arpoa. Yritä uudelleen.",
         "name": "Nimi"
+    },
+    "da": {
+        "anonymous": "Anonym",
+        "draw.date": "Dato for lodtrækningen",
+        "failed.draw.winner": "Der kunne ikke trækkes en vinder. Prøv igen.",
+        "name": "Navn"
+    },
+    "pl": {
+        "anonymous": "Anonim",
+        "draw.date": "Data losowania",
+        "failed.draw.winner": "Nie udało się wylosować zwycięzcy. Spróbuj ponownie.",
+        "name": "Imię i nazwisko"
     }
 };

@@ -82,7 +82,7 @@ Add CrowdfundingBundle on top of the shared [UiBundle](https://github.com/975L/U
 - Sitemap generation (index and campaign pages), via ConfigBundle's `SitemapProviderInterface`
 - Running campaigns and their news offered to SocialBundle's publication, via UiBundle's
   `SocialContentSourceInterface` — see [posting a campaign](#posting-a-campaign-and-its-news)
-- Its own `crowdfunding` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish
+- Its own `crowdfunding` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian, Finnish, Danish and Polish
 - A demo dataset (UiBundle's `DemoFixtureProviderInterface`): an open campaign with its pictures, three tiers, a news and eight contributors — pictures keyed `crowdfunding/<slug>` by the site, the generic placeholder pool otherwise
 - Stylesheet and Stimulus barrel contributed to UiBundle's registries — nothing to register by hand
 - Campaign pages composed in the back office with UiBundle's block kinds (`HasBlocksInterface`), plus

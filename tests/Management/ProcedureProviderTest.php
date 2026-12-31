@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 
 class ProcedureProviderTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
 
     // Reads the bundle's own config/procedures.json and turns each row into a slug + title + body entry
     public function testGetProceduresReturnsOneEntryPerJsonRow(): void

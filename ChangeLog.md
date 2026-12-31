@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.20.0
+
+Interface in Danish and Polish
+
+- Interface in Danish and Polish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Lottery wheel and procedures: in the same languages (31/12/2026)
+
 ## v1.19.0
 
 Interface in seven more languages

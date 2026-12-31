@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 // The wheel's own wording, written by JS after a fetch where a Twig |trans never reaches: a locale dropped falls back to English, a missing key renders raw to the visitor
 class TranslationsJsTest extends TestCase
 {
-    private const array LOCALES = ['en', 'es', 'fr', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+    private const array LOCALES = ['en', 'es', 'fr', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
 
     public function testEveryShippedLocaleIsPresent(): void
     {
