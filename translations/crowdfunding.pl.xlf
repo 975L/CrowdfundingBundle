@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>Kampania jest dostępna w witrynie od chwili utworzenia i widoczna między dwiema datami. Następne ścieżki ją uzupełniają: jej obrazy, nagrody i loterię.</target>
+                <target>Kampania jest utworzona i ukryta, dopóki nie zostanie otwarta dla publiczności, a potem widoczna między dwiema datami. Następne ścieżki ją uzupełniają: jej obrazy, nagrody i loterię.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

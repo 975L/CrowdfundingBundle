@@ -1,0 +1,1491 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="crowdfunding.en.xlf">
+        <body>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Възстановяване</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Превеждане</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Кошче</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Преглед на сайта</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Кампанията „%title%“, медийните ѝ файлове, наградите, тегленията на жребий и получените приноси се изтриват окончателно. Нищо не може да ги върне.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Кампанията „%title%“ напуска списъка и отива в кошчето, като запазва цялото си съдържание. Оттам може да се възстанови.</target>
+            </trans-unit>
+            <trans-unit id="sQAXnjB">
+                <source>description.counterparts_oversold</source>
+                <target>Награди, платени над тиража им: %count% (%titles%), защото две плащания са пристигнали едновременно. Поддръжниците са платили: решете какво да получат, после увеличете ограничението на наградата.</target>
+            </trans-unit>
+            <trans-unit id="m0zKYk1">
+                <source>description.guided_project_crowdfunding_blocks</source>
+                <target>Всичко, което полетата на формуляра не казват, се пише в блокове, със същия редактор, който служи и за страниците на сайта.</target>
+            </trans-unit>
+            <trans-unit id="LqUplER">
+                <source>description.guided_project_crowdfunding_campaign</source>
+                <target>Целта, датите, представянето и авторът: това, което една кампания е, преди да има какво да предложи.</target>
+            </trans-unit>
+            <trans-unit id="Bo1XOJ3">
+                <source>description.guided_project_crowdfunding_counterpart</source>
+                <target>Какво получава поддръжникът срещу дарението си, с неговата сума и, ако е нужно, с броя на наличните екземпляри.</target>
+            </trans-unit>
+            <trans-unit id="fZI4Y5X">
+                <source>description.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Изпращане по пощата на дължимите на поддръжниците награди и отбелязването им като изпратени, за да получи всеки известие</target>
+            </trans-unit>
+            <trans-unit id=".E7he3K">
+                <source>description.guided_project_crowdfunding_draw_video</source>
+                <target>След като тегленето е заснето, видеото се качва към томболата или, ако файлът е твърде голям, към кампанията с адрес в YouTube.</target>
+            </trans-unit>
+            <trans-unit id="rFPdrwq">
+                <source>description.guided_project_crowdfunding_lottery</source>
+                <target>Дата на теглене и печалби. Билетите се продават като награди, а тегленето се провежда на публичната страница на томболата.</target>
+            </trans-unit>
+            <trans-unit id="urDtbec">
+                <source>description.guided_project_crowdfunding_media</source>
+                <target>Снимките и видеоклиповете на публичната страница: кампания, която не се вижда, е кампания, която никой не финансира.</target>
+            </trans-unit>
+            <trans-unit id="eFr0snj">
+                <source>description.guided_project_crowdfunding_news</source>
+                <target>Новината се публикува от публичната страница на кампанията, от нейния организатор. Поправя се и се изтрива тук, на страницата за редактиране на кампанията.</target>
+            </trans-unit>
+            <trans-unit id="sgyVhOY">
+                <source>description.guided_project_crowdfunding_publish</source>
+                <target>Кампанията се пише скрита: извън списъка, картата на сайта и количката, а страницата ѝ отговаря с 404. Преглежда се така, както посетителят ще я прочете, и после се открива.</target>
+            </trans-unit>
+            <trans-unit id="uvTTZEI">
+                <source>description.guided_project_crowdfunding_translate</source>
+                <target>Същата кампания, разказана на друг език: само текстовете са нейни, а целта, валутата и датите са едни и същи навсякъде.</target>
+            </trans-unit>
+            <trans-unit id="_lmRooz">
+                <source>description.guided_project_crowdfunding_trash</source>
+                <target>Изтриването изисква две действия и два екрана: първото се отменя от кошчето, второто не може да се отмени.</target>
+            </trans-unit>
+            <trans-unit id="wJ18L1_">
+                <source>description.guided_step_crowdfunding_blocks_add</source>
+                <target>Секция „Блокове“, най-долу във формуляра. Текстове, изображения, бутони, таблици: същите като на страница от сайта, плюс категория „Групово финансиране“. Три от тях са специално за тази кампания и я четат, вместо да я преписват: Визуални материали на кампанията, Награди на кампанията и Томбола на кампанията.</target>
+            </trans-unit>
+            <trans-unit id="gxuhOnD">
+                <source>description.guided_step_crowdfunding_blocks_done</source>
+                <target>Блоковете се показват на публичната страница, под представянето и наградите.</target>
+            </trans-unit>
+            <trans-unit id="DDEqPtb">
+                <source>description.guided_step_crowdfunding_blocks_edit</source>
+                <target>Моливът на реда на кампанията, която ще допълвате.</target>
+            </trans-unit>
+            <trans-unit id="mjiMXgY">
+                <source>description.guided_step_crowdfunding_blocks_listing</source>
+                <target>Четвърти блок, „Кампании за групово финансиране“, не се поставя тук, а на обикновена страница от сайта: там той изброява отворените кампании с напредъка им и се обновява сам.</target>
+            </trans-unit>
+            <trans-unit id="kmrhQv4">
+                <source>description.guided_step_crowdfunding_blocks_open</source>
+                <target>Блоковете на кампанията се съставят на страницата ѝ за редактиране, под полетата, които я описват.</target>
+            </trans-unit>
+            <trans-unit id="6pMhcxi">
+                <source>description.guided_step_crowdfunding_campaign_author</source>
+                <target>Кой стои зад проекта. Името, представянето и сайтът се показват заедно на страницата: поддръжникът дава на човек, а не на каса.</target>
+            </trans-unit>
+            <trans-unit id="_t4ilip">
+                <source>description.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Преди тази дата кампанията не приема приноси: наградите ѝ още не могат да се добавят в количката.</target>
+            </trans-unit>
+            <trans-unit id="Hgr3gSY">
+                <source>description.guided_step_crowdfunding_campaign_currency</source>
+                <target>Трибуквеният код на валутата на кампанията (EUR). Полето е задължително: без него запазването се отказва.</target>
+            </trans-unit>
+            <trans-unit id="HRKqvMA">
+                <source>description.guided_step_crowdfunding_campaign_description</source>
+                <target>Уводният текст в горната част на публичната страница. Кажете в няколко реда какво искате да направите и защо; подробностите се съставят по-долу, в блокове.</target>
+            </trans-unit>
+            <trans-unit id="fHTZh3T">
+                <source>description.guided_step_crowdfunding_campaign_done</source>
+                <target>Кампанията е създадена, скрита, докато не я отворите за публиката, а после видима между двете си дати. Следващите проекти я допълват: изображенията, наградите, томболата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="aYILjEa">
+                <source>description.guided_step_crowdfunding_campaign_end_date</source>
+                <target>След тази дата кампанията вече не приема приноси: наградите ѝ повече не могат да се добавят в количката.</target>
+            </trans-unit>
+            <trans-unit id="_M0S4bg">
+                <source>description.guided_step_crowdfunding_campaign_goal</source>
+                <target>Сумата, която трябва да се събере. С нея лентата за напредък на публичната страница сравнява сбора на вече получените приноси.</target>
+            </trans-unit>
+            <trans-unit id="L5sz.S5">
+                <source>description.guided_step_crowdfunding_campaign_new</source>
+                <target>Бутонът над списъка отваря празен формуляр. В него е всичко: кампанията, медийните ѝ файлове, наградите, томболата и блоковете ѝ.</target>
+            </trans-unit>
+            <trans-unit id="8E51Ewv">
+                <source>description.guided_step_crowdfunding_campaign_open</source>
+                <target>Тук са изброени всички кампании на сайта, като най-отгоре е тази, която приключва най-късно.</target>
+            </trans-unit>
+            <trans-unit id="8MwwlvA">
+                <source>description.guided_step_crowdfunding_campaign_slug</source>
+                <target>Попълва се сам от заглавието. След като кампанията е споделена, не го променяйте повече: вече разпространените линкове ще спрат да работят.</target>
+            </trans-unit>
+            <trans-unit id="jpUn2Je">
+                <source>description.guided_step_crowdfunding_campaign_title</source>
+                <target>Това е името, под което кампанията се появява навсякъде: в списъка, на страницата ѝ, в количката и в имейлите до поддръжниците.</target>
+            </trans-unit>
+            <trans-unit id="QQuS8Ai">
+                <source>description.guided_step_crowdfunding_counterpart_add</source>
+                <target>Секция „Награди“. Дайте ѝ заглавие, сума и описание: това чете поддръжникът, преди да избере.</target>
+            </trans-unit>
+            <trans-unit id=".x5B8xo">
+                <source>description.guided_step_crowdfunding_counterpart_done</source>
+                <target>Наградата се добавя в количката като всеки друг артикул. Плащането се приема от магазина: този бъндъл никога не борави с пари.</target>
+            </trans-unit>
+            <trans-unit id="BKuv7RS">
+                <source>description.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Моливът на реда на кампанията, към която е наградата.</target>
+            </trans-unit>
+            <trans-unit id="J25OJ4u">
+                <source>description.guided_step_crowdfunding_counterpart_expand</source>
+                <target>Добавената награда се свива до заглавието си. Отворете я: цената, ограниченото количество и датата на доставка са вътре. Заглавието и цената предлагат често използвани стойности още при първия въведен знак: те са само предложения и не ви задължават с нищо.</target>
+            </trans-unit>
+            <trans-unit id="qWM59CT">
+                <source>description.guided_step_crowdfunding_counterpart_open</source>
+                <target>Наградата принадлежи на кампания и се създава на нейната страница за редактиране: отделен екран за награди няма.</target>
+            </trans-unit>
+            <trans-unit id="_0dRlZp">
+                <source>description.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Ограниченото количество сваля наградата от продажба, щом се изчерпи, а количката отказва поръчка за повече от останалото. Оставете празно, за да няма ограничение: нулата я сваля от продажба.</target>
+            </trans-unit>
+            <trans-unit id="R0CBLKw">
+                <source>description.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Поставете отметка, ако наградата е предмет, който се изпраща по пощата: тогава поръчката ѝ отива при тези, които се изпращат от екрана с количките. Без отметка наградата е дигитална. Очакваната доставка казва на поддръжниците кога да я чакат.</target>
+            </trans-unit>
+            <trans-unit id="i7ZTeEy">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Отбелязаният принос излиза от поръчките, чакащи изпращане. Поръчка, в която има и продукти от магазина, се приключва едва когато и те бъдат изпратени, със съседния бутон.</target>
+            </trans-unit>
+            <trans-unit id="GfSdpun">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Награда се дължи само за платен принос; този филтър отсява незавършените колички и поръчките, които така и не са платени.</target>
+            </trans-unit>
+            <trans-unit id="zWDTKXW">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Лист с етикети, отворен в друг раздел, за всичко, което остава да се изпрати: наградите са там редом с продуктите от магазина.</target>
+            </trans-unit>
+            <trans-unit id="Xod9Z.C">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Приносът е поръчка като всяка друга: наградите му се изпращат от екрана с количките, а не от този с кампаниите.</target>
+            </trans-unit>
+            <trans-unit id="xXlZzJx">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>На реда на приноса, който току-що опаковахте. Бутонът се показва само при платена поръчка, чиито награди трябва да се изпратят и още не са отбелязани; щракването записва изпращането и известява поддръжника по имейл.</target>
+            </trans-unit>
+            <trans-unit id="pBi5ebg">
+                <source>description.guided_step_crowdfunding_draw_video_done</source>
+                <target>Печелившите вече са получили имейла си, изпратен в момента на тегленето. Видеото е това, което виждат всички останали: остава да го обявите, ръчно, в социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="nozqyBG">
+                <source>description.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Моливът на реда на кампанията, чиято томбола току-що е изтеглена.</target>
+            </trans-unit>
+            <trans-unit id="uJINwgx">
+                <source>description.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Секция „Томбола“, тази, която току-що изтеглихте. Отворете я: полето ѝ „Видеоклипове“ е свито вътре.</target>
+            </trans-unit>
+            <trans-unit id="yUyQkUz">
+                <source>description.guided_step_crowdfunding_draw_video_open</source>
+                <target>Видеото от тегленето се качва към кампанията, в която е томболата, както и всичко останало.</target>
+            </trans-unit>
+            <trans-unit id="LjfF0xf">
+                <source>description.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Полето ѝ „Видеоклипове“ приема само качен файл. Тогава видеото се показва под печалбите, на страницата на тегленето, където поддръжниците ще го търсят.</target>
+            </trans-unit>
+            <trans-unit id="vEi1b6q">
+                <source>description.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>За твърде голям файл: публикувайте го във видеоплатформа (YouTube, Vimeo, Dailymotion…), после поставете адреса му при видеоклиповете на кампанията, в секция „Медия“. От двете полета само това го приема.</target>
+            </trans-unit>
+            <trans-unit id="13LRffH">
+                <source>description.guided_step_crowdfunding_lottery_add</source>
+                <target>Секция „Томбола“. Поставете отметка на „Активиране на томболата“ и задайте датата на тегленето: бутонът за теглене остава неактивен, докато тя не мине.</target>
+            </trans-unit>
+            <trans-unit id="l5evlUU">
+                <source>description.guided_step_crowdfunding_lottery_done</source>
+                <target>Самото теглене не става тук: провежда се на публичната страница на томболата, на определената дата, и само вие виждате бутона там. Заснемете го: процедурата „Заснемане и публикуване на теглене на томбола“ обяснява как и защо няма втори дубъл.</target>
+            </trans-unit>
+            <trans-unit id="inMyLuT">
+                <source>description.guided_step_crowdfunding_lottery_edit</source>
+                <target>Моливът на реда на кампанията, в която е томболата.</target>
+            </trans-unit>
+            <trans-unit id="kTuxs8s">
+                <source>description.guided_step_crowdfunding_lottery_expand</source>
+                <target>Току-що добавената томбола се показва отворена; след запазване се свива до заглавието си, а едно щракване я отваря отново. „Активиране на томболата“, идентификаторът, датата на тегленето и печалбите са вътре.</target>
+            </trans-unit>
+            <trans-unit id="sWi8KFW">
+                <source>description.guided_step_crowdfunding_lottery_open</source>
+                <target>Томболата принадлежи на кампания: билетите ѝ са приноси, а тегленето ѝ възнаграждава онези, които са дали.</target>
+            </trans-unit>
+            <trans-unit id="yv7V5uv">
+                <source>description.guided_step_crowdfunding_lottery_prizes</source>
+                <target>По една печалба за всеки ранг, от първия до последния. Билетът печели само веднъж: вече изтеглен билет се изважда от следващите тегления. И заглавието на печалбата предлага няколко имена при въвеждане, които можете свободно да замените.</target>
+            </trans-unit>
+            <trans-unit id="AcMOgkG">
+                <source>description.guided_step_crowdfunding_media_cover</source>
+                <target>Едно изображение – това, с което каталогът и социалните мрежи показват кампанията. Показва се цяло, никога изрязано.</target>
+            </trans-unit>
+            <trans-unit id="PvP917x">
+                <source>description.guided_step_crowdfunding_media_done</source>
+                <target>Публичната страница показва вашите изображения. Няма какво повече да се публикува: запазеното е онлайн.</target>
+            </trans-unit>
+            <trans-unit id="zOOKTt9">
+                <source>description.guided_step_crowdfunding_media_edit</source>
+                <target>Моливът на реда на кампанията, която ще илюстрирате.</target>
+            </trans-unit>
+            <trans-unit id="wO25COi">
+                <source>description.guided_step_crowdfunding_media_hero</source>
+                <target>Едно изображение – това, с което се отваря страницата на кампанията, поставено под заглавието ѝ.</target>
+            </trans-unit>
+            <trans-unit id="OyJ02qF">
+                <source>description.guided_step_crowdfunding_media_open</source>
+                <target>Изображенията на кампанията се качват на нейната собствена страница за редактиране: това е един-единствен формуляр, в който е събрано всичко, което я съставя.</target>
+            </trans-unit>
+            <trans-unit id="eZVMvUv">
+                <source>description.guided_step_crowdfunding_media_photos</source>
+                <target>Секция „Медия“. Всяко добавено изображение се показва на публичната страница в реда, в който ги подредите. Първото е това, което се вижда най-напред.</target>
+            </trans-unit>
+            <trans-unit id="h8uTQLk">
+                <source>description.guided_step_crowdfunding_media_videos</source>
+                <target>Точно отдолу. Видеото на кампанията приема качен файл или, по-просто, идентификатор от YouTube – това, което следва след v= в адреса на видеото: това е пътят за тежък файл.</target>
+            </trans-unit>
+            <trans-unit id="h56Q.Qc">
+                <source>description.guided_step_crowdfunding_news_done</source>
+                <target>Поправката се вижда веднага на страницата на кампанията. Нова новина се публикува от публичната страница, а не от този екран: вижте процедурата „Публикуване на новина за кампанията“.</target>
+            </trans-unit>
+            <trans-unit id="LDsJslP">
+                <source>description.guided_step_crowdfunding_news_edit</source>
+                <target>Отворете кампанията, чиято новина трябва да се поправи.</target>
+            </trans-unit>
+            <trans-unit id="34zwwM1">
+                <source>description.guided_step_crowdfunding_news_expand</source>
+                <target>Новината се свива до заглавието си. Отворете я: заглавието и текстът са вътре и се поправят като всяко друго поле.</target>
+            </trans-unit>
+            <trans-unit id="3XzUlLc">
+                <source>description.guided_step_crowdfunding_news_fieldset</source>
+                <target>Тук са всички новини на кампанията, най-новата най-отгоре. Оттук новината може и да се изтрие.</target>
+            </trans-unit>
+            <trans-unit id="MEKl1be">
+                <source>description.guided_step_crowdfunding_news_open</source>
+                <target>Новините принадлежат на кампания и се поправят на нейната страница за редактиране: отделен екран за новини няма.</target>
+            </trans-unit>
+            <trans-unit id="l6S1nwM">
+                <source>description.guided_step_crowdfunding_publish_done</source>
+                <target>Тя може да бъде скрита отново по всяко време със същия превключвател: излиза от списъка и страницата ѝ пак отговаря с 404, без да губи нищо от съдържанието си.</target>
+            </trans-unit>
+            <trans-unit id="vKwabam">
+                <source>description.guided_step_crowdfunding_publish_edit</source>
+                <target>Отново в списъка, моливът отваря формуляра на кампанията.</target>
+            </trans-unit>
+            <trans-unit id="Oy9jAW1">
+                <source>description.guided_step_crowdfunding_publish_hidden</source>
+                <target>Точно под заглавието. Изключете го и кампанията влиза в списъка, картата на сайта и количката, а страницата ѝ се отваря.</target>
+            </trans-unit>
+            <trans-unit id="8MqHMdX">
+                <source>description.guided_step_crowdfunding_publish_open</source>
+                <target>Всички кампании на сайта, отворени или не: тази, която ще публикувате, е сред тях.</target>
+            </trans-unit>
+            <trans-unit id="GOb7cyi">
+                <source>description.guided_step_crowdfunding_publish_preview</source>
+                <target>Бутонът с око отваря страницата на кампанията в нов раздел така, както посетителят ще я прочете – без кеша на блоковете и с лента, която казва, че още не е отворена.</target>
+            </trans-unit>
+            <trans-unit id="8ZMso2I">
+                <source>description.guided_step_crowdfunding_publish_qrcode</source>
+                <target>Кодът, който води до публичната страница, за печат на плакат или листовка.</target>
+            </trans-unit>
+            <trans-unit id="CFl_OS0">
+                <source>description.guided_step_crowdfunding_publish_reopen</source>
+                <target>Запазването ви върна в списъка. Отворете отново кампанията с молива: QR кодът се показва само във формуляра ѝ.</target>
+            </trans-unit>
+            <trans-unit id="8GOQRdX">
+                <source>description.guided_step_crowdfunding_publish_social</source>
+                <target>Колоната „Социални мрежи“ показва за всяка кампания дали е запазена за чернова на публикация, или на коя дата е публикувана.</target>
+            </trans-unit>
+            <trans-unit id="XNWHIBI">
+                <source>description.guided_step_crowdfunding_publish_visit</source>
+                <target>Бутонът за преглед отстъпи място на външен линк: страницата на кампанията вече е тази, която всички четат.</target>
+            </trans-unit>
+            <trans-unit id="knjiybj">
+                <source>description.guided_step_crowdfunding_translate_action</source>
+                <target>Бутонът отваря кампанията направо на първия език за превод. Той се показва само ако сайтът има повече от един език.</target>
+            </trans-unit>
+            <trans-unit id="CQUjcHf">
+                <source>description.guided_step_crowdfunding_translate_assistant</source>
+                <target>Под разказа този бутон иска от асистента да преведе текста на този език. Прочетете предложението му, преди да запазите. Бутонът се показва само ако асистентът е конфигуриран.</target>
+            </trans-unit>
+            <trans-unit id="6sdOqaV">
+                <source>description.guided_step_crowdfunding_translate_author</source>
+                <target>Името и сайтът остават същите на всички езици: превежда се само представянето.</target>
+            </trans-unit>
+            <trans-unit id="FgKT0M2">
+                <source>description.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Тук се превежда всяка награда, а след това новините и печалбите. Нищо не се добавя и не се премахва тук: промяната би засегнала всички езици едновременно.</target>
+            </trans-unit>
+            <trans-unit id="3hM5z33">
+                <source>description.guided_step_crowdfunding_translate_description</source>
+                <target>Разказът на кампанията. Това, което остава в квадратни скоби, се показва на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="J5it9BS">
+                <source>description.guided_step_crowdfunding_translate_done</source>
+                <target>Кампанията се чете на този език на преведения си адрес.</target>
+            </trans-unit>
+            <trans-unit id="_vLONVV">
+                <source>description.guided_step_crowdfunding_translate_open</source>
+                <target>Преводът започва от списъка с кампаниите.</target>
+            </trans-unit>
+            <trans-unit id="g87OOMd">
+                <source>description.guided_step_crowdfunding_translate_tabs</source>
+                <target>Разделите превключват от един език на друг, като първият е този, на който е написана кампанията.</target>
+            </trans-unit>
+            <trans-unit id="9XCXN6D">
+                <source>description.guided_step_crowdfunding_translate_title</source>
+                <target>Заглавието в квадратни скоби е това на изходния език. Докато не бъде преведено, кампанията не се обявява на търсачките на този език.</target>
+            </trans-unit>
+            <trans-unit id="iNzzZZT">
+                <source>description.guided_step_crowdfunding_trash_bin</source>
+                <target>Над списъка бутонът „Кошче“ показва кампаниите, извадени от него, и само тях.</target>
+            </trans-unit>
+            <trans-unit id="0tj3CPQ">
+                <source>description.guided_step_crowdfunding_trash_delete</source>
+                <target>Бутонът с кашон на реда на кампанията. Той иска потвърждение, после вади кампанията от списъка: страницата ѝ отговаря с 410, а тя запазва цялото си съдържание. Отметнете няколко кампании и „Преместване в кошчето“, за да ги преместите заедно.</target>
+            </trans-unit>
+            <trans-unit id="5CL1y0.">
+                <source>description.guided_step_crowdfunding_trash_done</source>
+                <target>Докато кампанията е в кошчето, тя може да се върне. Изпразването му е отделно решение, което се взема ред по ред.</target>
+            </trans-unit>
+            <trans-unit id="We..oY8">
+                <source>description.guided_step_crowdfunding_trash_open</source>
+                <target>Кампанията, която ще премахнете, е в този списък.</target>
+            </trans-unit>
+            <trans-unit id="kZI5Ik8">
+                <source>description.guided_step_crowdfunding_trash_purge</source>
+                <target>Последното действие и единственото, което не може да се отмени: кампанията, медийните ѝ файлове, наградите, тегленията и получените приноси изчезват завинаги, а на адреса ѝ остава пренасочване gone. Отметнете няколко кампании, за да изпразните кошчето наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="UI0HAAt">
+                <source>description.guided_step_crowdfunding_trash_restore</source>
+                <target>Връща кампанията с всичко, което още съдържа. Тя се връща скрита, защото при преместването ѝ в кошчето превключвателят ѝ е бил включен.</target>
+            </trans-unit>
+            <trans-unit id="W6mSS0W">
+                <source>flash.counterparts_kept_subscribed</source>
+                <target>Запазени награди, защото вече има поддръжници, избрали ги: %counterparts%</target>
+            </trans-unit>
+            <trans-unit id="_8DWjT5">
+                <source>flash.crowdfunding_deleted_permanently</source>
+                <target>Кампанията е изтрита окончателно, с всичко, което съдържаше.</target>
+            </trans-unit>
+            <trans-unit id="lKWAzmQ">
+                <source>flash.crowdfunding_restored</source>
+                <target>Кампанията е възстановена, но скрита: отворете я, след като съставите страницата ѝ наново.</target>
+            </trans-unit>
+            <trans-unit id="O5f2GCG">
+                <source>flash.lotteries_kept_drawn</source>
+                <target>Запазени томболи, защото за тях вече са продадени билети: %lotteries%</target>
+            </trans-unit>
+            <trans-unit id="Gc5WKsr">
+                <source>label.add_news</source>
+                <target>Добавяне на новината</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>добавено!</target>
+            </trans-unit>
+            <trans-unit id="8F16cl6">
+                <source>label.allocated</source>
+                <target>Разпределени билети</target>
+            </trans-unit>
+            <trans-unit id="f7uZKuS">
+                <source>label.amount_achieved</source>
+                <target>Събрана сума</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Котва</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Кратък идентификатор, с който менюто да води до тази секция (напр. "financements"). Празно = извежда се от заглавието.</target>
+            </trans-unit>
+            <trans-unit id="rB0F4ao">
+                <source>label.anonymous</source>
+                <target>Анонимен</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Автор</target>
+            </trans-unit>
+            <trans-unit id="oe3QmTO">
+                <source>label.author_presentation</source>
+                <target>Представяне на автора</target>
+            </trans-unit>
+            <trans-unit id="akzzLrP">
+                <source>label.begin_date</source>
+                <target>Начална дата</target>
+            </trans-unit>
+            <trans-unit id="ZYSu8_e">
+                <source>label.block_campaigns</source>
+                <target>Кампании за групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="lSGVTVq">
+                <source>label.block_campaigns_description</source>
+                <target>Отворените кампании, всяка на своята карта с лента за напредък и краен срок, които се обновяват сами.</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Описание</target>
+            </trans-unit>
+            <trans-unit id="7QcgnDK">
+                <source>label.block_counterparts</source>
+                <target>Награди на кампанията</target>
+            </trans-unit>
+            <trans-unit id="qb7ukag">
+                <source>label.block_counterparts_description</source>
+                <target>Наградите на кампанията на разгъващи се редове, с една откроена награда и оставащата наличност.</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Надзаглавие</target>
+            </trans-unit>
+            <trans-unit id="_GdsAH3">
+                <source>label.block_highlighted_counterpart</source>
+                <target>Откроена награда</target>
+            </trans-unit>
+            <trans-unit id="1UCcf5f">
+                <source>label.block_highlighted_counterpart_help</source>
+                <target>Слъгът на наградата, която да се огради; оставете празно, за да не се откроява никоя.</target>
+            </trans-unit>
+            <trans-unit id="JwjYlDA">
+                <source>label.block_intro</source>
+                <target>Въведение</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Текст на линка на секцията</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Адрес на линка на секцията</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Линкът се поставя в края на реда със заглавието. Нужни са и двете полета: само едното не показва нищо.</target>
+            </trans-unit>
+            <trans-unit id="bOvLcOe">
+                <source>label.block_lottery</source>
+                <target>Томбола на кампанията</target>
+            </trans-unit>
+            <trans-unit id=".KdhgZq">
+                <source>label.block_lottery_description</source>
+                <target>Тегленията на кампанията и печалбите им, взети от самите томболи.</target>
+            </trans-unit>
+            <trans-unit id="mx.fFeq">
+                <source>label.block_low_stock_threshold</source>
+                <target>Праг за ниска наличност</target>
+            </trans-unit>
+            <trans-unit id="N3IDrzI">
+                <source>label.block_max_campaigns</source>
+                <target>Брой кампании (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="XmO5Zkc">
+                <source>label.block_ratio</source>
+                <target>Формат на визуалните материали</target>
+            </trans-unit>
+            <trans-unit id="rwP.74_">
+                <source>label.block_ratio_free</source>
+                <target>Свободно</target>
+            </trans-unit>
+            <trans-unit id="rfAWgmE">
+                <source>label.block_ratio_landscape</source>
+                <target>Пейзажен</target>
+            </trans-unit>
+            <trans-unit id="PdHOL3E">
+                <source>label.block_ratio_square</source>
+                <target>Квадратна</target>
+            </trans-unit>
+            <trans-unit id="MRwAZ7t">
+                <source>label.block_show_tickets_count</source>
+                <target>Показване на броя разпределени билети</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Продължителност на един слайд (ms)</target>
+            </trans-unit>
+            <trans-unit id="qY3htPq">
+                <source>label.block_slider</source>
+                <target>Визуални материали на кампанията</target>
+            </trans-unit>
+            <trans-unit id="tg4Ac7t">
+                <source>label.block_slider_description</source>
+                <target>Визуалните материали на кампанията в слайдшоу, без да ги качвате отново.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Блокове</target>
+            </trans-unit>
+            <trans-unit id="3Lb2a5V">
+                <source>label.campaign</source>
+                <target>Кампания</target>
+            </trans-unit>
+            <trans-unit id="Yhua9nL">
+                <source>label.campaigns</source>
+                <target>Кампании</target>
+            </trans-unit>
+            <trans-unit id="pXoyqkP">
+                <source>label.category_crowdfunding</source>
+                <target>Групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="x_zkKv9">
+                <source>label.come_back_on</source>
+                <target>елате отново на</target>
+            </trans-unit>
+            <trans-unit id="f7w7ZE0">
+                <source>label.content</source>
+                <target>Съдържание</target>
+            </trans-unit>
+            <trans-unit id="7mK4okl">
+                <source>label.contribute</source>
+                <target>Подкрепям</target>
+            </trans-unit>
+            <trans-unit id="uNApWfl">
+                <source>label.contribution_counterparts_reminder</source>
+                <target>Избраните награди накратко:</target>
+            </trans-unit>
+            <trans-unit id="E5qz2An">
+                <source>label.contribution_thanks</source>
+                <target>Благодарим ви за приноса и за доверието!</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Поддръжници</target>
+            </trans-unit>
+            <trans-unit id="gKeV_mF">
+                <source>label.counterpart_name_alchemist</source>
+                <target>Алхимик</target>
+            </trans-unit>
+            <trans-unit id="1xGGDMu">
+                <source>label.counterpart_name_ambassador</source>
+                <target>Посланик</target>
+            </trans-unit>
+            <trans-unit id="sd_ttCF">
+                <source>label.counterpart_name_apprentice</source>
+                <target>Чирак</target>
+            </trans-unit>
+            <trans-unit id="3UiIg.m">
+                <source>label.counterpart_name_builder</source>
+                <target>Строител</target>
+            </trans-unit>
+            <trans-unit id="PtGgzc.">
+                <source>label.counterpart_name_enchanter</source>
+                <target>Вълшебник</target>
+            </trans-unit>
+            <trans-unit id="nPIznWz">
+                <source>label.counterpart_name_maestro</source>
+                <target>Маестро</target>
+            </trans-unit>
+            <trans-unit id="1Bl7ZRv">
+                <source>label.counterpart_name_oracle</source>
+                <target>Оракул</target>
+            </trans-unit>
+            <trans-unit id="QbVyfpW">
+                <source>label.counterpart_name_pioneer</source>
+                <target>Пионер</target>
+            </trans-unit>
+            <trans-unit id="tm7x5A6">
+                <source>label.counterpart_name_scout</source>
+                <target>Следотърсач</target>
+            </trans-unit>
+            <trans-unit id="6VEAuWL">
+                <source>label.counterpart_name_visionary</source>
+                <target>Визионер</target>
+            </trans-unit>
+            <trans-unit id="wW2Rykr">
+                <source>label.counterparts</source>
+                <target>Награди</target>
+            </trans-unit>
+            <trans-unit id="jlclC00">
+                <source>label.counterparts_oversold</source>
+                <target>Награди, продадени над тиража им</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Корица на кампанията</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Създаване</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="DDD762x">
+                <source>label.crowdfunding_contribution</source>
+                <target>Принос към груповото финансиране</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Финансирането приключи</target>
+            </trans-unit>
+            <trans-unit id="by.JcZR">
+                <source>label.crowdfunding_not_started</source>
+                <target>Финансирането не е започнало</target>
+            </trans-unit>
+            <trans-unit id="AazpE_9">
+                <source>label.crowdfunding_social</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="j5XunPw">
+                <source>label.crowdfunding_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="TSio615">
+                <source>label.crowdfunding_social_published</source>
+                <target>Публикувано на %date%</target>
+            </trans-unit>
+            <trans-unit id="4YMGZMx">
+                <source>label.crowdfunding_social_reserved</source>
+                <target>Запазено за %date%</target>
+            </trans-unit>
+            <trans-unit id="ppQ3IHB">
+                <source>label.crowdfundings</source>
+                <target>Кампании за групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="AdZ6CDL">
+                <source>label.currency</source>
+                <target>Валута</target>
+            </trans-unit>
+            <trans-unit id="3oRGY77">
+                <source>label.dates</source>
+                <target>Дати</target>
+            </trans-unit>
+            <trans-unit id="yDl2fKN">
+                <source>label.days_left</source>
+                <target>Оставащи дни</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Описание</target>
+            </trans-unit>
+            <trans-unit id="VnW7Zhx">
+                <source>label.draw</source>
+                <target>Теглене на жребий</target>
+            </trans-unit>
+            <trans-unit id="yaZhoxM">
+                <source>label.draw_date</source>
+                <target>Дата на теглене на жребия</target>
+            </trans-unit>
+            <trans-unit id="jBpUgmt">
+                <source>label.enable_lottery</source>
+                <target>Активиране на томболата</target>
+            </trans-unit>
+            <trans-unit id="T1IX8vB">
+                <source>label.end_date</source>
+                <target>Крайна дата</target>
+            </trans-unit>
+            <trans-unit id="7YIlu03">
+                <source>label.expected_delivery</source>
+                <target>Очаквана доставка</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>На този език (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Тези текстове са само за този език. Останалото – цел, валута, дати, слъг – е едно и също навсякъде и се променя на екрана на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="DCH0Xrv">
+                <source>label.follow_up</source>
+                <target>Ще се заемем с това съвсем скоро.</target>
+            </trans-unit>
+            <trans-unit id="WUDdLAg">
+                <source>label.funding</source>
+                <target>Финансиране</target>
+            </trans-unit>
+            <trans-unit id="B3UCgwK">
+                <source>label.goal</source>
+                <target>Цел</target>
+            </trans-unit>
+            <trans-unit id="OA0H3bI">
+                <source>label.good_luck</source>
+                <target>Успех!</target>
+            </trans-unit>
+            <trans-unit id="mCTG_Kk">
+                <source>label.guided_project_crowdfunding_blocks</source>
+                <target>Съставяне на останалата част от страницата</target>
+            </trans-unit>
+            <trans-unit id="Yd3LkjK">
+                <source>label.guided_project_crowdfunding_campaign</source>
+                <target>Създаване на кампания</target>
+            </trans-unit>
+            <trans-unit id="3_2DV_Z">
+                <source>label.guided_project_crowdfunding_counterpart</source>
+                <target>Предлагане на награда</target>
+            </trans-unit>
+            <trans-unit id="TmOoaSD">
+                <source>label.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Изпращане на наградите</target>
+            </trans-unit>
+            <trans-unit id="GztwfM0">
+                <source>label.guided_project_crowdfunding_draw_video</source>
+                <target>Публикуване на видеото от тегленето</target>
+            </trans-unit>
+            <trans-unit id="cx_q9.J">
+                <source>label.guided_project_crowdfunding_lottery</source>
+                <target>Откриване на томбола</target>
+            </trans-unit>
+            <trans-unit id="3kvYf07">
+                <source>label.guided_project_crowdfunding_media</source>
+                <target>Илюстриране на кампанията</target>
+            </trans-unit>
+            <trans-unit id="BU0nB.g">
+                <source>label.guided_project_crowdfunding_news</source>
+                <target>Поправяне на новина</target>
+            </trans-unit>
+            <trans-unit id="TQxRx26">
+                <source>label.guided_project_crowdfunding_publish</source>
+                <target>Отваряне на кампанията за публиката</target>
+            </trans-unit>
+            <trans-unit id="zYvHP_e">
+                <source>label.guided_project_crowdfunding_translate</source>
+                <target>Превеждане на кампания</target>
+            </trans-unit>
+            <trans-unit id="On0Ss.9">
+                <source>label.guided_project_crowdfunding_trash</source>
+                <target>Премахване на кампания</target>
+            </trans-unit>
+            <trans-unit id="MG1lau0">
+                <source>label.guided_step_crowdfunding_blocks_add</source>
+                <target>Добавяне на блокове</target>
+            </trans-unit>
+            <trans-unit id="EgFe_pG">
+                <source>label.guided_step_crowdfunding_blocks_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="DMiqtI_">
+                <source>label.guided_step_crowdfunding_blocks_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="cbIbuxK">
+                <source>label.guided_step_crowdfunding_blocks_listing</source>
+                <target>Изброяване на кампаниите другаде</target>
+            </trans-unit>
+            <trans-unit id="XxPn7h8">
+                <source>label.guided_step_crowdfunding_blocks_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="y6908zv">
+                <source>label.guided_step_crowdfunding_blocks_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="xT38DBt">
+                <source>label.guided_step_crowdfunding_campaign_author</source>
+                <target>Авторът</target>
+            </trans-unit>
+            <trans-unit id="Wx.Js62">
+                <source>label.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Началната дата</target>
+            </trans-unit>
+            <trans-unit id="Jb6pXC_">
+                <source>label.guided_step_crowdfunding_campaign_currency</source>
+                <target>Валутата</target>
+            </trans-unit>
+            <trans-unit id="gaDAn30">
+                <source>label.guided_step_crowdfunding_campaign_description</source>
+                <target>Представянето</target>
+            </trans-unit>
+            <trans-unit id=".rDKH9V">
+                <source>label.guided_step_crowdfunding_campaign_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id=".E25z.I">
+                <source>label.guided_step_crowdfunding_campaign_end_date</source>
+                <target>Крайната дата</target>
+            </trans-unit>
+            <trans-unit id="Y0TLiku">
+                <source>label.guided_step_crowdfunding_campaign_goal</source>
+                <target>Целта</target>
+            </trans-unit>
+            <trans-unit id="0BpmxEC">
+                <source>label.guided_step_crowdfunding_campaign_new</source>
+                <target>Добавяне на кампания</target>
+            </trans-unit>
+            <trans-unit id="2Ku_c9D">
+                <source>label.guided_step_crowdfunding_campaign_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="wTRt9xJ">
+                <source>label.guided_step_crowdfunding_campaign_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="YHLyaPS">
+                <source>label.guided_step_crowdfunding_campaign_slug</source>
+                <target>Адресът на страницата</target>
+            </trans-unit>
+            <trans-unit id="EqjHrxc">
+                <source>label.guided_step_crowdfunding_campaign_title</source>
+                <target>Заглавието</target>
+            </trans-unit>
+            <trans-unit id="Gd8U_Bz">
+                <source>label.guided_step_crowdfunding_counterpart_add</source>
+                <target>Добавяне на награда</target>
+            </trans-unit>
+            <trans-unit id="E5J5ryF">
+                <source>label.guided_step_crowdfunding_counterpart_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="eCIGVQv">
+                <source>label.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="f8biVPd">
+                <source>label.guided_step_crowdfunding_counterpart_expand</source>
+                <target>Разгъване на наградата</target>
+            </trans-unit>
+            <trans-unit id="leZR2g_">
+                <source>label.guided_step_crowdfunding_counterpart_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="OcYkZI6">
+                <source>label.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Ограниченото количество</target>
+            </trans-unit>
+            <trans-unit id="GsHraQp">
+                <source>label.guided_step_crowdfunding_counterpart_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="8Xbm7Bu">
+                <source>label.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Изпращане и доставка</target>
+            </trans-unit>
+            <trans-unit id="hgQyHDg">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Изпращането е готово</target>
+            </trans-unit>
+            <trans-unit id="xNp120N">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Показване на платените поръчки</target>
+            </trans-unit>
+            <trans-unit id="S5p7EeZ">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Отпечатване на етикетите</target>
+            </trans-unit>
+            <trans-unit id="loSS9MS">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Отваряне на количките</target>
+            </trans-unit>
+            <trans-unit id="TFA1vFY">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>Отбелязване на наградите като изпратени</target>
+            </trans-unit>
+            <trans-unit id="DXu9CXs">
+                <source>label.guided_step_crowdfunding_draw_video_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="81ZTecp">
+                <source>label.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="8UKzmwC">
+                <source>label.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Разгъване на томболата</target>
+            </trans-unit>
+            <trans-unit id="YayYWpV">
+                <source>label.guided_step_crowdfunding_draw_video_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="tMXXy86">
+                <source>label.guided_step_crowdfunding_draw_video_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="VRIi4aB">
+                <source>label.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Качване на видеото към томболата</target>
+            </trans-unit>
+            <trans-unit id="wmjl5ST">
+                <source>label.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>Или чрез видеоплатформа</target>
+            </trans-unit>
+            <trans-unit id="ElxQNB0">
+                <source>label.guided_step_crowdfunding_lottery_add</source>
+                <target>Добавяне на томболата</target>
+            </trans-unit>
+            <trans-unit id="uHErnL1">
+                <source>label.guided_step_crowdfunding_lottery_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="wK2a0oP">
+                <source>label.guided_step_crowdfunding_lottery_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="nGl.xzQ">
+                <source>label.guided_step_crowdfunding_lottery_expand</source>
+                <target>Какво съдържа томболата</target>
+            </trans-unit>
+            <trans-unit id="6WPGw5q">
+                <source>label.guided_step_crowdfunding_lottery_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="fmpjvMO">
+                <source>label.guided_step_crowdfunding_lottery_prizes</source>
+                <target>Печалбите</target>
+            </trans-unit>
+            <trans-unit id="XiQEN7x">
+                <source>label.guided_step_crowdfunding_lottery_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="pwVa2mi">
+                <source>label.guided_step_crowdfunding_media_cover</source>
+                <target>Корицата</target>
+            </trans-unit>
+            <trans-unit id="49.9gFs">
+                <source>label.guided_step_crowdfunding_media_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="xH_WYSz">
+                <source>label.guided_step_crowdfunding_media_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="2ph0PBB">
+                <source>label.guided_step_crowdfunding_media_hero</source>
+                <target>Началното изображение</target>
+            </trans-unit>
+            <trans-unit id="BRCuw7c">
+                <source>label.guided_step_crowdfunding_media_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="eiB_Bfr">
+                <source>label.guided_step_crowdfunding_media_photos</source>
+                <target>Снимките</target>
+            </trans-unit>
+            <trans-unit id="IUbfdAN">
+                <source>label.guided_step_crowdfunding_media_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="WJs2doU">
+                <source>label.guided_step_crowdfunding_media_videos</source>
+                <target>Видеоклиповете</target>
+            </trans-unit>
+            <trans-unit id="cxvRzIZ">
+                <source>label.guided_step_crowdfunding_news_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="lIzpyWf">
+                <source>label.guided_step_crowdfunding_news_edit</source>
+                <target>Редактиране на кампанията</target>
+            </trans-unit>
+            <trans-unit id="7eV9COe">
+                <source>label.guided_step_crowdfunding_news_expand</source>
+                <target>Разгъване на новината</target>
+            </trans-unit>
+            <trans-unit id="UhuQj3a">
+                <source>label.guided_step_crowdfunding_news_fieldset</source>
+                <target>Панелът „Новини“</target>
+            </trans-unit>
+            <trans-unit id="_aQo4q1">
+                <source>label.guided_step_crowdfunding_news_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="X3.0lsm">
+                <source>label.guided_step_crowdfunding_news_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="aahJWRJ">
+                <source>label.guided_step_crowdfunding_publish_done</source>
+                <target>Кампанията е отворена</target>
+            </trans-unit>
+            <trans-unit id="yNVhJzv">
+                <source>label.guided_step_crowdfunding_publish_edit</source>
+                <target>Отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="O6VP7K8">
+                <source>label.guided_step_crowdfunding_publish_hidden</source>
+                <target>Превключвателят „Скрита“</target>
+            </trans-unit>
+            <trans-unit id="yoc46C1">
+                <source>label.guided_step_crowdfunding_publish_open</source>
+                <target>Екранът с кампаниите</target>
+            </trans-unit>
+            <trans-unit id="9zddXhO">
+                <source>label.guided_step_crowdfunding_publish_preview</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="9MQ3uq0">
+                <source>label.guided_step_crowdfunding_publish_qrcode</source>
+                <target>QR кодът</target>
+            </trans-unit>
+            <trans-unit id="HuDqn0M">
+                <source>label.guided_step_crowdfunding_publish_reopen</source>
+                <target>Повторно отваряне на кампанията</target>
+            </trans-unit>
+            <trans-unit id="NoXwuPH">
+                <source>label.guided_step_crowdfunding_publish_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="jjfCbnT">
+                <source>label.guided_step_crowdfunding_publish_social</source>
+                <target>Проследяване на публикациите</target>
+            </trans-unit>
+            <trans-unit id="hxq6JX7">
+                <source>label.guided_step_crowdfunding_publish_visit</source>
+                <target>Преглед на сайта</target>
+            </trans-unit>
+            <trans-unit id="HaeQ8pW">
+                <source>label.guided_step_crowdfunding_translate_action</source>
+                <target>Отваряне на езиковия екран</target>
+            </trans-unit>
+            <trans-unit id="qqCJgKY">
+                <source>label.guided_step_crowdfunding_translate_assistant</source>
+                <target>Превод с помощта на асистента</target>
+            </trans-unit>
+            <trans-unit id="9Wg5PhG">
+                <source>label.guided_step_crowdfunding_translate_author</source>
+                <target>Превеждане на представянето на автора</target>
+            </trans-unit>
+            <trans-unit id="wxoZLD7">
+                <source>label.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Превеждане на наградите</target>
+            </trans-unit>
+            <trans-unit id="ayXuXdd">
+                <source>label.guided_step_crowdfunding_translate_description</source>
+                <target>Превод на описанието</target>
+            </trans-unit>
+            <trans-unit id="PyrSajB">
+                <source>label.guided_step_crowdfunding_translate_done</source>
+                <target>Готово</target>
+            </trans-unit>
+            <trans-unit id="UkVbssN">
+                <source>label.guided_step_crowdfunding_translate_open</source>
+                <target>Вашите кампании</target>
+            </trans-unit>
+            <trans-unit id="GwgCaQY">
+                <source>label.guided_step_crowdfunding_translate_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id=".f80QjT">
+                <source>label.guided_step_crowdfunding_translate_tabs</source>
+                <target>Избор на езика</target>
+            </trans-unit>
+            <trans-unit id="cVnTIoX">
+                <source>label.guided_step_crowdfunding_translate_title</source>
+                <target>Превод на заглавието</target>
+            </trans-unit>
+            <trans-unit id="i99y59p">
+                <source>label.guided_step_crowdfunding_trash_bin</source>
+                <target>Отваряне на кошчето</target>
+            </trans-unit>
+            <trans-unit id="2XSjGoo">
+                <source>label.guided_step_crowdfunding_trash_delete</source>
+                <target>Преместване в кошчето</target>
+            </trans-unit>
+            <trans-unit id="MWCl.8k">
+                <source>label.guided_step_crowdfunding_trash_done</source>
+                <target>Нищо не се губи случайно</target>
+            </trans-unit>
+            <trans-unit id="a0hA5Ux">
+                <source>label.guided_step_crowdfunding_trash_open</source>
+                <target>Екранът с кампаниите</target>
+            </trans-unit>
+            <trans-unit id="NPhUOMU">
+                <source>label.guided_step_crowdfunding_trash_purge</source>
+                <target>Окончателно изтриване</target>
+            </trans-unit>
+            <trans-unit id="XOsvtWe">
+                <source>label.guided_step_crowdfunding_trash_restore</source>
+                <target>Възстановяване</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Начално изображение</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Скрита</target>
+            </trans-unit>
+            <trans-unit id="CXV._FX">
+                <source>label.i_contribute</source>
+                <target>Подкрепям!</target>
+            </trans-unit>
+            <trans-unit id="Cp6DNFT">
+                <source>label.info_crowdfunding</source>
+                <target>Списък на всички кампании за групово финансиране. Създавайте, редактирайте или изтривайте кампания: цел, дати, представяне, награди, новини, медийни файлове и томболата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="dNmXFy9">
+                <source>label.last_day</source>
+                <target>Последен ден!</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Ограничено количество</target>
+            </trans-unit>
+            <trans-unit id="k9iKpUW">
+                <source>label.limited_quantity_reached</source>
+                <target>Ограниченото количество е изчерпано</target>
+            </trans-unit>
+            <trans-unit id="1EQKEoy">
+                <source>label.lottery</source>
+                <target>Томбола</target>
+            </trans-unit>
+            <trans-unit id="1AwkSUy">
+                <source>label.lottery_identifier</source>
+                <target>Идентификатор на томболата</target>
+            </trans-unit>
+            <trans-unit id="Iy19Ook">
+                <source>label.lottery_tickets</source>
+                <target>Билети за томболата</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Медия</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Промяна</target>
+            </trans-unit>
+            <trans-unit id=".B3ED5Q">
+                <source>label.most_chosen</source>
+                <target>Най-избирана</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Име</target>
+            </trans-unit>
+            <trans-unit id="QiGcdrp">
+                <source>label.news</source>
+                <target>Новини</target>
+            </trans-unit>
+            <trans-unit id="l7Zf_4n">
+                <source>label.next_smiley</source>
+                <target>Подкрепям за следващата усмивка!</target>
+            </trans-unit>
+            <trans-unit id="XgVuHWL">
+                <source>label.no_contributor</source>
+                <target>Няма поддръжници</target>
+            </trans-unit>
+            <trans-unit id="3tvL1ry">
+                <source>label.no_counterpart</source>
+                <target>Няма награди</target>
+            </trans-unit>
+            <trans-unit id="pXagOfJ">
+                <source>label.no_crowdfunding</source>
+                <target>Няма кампании за групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>За съжаление, вече няма налични артикули</target>
+            </trans-unit>
+            <trans-unit id="z.q_kcu">
+                <source>label.no_news</source>
+                <target>Няма новини</target>
+            </trans-unit>
+            <trans-unit id="iPDiOQk">
+                <source>label.not_yet_drawn</source>
+                <target>Жребият още не е теглен</target>
+            </trans-unit>
+            <trans-unit id="muuZZsq">
+                <source>label.only_left</source>
+                <target>Последни бройки: %count%</target>
+            </trans-unit>
+            <trans-unit id="834lNkE">
+                <source>label.only_those_left_message</source>
+                <target>Тук се появяват само тези, които са оставили съобщение</target>
+            </trans-unit>
+            <trans-unit id="ulZFQM6">
+                <source>label.ordered_quantity</source>
+                <target>Поръчано количество</target>
+            </trans-unit>
+            <trans-unit id="z25PhN8">
+                <source>label.our_crowdfundings</source>
+                <target>Нашите кампании за групово финансиране</target>
+            </trans-unit>
+            <trans-unit id="6BF3TkV">
+                <source>label.outof</source>
+                <target>от</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Позиция</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Представяне</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Тази кампания още не е отворена: само вие виждате тази страница.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Цена</target>
+            </trans-unit>
+            <trans-unit id="f9Zrtfc">
+                <source>label.prize_name_crystal</source>
+                <target>Кристал</target>
+            </trans-unit>
+            <trans-unit id="u9IB2UX">
+                <source>label.prize_name_diamond</source>
+                <target>Диамант</target>
+            </trans-unit>
+            <trans-unit id="3mgQJly">
+                <source>label.prize_name_emerald</source>
+                <target>Изумруд</target>
+            </trans-unit>
+            <trans-unit id="f71KHwG">
+                <source>label.prize_name_platinum</source>
+                <target>Платина</target>
+            </trans-unit>
+            <trans-unit id="NAruLQv">
+                <source>label.prize_name_ruby</source>
+                <target>Рубин</target>
+            </trans-unit>
+            <trans-unit id="OLEiQQo">
+                <source>label.prize_rank</source>
+                <target>Ранг на печалбата</target>
+            </trans-unit>
+            <trans-unit id="vQtGepC">
+                <source>label.prizes</source>
+                <target>Печалби</target>
+            </trans-unit>
+            <trans-unit id="1QBj5KM">
+                <source>label.project</source>
+                <target>Проект</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR код</target>
+            </trans-unit>
+            <trans-unit id="SxGGYuv">
+                <source>label.quantity</source>
+                <target>Количество</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Оставащо количество</target>
+            </trans-unit>
+            <trans-unit id="PcJ4rF3">
+                <source>label.requires_shipping</source>
+                <target>Изисква изпращане</target>
+            </trans-unit>
+            <trans-unit id="BisWpdc">
+                <source>label.sample_contributor_message_1</source>
+                <target>Нямам търпение да бръкна в глината!</target>
+            </trans-unit>
+            <trans-unit id="uMyQwAe">
+                <source>label.sample_contributor_message_2</source>
+                <target>Дълъг живот на ателието.</target>
+            </trans-unit>
+            <trans-unit id="sB4EBWh">
+                <source>label.sample_contributor_message_3</source>
+                <target>За съботните работилници, които децата ми обожават.</target>
+            </trans-unit>
+            <trans-unit id="T4J8VVm">
+                <source>label.sample_counterpart_bowl_description</source>
+                <target>Купа, изработена на грънчарско колело и глазирана на ръка, изпечена в новата пещ и изпратена до дома ви.</target>
+            </trans-unit>
+            <trans-unit id="sKHCEwG">
+                <source>label.sample_counterpart_bowl_title</source>
+                <target>Глазирана купа</target>
+            </trans-unit>
+            <trans-unit id="RYUBv5M">
+                <source>label.sample_counterpart_day_description</source>
+                <target>Един ден на грънчарското колело с нас, от глината до глазурата, и съдовете, които сами ще направите.</target>
+            </trans-unit>
+            <trans-unit id="EUTlK3z">
+                <source>label.sample_counterpart_day_title</source>
+                <target>Един ден в ателието</target>
+            </trans-unit>
+            <trans-unit id="oK7ZflP">
+                <source>label.sample_counterpart_thanks_description</source>
+                <target>Вашето име на стената на ателието и новини за пещта при всяко изпичане.</target>
+            </trans-unit>
+            <trans-unit id="vMmVF9E">
+                <source>label.sample_counterpart_thanks_title</source>
+                <target>Благодарим!</target>
+            </trans-unit>
+            <trans-unit id="zc41ew0">
+                <source>label.sample_crowdfunding_author</source>
+                <target>Двама грънчари, които от десет години работят в стара плевня, изработват съдове за всеки ден и предават занаята.</target>
+            </trans-unit>
+            <trans-unit id="cCVfEh6">
+                <source>label.sample_crowdfunding_description</source>
+                <target>Старата ни пещ изпече последните си съдове. Помогнете ни да поставим нова, по-голяма и по-икономична, за да продължим да въртим колелото, да глазираме и да посрещаме съботните работилници.</target>
+            </trans-unit>
+            <trans-unit id="W3GGNVn">
+                <source>label.sample_crowdfunding_title</source>
+                <target>Нова пещ за керамичното ателие</target>
+            </trans-unit>
+            <trans-unit id="GZpo4Hi">
+                <source>label.sample_crowdfunding_use_for</source>
+                <target>Електрическата пещ от 120 литра, свързването ѝ от електротехник и огнеупорните рафтове, които влизат в нея.</target>
+            </trans-unit>
+            <trans-unit id="svywq0f">
+                <source>label.sample_news_content</source>
+                <target>Благодарение на вас успяхме да направим поръчката: пещта ще бъде доставена през пролетта. Благодарим на всички!</target>
+            </trans-unit>
+            <trans-unit id="FtHh_84">
+                <source>label.sample_news_title</source>
+                <target>Пещта е поръчана</target>
+            </trans-unit>
+            <trans-unit id="ZMs9.pW">
+                <source>label.sample_prize_description</source>
+                <target>Тегли се сред поддръжниците при закриването на кампанията: поднос за сервиране, изработен и глазиран в ателието.</target>
+            </trans-unit>
+            <trans-unit id="eJLUpBO">
+                <source>label.sample_prize_title</source>
+                <target>Голям поднос с подпис</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Фон на секцията</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Тъмен</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Запълва секцията с плътен цвят по цялата ширина – текстовете, разделителните линии и бутоните в нея автоматично сменят цвета си, за да останат четливи.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Светлосив</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Без (фон на страницата)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Основен цвят</target>
+            </trans-unit>
+            <trans-unit id="WTG_sdU">
+                <source>label.slides</source>
+                <target>Слайдшоу</target>
+            </trans-unit>
+            <trans-unit id="B3H3lVW">
+                <source>label.ticket_number</source>
+                <target>Номер на билета</target>
+            </trans-unit>
+            <trans-unit id="ZYvVtBC">
+                <source>label.tickets_used</source>
+                <target>В анимацията се появяват само част от билетите, но, разбира се, в тегленето участват всички.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Не е в наличност</target>
+            </trans-unit>
+            <trans-unit id="IYGCM0P">
+                <source>label.use</source>
+                <target>Използване</target>
+            </trans-unit>
+            <trans-unit id="9E9CdsW">
+                <source>label.use_for</source>
+                <target>Използване за</target>
+            </trans-unit>
+            <trans-unit id="4aBckcp">
+                <source>label.video_url</source>
+                <target>Адрес на видеото</target>
+            </trans-unit>
+            <trans-unit id="ruhhHj3">
+                <source>label.video_url_unknown</source>
+                <target>Този адрес не е от разпозната видеоплатформа (YouTube, Vimeo, Dailymotion, TikTok).</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Видеоклипове</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Уебсайт</target>
+            </trans-unit>
+            <trans-unit id="fYqAHL0">
+                <source>label.winner_ticket</source>
+                <target>Печеливш билет</target>
+            </trans-unit>
+            <trans-unit id="hro5Y9n">
+                <source>label.winning_ticket</source>
+                <target>Печеливш билет!</target>
+            </trans-unit>
+            <trans-unit id="7jzpD3i">
+                <source>label.youtube_or_upload</source>
+                <target>ИЛИ адресът на видеото в платформа (YouTube, Vimeo, Dailymotion…), ИЛИ видеофайл по-долу</target>
+            </trans-unit>
+            <trans-unit id="1fbQEIp">
+                <source>text.counterparts_ended</source>
+                <target>Финансирането приключи: тези награди вече не са налични.</target>
+            </trans-unit>
+            <trans-unit id="hyFlSD_">
+                <source>text.counterparts_not_started</source>
+                <target>Финансирането още не е започнало: тези награди ще бъдат налични от</target>
+            </trans-unit>
+            <trans-unit id="w_F5eaP">
+                <source>text.cover</source>
+                <target>Изображението, което представя кампанията навсякъде, където е спомената, без да е отворена: картата в каталога и линкът, споделен в социалните мрежи. Показва се цяло, никога изрязано. Само едно за кампания.</target>
+            </trans-unit>
+            <trans-unit id="lMuHD.4">
+                <source>text.crowdfundings</source>
+                <target>Кампаниите за групово финансиране на сайта: открийте всеки проект и наградите му и го подкрепете онлайн.</target>
+            </trans-unit>
+            <trans-unit id="ExVqe8o">
+                <source>text.hero</source>
+                <target>Изображението, с което се отваря страницата на кампанията, поставено под заглавието ѝ. Каталогът и социалните мрежи показват корицата по-горе. Само едно за кампания.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Скритата кампания не се появява нито в списъка, нито в картата на сайта, нито в количката, а страницата ѝ отговаря с 404: тя се чете с действието „Преглед“.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Първо добавете елементите БЕЗ медии/файлове, а тях добавете след това, иначе няма да се получи.</target>
+            </trans-unit>
+            <trans-unit id="QsMOM4Y">
+                <source>text.lottery_information</source>
+                <target>Някои награди дават право на определен брой билети за томболата, чиито печалби са посочени по-долу.</target>
+            </trans-unit>
+            <trans-unit id="oBbhXg0">
+                <source>text.lottery_reminder</source>
+                <target>С приноса си към групово финансиране получихте следните билети за томболата:</target>
+            </trans-unit>
+            <trans-unit id="9pUi4A6">
+                <source>text.lottery_ticket_winner</source>
+                <target>Участвахте в томбола, свързана с групово финансиране, и спечелихте!</target>
+            </trans-unit>
+            <trans-unit id="4wLfKIy">
+                <source>text.meta_crowdfundings</source>
+                <target>Кампаниите за групово финансиране на %site%: открийте всеки проект и наградите му и го подкрепете онлайн.</target>
+            </trans-unit>
+            <trans-unit id="KpQXqZC">
+                <source>text.qrcode</source>
+                <target>За печат на плакат или листовка: води до публичната страница на кампанията.</target>
+            </trans-unit>
+            <trans-unit id="mX8rxjn">
+                <source>text.slides</source>
+                <target>Изображенията, които се редуват в слайдшоуто на страницата. За да покажете едно и също и като начално изображение, и в слайдшоуто, качете го във всяко от двете полета.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

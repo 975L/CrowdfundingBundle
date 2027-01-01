@@ -1,0 +1,1491 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="crowdfunding.en.xlf">
+        <body>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Forskoða</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Endurheimta</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Þýða</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Ruslafata</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Skoða á vefnum</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Söfnuninni „%title%“, miðlum hennar, umbunum, útdráttum og mótteknum framlögum er eytt fyrir fullt og allt. Ekkert getur endurheimt þau.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Söfnunin „%title%“ fer af listanum í ruslafötuna með öllu sem henni fylgir. Þaðan er hægt að endurheimta hana.</target>
+            </trans-unit>
+            <trans-unit id="sQAXnjB">
+                <source>description.counterparts_oversold</source>
+                <target>Umbun sem greidd var umfram upplag, fjöldi: %count% (%titles%), þar sem tvær greiðslur bárust samtímis. Stuðningsaðilarnir hafa greitt: ákveddu hvað þeir fá afhent og hækkaðu síðan hámark umbunarinnar.</target>
+            </trans-unit>
+            <trans-unit id="m0zKYk1">
+                <source>description.guided_project_crowdfunding_blocks</source>
+                <target>Allt sem reitir eyðublaðsins segja ekki er skrifað í blokkir, með sama ritli og notaður er á síður vefsins.</target>
+            </trans-unit>
+            <trans-unit id="LqUplER">
+                <source>description.guided_project_crowdfunding_campaign</source>
+                <target>Markmiðið, dagsetningarnar, kynningin og höfundurinn: það sem söfnun er áður en hún hefur nokkuð að bjóða.</target>
+            </trans-unit>
+            <trans-unit id="Bo1XOJ3">
+                <source>description.guided_project_crowdfunding_counterpart</source>
+                <target>Það sem stuðningsaðili fær í staðinn fyrir framlag sitt, með upphæð og, ef við á, fjölda eintaka í boði.</target>
+            </trans-unit>
+            <trans-unit id="fZI4Y5X">
+                <source>description.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Póstleggja umbun sem stuðningsaðilar eiga inni og merkja hana síðan senda svo að allir fái að vita af því</target>
+            </trans-unit>
+            <trans-unit id=".E7he3K">
+                <source>description.guided_project_crowdfunding_draw_video</source>
+                <target>Þegar útdrátturinn hefur verið tekinn upp er myndbandið sett inn við happdrættið eða, ef skráin er of þung, við söfnunina með YouTube-slóð.</target>
+            </trans-unit>
+            <trans-unit id="rFPdrwq">
+                <source>description.guided_project_crowdfunding_lottery</source>
+                <target>Dagsetning útdráttar og vinningar. Miðarnir eru seldir eins og umbun og útdrátturinn fer fram á opinni síðu happdrættisins.</target>
+            </trans-unit>
+            <trans-unit id="urDtbec">
+                <source>description.guided_project_crowdfunding_media</source>
+                <target>Ljósmyndir og myndbönd opinberu síðunnar: söfnun sem sést ekki er söfnun sem enginn styrkir.</target>
+            </trans-unit>
+            <trans-unit id="eFr0snj">
+                <source>description.guided_project_crowdfunding_news</source>
+                <target>Forsvarsaðili söfnunarinnar birtir frétt á opinberri síðu hennar. Fréttin er leiðrétt og henni eytt hér, á skjá söfnunarinnar.</target>
+            </trans-unit>
+            <trans-unit id="sgyVhOY">
+                <source>description.guided_project_crowdfunding_publish</source>
+                <target>Söfnun er skrifuð falin: hvorki á listanum, í veftrénu né í körfunni, og síðan hennar svarar 404. Maður skoðar hana eins og gesturinn mun lesa hana og tekur síðan huluna af.</target>
+            </trans-unit>
+            <trans-unit id="uvTTZEI">
+                <source>description.guided_project_crowdfunding_translate</source>
+                <target>Sama söfnun á öðru tungumáli: aðeins textarnir tilheyra því, markmiðið, gjaldmiðillinn og dagsetningarnar eru alls staðar eins.</target>
+            </trans-unit>
+            <trans-unit id="_lmRooz">
+                <source>description.guided_project_crowdfunding_trash</source>
+                <target>Að eyða tekur tvö skref á tveimur skjám: það fyrra er hægt að afturkalla úr ruslafötunni, það síðara ekki.</target>
+            </trans-unit>
+            <trans-unit id="wJ18L1_">
+                <source>description.guided_step_crowdfunding_blocks_add</source>
+                <target>Hlutinn „Blokkir“, neðst á eyðublaðinu. Textar, myndir, hnappar, töflur: það sama og á síðu vefsins – auk flokksins „Hópfjármögnun“. Þrjár blokkir tilheyra þessari söfnun sérstaklega og lesa hana í stað þess að afrita hana: „Myndefni söfnunar“, „Umbun söfnunar“ og „Happdrætti söfnunar“.</target>
+            </trans-unit>
+            <trans-unit id="gxuhOnD">
+                <source>description.guided_step_crowdfunding_blocks_done</source>
+                <target>Blokkirnar birtast á opinberu síðunni, undir kynningunni og umbuninni.</target>
+            </trans-unit>
+            <trans-unit id="DDEqPtb">
+                <source>description.guided_step_crowdfunding_blocks_edit</source>
+                <target>Blýanturinn, í línu söfnunarinnar sem á að fullgera.</target>
+            </trans-unit>
+            <trans-unit id="mjiMXgY">
+                <source>description.guided_step_crowdfunding_blocks_listing</source>
+                <target>Fjórða blokkin, „Hópfjármögnunarsafnanir“, er ekki sett hér heldur á venjulega síðu vefsins: þar telur hún upp opnar safnanir og stöðu þeirra og uppfærist af sjálfu sér.</target>
+            </trans-unit>
+            <trans-unit id="kmrhQv4">
+                <source>description.guided_step_crowdfunding_blocks_open</source>
+                <target>Blokkir söfnunar eru settar saman á skjá hennar, undir reitunum sem lýsa henni.</target>
+            </trans-unit>
+            <trans-unit id="6pMhcxi">
+                <source>description.guided_step_crowdfunding_campaign_author</source>
+                <target>Hver stendur að verkefninu. Nafnið, kynningin og vefurinn birtast saman á síðunni: stuðningsaðili gefur manneskju, ekki sjóði.</target>
+            </trans-unit>
+            <trans-unit id="_t4ilip">
+                <source>description.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Fyrir þessa dagsetningu tekur söfnunin ekki við neinu framlagi: enn er ekki hægt að setja umbun hennar í körfuna.</target>
+            </trans-unit>
+            <trans-unit id="Hgr3gSY">
+                <source>description.guided_step_crowdfunding_campaign_currency</source>
+                <target>Þriggja stafa kóði gjaldmiðils söfnunarinnar (EUR). Reiturinn er nauðsynlegur: án hans er vistun hafnað.</target>
+            </trans-unit>
+            <trans-unit id="HRKqvMA">
+                <source>description.guided_step_crowdfunding_campaign_description</source>
+                <target>Inngangstextinn, efst á opinberu síðunni. Segðu í nokkrum línum hvað þú vilt gera og hvers vegna; nánari lýsing er sett saman neðar, í blokkum.</target>
+            </trans-unit>
+            <trans-unit id="fHTZh3T">
+                <source>description.guided_step_crowdfunding_campaign_done</source>
+                <target>Söfnunin er tilbúin, falin þar til þú opnar hana fyrir almenningi og síðan sýnileg á milli dagsetninganna tveggja. Næstu leiðsagnir fullgera hana: myndirnar, umbunina og happdrættið.</target>
+            </trans-unit>
+            <trans-unit id="aYILjEa">
+                <source>description.guided_step_crowdfunding_campaign_end_date</source>
+                <target>Eftir þessa dagsetningu tekur söfnunin ekki lengur við framlögum: ekki er lengur hægt að setja umbun hennar í körfuna.</target>
+            </trans-unit>
+            <trans-unit id="_M0S4bg">
+                <source>description.guided_step_crowdfunding_campaign_goal</source>
+                <target>Upphæðin sem á að ná. Það er hún sem mælirinn á opinberu síðunni ber saman við samtölu þeirra framlaga sem þegar hafa borist.</target>
+            </trans-unit>
+            <trans-unit id="L5sz.S5">
+                <source>description.guided_step_crowdfunding_campaign_new</source>
+                <target>Hnappurinn fyrir ofan listann opnar autt eyðublað. Þar er allt: söfnunin, miðlar hennar, umbun, happdrætti og blokkir.</target>
+            </trans-unit>
+            <trans-unit id="8E51Ewv">
+                <source>description.guided_step_crowdfunding_campaign_open</source>
+                <target>Allar safnanir vefsins eru taldar upp hér, sú sem lýkur síðast er efst.</target>
+            </trans-unit>
+            <trans-unit id="8MwwlvA">
+                <source>description.guided_step_crowdfunding_campaign_slug</source>
+                <target>Hún fyllist út af sjálfu sér út frá titlinum. Ekki breyta henni eftir að söfnuninni hefur verið deilt: tenglar sem þegar eru komnir í dreifingu hættu að virka.</target>
+            </trans-unit>
+            <trans-unit id="jpUn2Je">
+                <source>description.guided_step_crowdfunding_campaign_title</source>
+                <target>Þetta er nafnið sem söfnunin ber alls staðar: á listanum, á síðu sinni, í körfunni og í tölvupósti til stuðningsaðila.</target>
+            </trans-unit>
+            <trans-unit id="QQuS8Ai">
+                <source>description.guided_step_crowdfunding_counterpart_add</source>
+                <target>Hlutinn „Umbun“. Gefðu henni titil, upphæð og lýsingu: það er það sem stuðningsaðili les áður en valið er.</target>
+            </trans-unit>
+            <trans-unit id=".x5B8xo">
+                <source>description.guided_step_crowdfunding_counterpart_done</source>
+                <target>Umbunin er sett í körfuna eins og hver önnur vara. Verslunin tekur við greiðslunni: þessi pakki snertir aldrei peninga.</target>
+            </trans-unit>
+            <trans-unit id="BKuv7RS">
+                <source>description.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Blýanturinn, í línu söfnunarinnar sem umbunin tilheyrir.</target>
+            </trans-unit>
+            <trans-unit id="J25OJ4u">
+                <source>description.guided_step_crowdfunding_counterpart_expand</source>
+                <target>Umbun sem bætt hefur verið við leggst saman undir titil sinn. Opnaðu hana: verðið, takmarkaði fjöldinn og afhendingardagurinn eru öll þar inni. Titillinn og verðið bjóða algeng gildi um leið og byrjað er að skrifa: þau eru aðeins tillögur og ekkert skyldar þig til að nota þau.</target>
+            </trans-unit>
+            <trans-unit id="qWM59CT">
+                <source>description.guided_step_crowdfunding_counterpart_open</source>
+                <target>Umbun tilheyrir söfnun og er búin til á skjá hennar: enginn sérstakur skjár er fyrir umbun.</target>
+            </trans-unit>
+            <trans-unit id="_0dRlZp">
+                <source>description.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Takmarkaður fjöldi tekur umbunina úr sölu þegar hún klárast og karfan hafnar pöntun á fleiri en eftir eru. Hafðu reitinn tóman til að takmarka ekki: núll tekur hana úr sölu.</target>
+            </trans-unit>
+            <trans-unit id="R0CBLKw">
+                <source>description.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Hakaðu í reitinn ef umbunin er hlutur sem á að póstleggja: þá bætist pöntun hennar við þær sem eru sendar af körfuskjánum. Annars er umbunin stafræn. Áætluð afhending segir stuðningsaðilum hvenær von er á henni.</target>
+            </trans-unit>
+            <trans-unit id="i7ZTeEy">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Framlag sem hefur verið merkt fer úr pöntunum sem bíða sendingar. Pöntun sem inniheldur líka vörur úr versluninni lokast ekki fyrr en þær hafa einnig verið sendar, með hnappnum við hliðina.</target>
+            </trans-unit>
+            <trans-unit id="GfSdpun">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Aðeins greitt framlag gefur rétt á umbun; þessi sía tekur frá opnar körfur og pantanir sem aldrei voru greiddar.</target>
+            </trans-unit>
+            <trans-unit id="zWDTKXW">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Örk sem opnast í öðrum flipa, fyrir allt sem á eftir að póstleggja: umbunin er þar við hlið varanna úr versluninni.</target>
+            </trans-unit>
+            <trans-unit id="Xod9Z.C">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Framlag er pöntun eins og hver önnur: umbunin er send af körfuskjánum, ekki af skjá safnananna.</target>
+            </trans-unit>
+            <trans-unit id="xXlZzJx">
+                <source>description.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>Í línu framlagsins sem þú varst að pakka. Hnappurinn birtist aðeins við greidda pöntun þar sem umbun á eftir að póstleggja og hefur ekki enn verið merkt; smellurinn skráir sendinguna og lætur stuðningsaðilann vita með tölvupósti.</target>
+            </trans-unit>
+            <trans-unit id="pBi5ebg">
+                <source>description.guided_step_crowdfunding_draw_video_done</source>
+                <target>Vinningshafarnir hafa þegar fengið tölvupóstinn sinn, sendan þegar dregið var. Myndbandið er það sem allir aðrir sjá: eftir er að segja frá því, handvirkt, á samfélagsmiðlum.</target>
+            </trans-unit>
+            <trans-unit id="nozqyBG">
+                <source>description.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Blýanturinn, í línu söfnunarinnar þar sem nýlega var dregið í happdrættinu.</target>
+            </trans-unit>
+            <trans-unit id="uJINwgx">
+                <source>description.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Hlutinn „Happdrætti“, það sem þú varst að draga í. Opnaðu það: reiturinn „Myndbönd“ er samanfelldur þar inni.</target>
+            </trans-unit>
+            <trans-unit id="yUyQkUz">
+                <source>description.guided_step_crowdfunding_draw_video_open</source>
+                <target>Myndband útdráttarins er sett inn við söfnunina sem happdrættið tilheyrir, eins og allt annað.</target>
+            </trans-unit>
+            <trans-unit id="LjfF0xf">
+                <source>description.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Reiturinn „Myndbönd“ tekur aðeins við skrá sem er hlaðið upp. Myndbandið birtist þá undir vinningunum, á síðu útdráttarins, þar sem stuðningsaðilarnir leita að því.</target>
+            </trans-unit>
+            <trans-unit id="vEi1b6q">
+                <source>description.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>Fyrir of þunga skrá: birtu hana á myndbandavef (YouTube, Vimeo, Dailymotion…) og límdu síðan slóðina í myndbönd söfnunarinnar, í hlutanum „Miðlar“. Af reitunum tveimur er þetta sá eini sem tekur við henni.</target>
+            </trans-unit>
+            <trans-unit id="13LRffH">
+                <source>description.guided_step_crowdfunding_lottery_add</source>
+                <target>Hlutinn „Happdrætti“. Hakaðu við „Virkja happdrætti“ og ákveddu dagsetningu útdráttar: hnappurinn til að draga er óvirkur þar til hún er liðin.</target>
+            </trans-unit>
+            <trans-unit id="l5evlUU">
+                <source>description.guided_step_crowdfunding_lottery_done</source>
+                <target>Sjálfur útdrátturinn fer ekki fram hér: hann fer fram á opinberri síðu happdrættisins, á ákveðnum degi, og aðeins þú sérð hnappinn þar. Taktu hann upp: leiðbeiningarnar „Taka upp og birta útdrátt í happdrætti“ segja hvernig, og hvers vegna ekki er hægt að endurtaka hann.</target>
+            </trans-unit>
+            <trans-unit id="inMyLuT">
+                <source>description.guided_step_crowdfunding_lottery_edit</source>
+                <target>Blýanturinn, í línu söfnunarinnar sem happdrættið tilheyrir.</target>
+            </trans-unit>
+            <trans-unit id="kTuxs8s">
+                <source>description.guided_step_crowdfunding_lottery_expand</source>
+                <target>Happdrætti sem nýlega var bætt við birtist opið; eftir vistun leggst það saman undir titil sinn og einn smellur opnar það aftur. „Virkja happdrætti“, auðkennið, dagsetning útdráttar og vinningarnir eru öll þar inni.</target>
+            </trans-unit>
+            <trans-unit id="sWi8KFW">
+                <source>description.guided_step_crowdfunding_lottery_open</source>
+                <target>Happdrætti tilheyrir söfnun: miðarnir eru framlög og útdrátturinn verðlaunar þau sem hafa gefið.</target>
+            </trans-unit>
+            <trans-unit id="yv7V5uv">
+                <source>description.guided_step_crowdfunding_lottery_prizes</source>
+                <target>Einn vinningur í hvert sæti, frá þeim fyrsta til þess síðasta. Miði vinnur aðeins einu sinni: miði sem þegar hefur verið dreginn er tekinn úr næstu útdráttum. Titill vinningsins býður líka nokkur heiti um leið og byrjað er að skrifa og þér er frjálst að skipta þeim út.</target>
+            </trans-unit>
+            <trans-unit id="AcMOgkG">
+                <source>description.guided_step_crowdfunding_media_cover</source>
+                <target>Ein mynd, sú sem yfirlitið og samfélagsmiðlar sýna af söfnuninni. Hún er sýnd í heilu lagi, aldrei skorin.</target>
+            </trans-unit>
+            <trans-unit id="PvP917x">
+                <source>description.guided_step_crowdfunding_media_done</source>
+                <target>Opinbera síðan sýnir myndirnar þínar. Ekkert þarf að birta frekar: það sem er vistað er komið á vefinn.</target>
+            </trans-unit>
+            <trans-unit id="zOOKTt9">
+                <source>description.guided_step_crowdfunding_media_edit</source>
+                <target>Blýanturinn, í línu söfnunarinnar sem á að myndskreyta.</target>
+            </trans-unit>
+            <trans-unit id="wO25COi">
+                <source>description.guided_step_crowdfunding_media_hero</source>
+                <target>Ein mynd, sú sem síða söfnunarinnar opnast á, undir titlinum.</target>
+            </trans-unit>
+            <trans-unit id="OyJ02qF">
+                <source>description.guided_step_crowdfunding_media_open</source>
+                <target>Myndir söfnunar eru settar inn á skjá hennar sjálfrar: þetta er eitt eyðublað þar sem allt sem hún samanstendur af er á einum stað.</target>
+            </trans-unit>
+            <trans-unit id="eZVMvUv">
+                <source>description.guided_step_crowdfunding_media_photos</source>
+                <target>Hlutinn „Miðlar“. Hver mynd sem bætt er við birtist á opinberu síðunni í þeirri röð sem þú setur. Sú fyrsta sést á undan hinum.</target>
+            </trans-unit>
+            <trans-unit id="h8uTQLk">
+                <source>description.guided_step_crowdfunding_media_videos</source>
+                <target>Rétt fyrir neðan. Myndband söfnunar tekur við skrá sem er hlaðið upp eða, sem er einfaldara, YouTube-auðkenni, því sem kemur á eftir v= í slóð myndbandsins: það er leiðin fyrir þunga skrá.</target>
+            </trans-unit>
+            <trans-unit id="h56Q.Qc">
+                <source>description.guided_step_crowdfunding_news_done</source>
+                <target>Leiðréttingin sést strax á síðu söfnunarinnar. Til að birta nýja frétt er farið á opinberu síðuna, ekki þennan skjá: sjá leiðbeiningarnar „Birta frétt um söfnun“.</target>
+            </trans-unit>
+            <trans-unit id="LDsJslP">
+                <source>description.guided_step_crowdfunding_news_edit</source>
+                <target>Opnaðu söfnunina sem á frétt sem þarf að laga.</target>
+            </trans-unit>
+            <trans-unit id="34zwwM1">
+                <source>description.guided_step_crowdfunding_news_expand</source>
+                <target>Frétt leggst saman undir titil sinn. Opnaðu hana: titillinn og textinn eru þar inni og þeim er breytt eins og hverjum öðrum reit.</target>
+            </trans-unit>
+            <trans-unit id="3XzUlLc">
+                <source>description.guided_step_crowdfunding_news_fieldset</source>
+                <target>Allar fréttir söfnunarinnar eru hér, sú nýjasta efst. Héðan er frétt líka eytt.</target>
+            </trans-unit>
+            <trans-unit id="MEKl1be">
+                <source>description.guided_step_crowdfunding_news_open</source>
+                <target>Fréttir tilheyra söfnun og þeim er breytt á skjá hennar: enginn sérstakur skjár er fyrir fréttir.</target>
+            </trans-unit>
+            <trans-unit id="l6S1nwM">
+                <source>description.guided_step_crowdfunding_publish_done</source>
+                <target>Hægt er að fela hana aftur hvenær sem er með sama rofa: hún fer af listanum og síðan hennar svarar aftur 404, án þess að neitt tapist af því sem hún geymir.</target>
+            </trans-unit>
+            <trans-unit id="vKwabam">
+                <source>description.guided_step_crowdfunding_publish_edit</source>
+                <target>Aftur á listanum opnar blýanturinn eyðublað söfnunarinnar.</target>
+            </trans-unit>
+            <trans-unit id="Oy9jAW1">
+                <source>description.guided_step_crowdfunding_publish_hidden</source>
+                <target>Rétt undir titlinum. Slökktu á honum og söfnunin fer á listann, í veftréð og í körfuna, og síðan hennar svarar.</target>
+            </trans-unit>
+            <trans-unit id="8MqHMdX">
+                <source>description.guided_step_crowdfunding_publish_open</source>
+                <target>Allar safnanir vefsins, opnar eða ekki: sú sem á að birta er þar á meðal.</target>
+            </trans-unit>
+            <trans-unit id="GOb7cyi">
+                <source>description.guided_step_crowdfunding_publish_preview</source>
+                <target>Hnappurinn með auganu opnar síðu söfnunarinnar í nýjum flipa, eins og gesturinn mun lesa hana – án skyndiminnis blokkanna og með borða sem segir að hún sé ekki enn opin.</target>
+            </trans-unit>
+            <trans-unit id="8ZMso2I">
+                <source>description.guided_step_crowdfunding_publish_qrcode</source>
+                <target>Kóðinn sem leiðir á opinberu síðuna, til að prenta á veggspjald eða kynningarblað.</target>
+            </trans-unit>
+            <trans-unit id="CFl_OS0">
+                <source>description.guided_step_crowdfunding_publish_reopen</source>
+                <target>Eftir vistun lentirðu aftur á listanum. Opnaðu söfnunina á ný með blýantinum: QR-kóðinn er aðeins teiknaður á eyðublaði hennar.</target>
+            </trans-unit>
+            <trans-unit id="8GOQRdX">
+                <source>description.guided_step_crowdfunding_publish_social</source>
+                <target>Dálkurinn „Samfélagsmiðlar“ segir fyrir hverja söfnun hvort drög að færslu hafi tekið hana frá eða hvaða dag færslan birtist.</target>
+            </trans-unit>
+            <trans-unit id="XNWHIBI">
+                <source>description.guided_step_crowdfunding_publish_visit</source>
+                <target>Ytri tengill er kominn í stað forskoðunarhnappsins: síða söfnunarinnar er nú sú sem allir lesa.</target>
+            </trans-unit>
+            <trans-unit id="knjiybj">
+                <source>description.guided_step_crowdfunding_translate_action</source>
+                <target>Hnappurinn opnar söfnunina beint á fyrsta tungumálinu sem á að þýða á. Hann sést aðeins ef vefurinn er á fleiri en einu tungumáli.</target>
+            </trans-unit>
+            <trans-unit id="CQUjcHf">
+                <source>description.guided_step_crowdfunding_translate_assistant</source>
+                <target>Undir frásögninni biður þessi hnappur gervigreindaraðstoðina um að þýða textann á þetta tungumál. Lestu tillöguna yfir áður en þú vistar. Hnappurinn sést aðeins ef gervigreindaraðstoðin hefur verið stillt.</target>
+            </trans-unit>
+            <trans-unit id="6sdOqaV">
+                <source>description.guided_step_crowdfunding_translate_author</source>
+                <target>Nafnið og vefurinn eru eins á öllum tungumálum: aðeins kynningin er þýdd.</target>
+            </trans-unit>
+            <trans-unit id="FgKT0M2">
+                <source>description.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Hver umbun er þýdd hér, síðan fréttirnar og vinningarnir. Engu er bætt við hér og ekkert er fjarlægt: það myndi gerast á öllum tungumálum í einu.</target>
+            </trans-unit>
+            <trans-unit id="3hM5z33">
+                <source>description.guided_step_crowdfunding_translate_description</source>
+                <target>Frásögn söfnunarinnar. Það sem er áfram innan hornklofa birtist á upprunalega tungumálinu.</target>
+            </trans-unit>
+            <trans-unit id="J5it9BS">
+                <source>description.guided_step_crowdfunding_translate_done</source>
+                <target>Söfnunina má lesa á þessu tungumáli á þýddri slóð hennar.</target>
+            </trans-unit>
+            <trans-unit id="_vLONVV">
+                <source>description.guided_step_crowdfunding_translate_open</source>
+                <target>Þýðing hefst á listanum yfir safnanir.</target>
+            </trans-unit>
+            <trans-unit id="g87OOMd">
+                <source>description.guided_step_crowdfunding_translate_tabs</source>
+                <target>Fliparnir skipta á milli tungumála, það fyrsta er tungumálið sem söfnunin var skrifuð á.</target>
+            </trans-unit>
+            <trans-unit id="9XCXN6D">
+                <source>description.guided_step_crowdfunding_translate_title</source>
+                <target>Titillinn innan hornklofa er á upprunalega tungumálinu. Á meðan hann er óþýddur er leitarvélum ekki bent á söfnunina á þessu tungumáli.</target>
+            </trans-unit>
+            <trans-unit id="iNzzZZT">
+                <source>description.guided_step_crowdfunding_trash_bin</source>
+                <target>Fyrir ofan listann sýnir hnappurinn „Ruslafata“ safnanirnar sem teknar hafa verið af honum, og þær einar.</target>
+            </trans-unit>
+            <trans-unit id="0tj3CPQ">
+                <source>description.guided_step_crowdfunding_trash_delete</source>
+                <target>Hnappurinn með kassanum í línu söfnunarinnar. Hann biður um staðfestingu og tekur síðan söfnunina af listanum: síðan hennar svarar 410 og hún heldur öllu sem hún geymir. Hakaðu við nokkrar safnanir og veldu „Færa í ruslafötu“ til að setja þær þangað saman.</target>
+            </trans-unit>
+            <trans-unit id="5CL1y0.">
+                <source>description.guided_step_crowdfunding_trash_done</source>
+                <target>Á meðan söfnun er í ruslafötunni getur hún komið aftur. Að tæma hana er sérstök ákvörðun, tekin línu fyrir línu.</target>
+            </trans-unit>
+            <trans-unit id="We..oY8">
+                <source>description.guided_step_crowdfunding_trash_open</source>
+                <target>Söfnunin sem á að taka burt er á þessum lista.</target>
+            </trans-unit>
+            <trans-unit id="kZI5Ik8">
+                <source>description.guided_step_crowdfunding_trash_purge</source>
+                <target>Síðasta skrefið og það eina sem ekki er hægt að afturkalla: söfnunin, miðlar hennar, umbun, útdrættir og móttekin framlög hverfa fyrir fullt og allt og framvísun af gerðinni gone er skilin eftir á slóð hennar. Hakaðu við nokkrar safnanir til að tæma ruslafötuna í einu lagi.</target>
+            </trans-unit>
+            <trans-unit id="UI0HAAt">
+                <source>description.guided_step_crowdfunding_trash_restore</source>
+                <target>Skilar söfnuninni með öllu sem hún geymir enn. Hún kemur aftur falin, því kveikt var á rofa hennar þegar hún fór í ruslafötuna.</target>
+            </trans-unit>
+            <trans-unit id="W6mSS0W">
+                <source>flash.counterparts_kept_subscribed</source>
+                <target>Umbun sem stuðningsaðilar hafa þegar valið var haldið: %counterparts%</target>
+            </trans-unit>
+            <trans-unit id="_8DWjT5">
+                <source>flash.crowdfunding_deleted_permanently</source>
+                <target>Söfnuninni hefur verið eytt fyrir fullt og allt, með öllu sem hún geymdi.</target>
+            </trans-unit>
+            <trans-unit id="lKWAzmQ">
+                <source>flash.crowdfunding_restored</source>
+                <target>Söfnunin hefur verið endurheimt, falin: opnaðu hana þegar síðan hennar hefur verið sett saman á ný.</target>
+            </trans-unit>
+            <trans-unit id="O5f2GCG">
+                <source>flash.lotteries_kept_drawn</source>
+                <target>Happdrætti þar sem miðar hafa þegar selst voru látin halda sér: %lotteries%</target>
+            </trans-unit>
+            <trans-unit id="Gc5WKsr">
+                <source>label.add_news</source>
+                <target>Bæta við frétt</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>bætt við!</target>
+            </trans-unit>
+            <trans-unit id="8F16cl6">
+                <source>label.allocated</source>
+                <target>Úthlutaðir miðar</target>
+            </trans-unit>
+            <trans-unit id="f7uZKuS">
+                <source>label.amount_achieved</source>
+                <target>Upphæð sem náðst hefur</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Akkeri</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Stutt auðkenni til að tengja valmyndina við þennan hluta (t.d. „safnanir“). Tómt = leitt af titlinum.</target>
+            </trans-unit>
+            <trans-unit id="rB0F4ao">
+                <source>label.anonymous</source>
+                <target>Nafnlaust</target>
+            </trans-unit>
+            <trans-unit id="J2_zmdF">
+                <source>label.author</source>
+                <target>Höfundur</target>
+            </trans-unit>
+            <trans-unit id="oe3QmTO">
+                <source>label.author_presentation</source>
+                <target>Kynning höfundar</target>
+            </trans-unit>
+            <trans-unit id="akzzLrP">
+                <source>label.begin_date</source>
+                <target>Upphafsdagur</target>
+            </trans-unit>
+            <trans-unit id="ZYSu8_e">
+                <source>label.block_campaigns</source>
+                <target>Hópfjármögnunarsafnanir</target>
+            </trans-unit>
+            <trans-unit id="lSGVTVq">
+                <source>label.block_campaigns_description</source>
+                <target>Opnar safnanir, hver á sínu spjaldi með mæli og lokadegi, sem uppfærast af sjálfu sér.</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Lýsing</target>
+            </trans-unit>
+            <trans-unit id="7QcgnDK">
+                <source>label.block_counterparts</source>
+                <target>Umbun söfnunar</target>
+            </trans-unit>
+            <trans-unit id="qb7ukag">
+                <source>label.block_counterparts_description</source>
+                <target>Umbun söfnunarinnar í línum sem hægt er að opna, með áherslu á eitt þrep og því sem eftir er á lager.</target>
+            </trans-unit>
+            <trans-unit id="EOPRqPX">
+                <source>label.block_eyebrow</source>
+                <target>Yfirtitill</target>
+            </trans-unit>
+            <trans-unit id="_GdsAH3">
+                <source>label.block_highlighted_counterpart</source>
+                <target>Umbun með áherslu</target>
+            </trans-unit>
+            <trans-unit id="1UCcf5f">
+                <source>label.block_highlighted_counterpart_help</source>
+                <target>Slóðarheiti umbunarinnar sem á að ramma inn, haft autt til að leggja ekki áherslu á neina.</target>
+            </trans-unit>
+            <trans-unit id="JwjYlDA">
+                <source>label.block_intro</source>
+                <target>Inngangur</target>
+            </trans-unit>
+            <trans-unit id="XvzdMRN">
+                <source>label.block_link_label</source>
+                <target>Heiti tengils hlutans</target>
+            </trans-unit>
+            <trans-unit id="lUsV6nU">
+                <source>label.block_link_url</source>
+                <target>Vefslóð tengils hlutans</target>
+            </trans-unit>
+            <trans-unit id="TbQrtiQ">
+                <source>label.block_link_url_help</source>
+                <target>Tengillinn er við enda fyrirsagnarlínunnar. Báðir reitirnir eru nauðsynlegir: annar án hins sýnir ekkert.</target>
+            </trans-unit>
+            <trans-unit id="bOvLcOe">
+                <source>label.block_lottery</source>
+                <target>Happdrætti söfnunar</target>
+            </trans-unit>
+            <trans-unit id=".KdhgZq">
+                <source>label.block_lottery_description</source>
+                <target>Útdrættir söfnunarinnar og vinningar þeirra, lesið beint úr happdrættunum.</target>
+            </trans-unit>
+            <trans-unit id="mx.fFeq">
+                <source>label.block_low_stock_threshold</source>
+                <target>Mörk fyrir lága birgðastöðu</target>
+            </trans-unit>
+            <trans-unit id="N3IDrzI">
+                <source>label.block_max_campaigns</source>
+                <target>Fjöldi safnana (tómt = allar)</target>
+            </trans-unit>
+            <trans-unit id="XmO5Zkc">
+                <source>label.block_ratio</source>
+                <target>Hlutföll mynda</target>
+            </trans-unit>
+            <trans-unit id="rwP.74_">
+                <source>label.block_ratio_free</source>
+                <target>Frjálst</target>
+            </trans-unit>
+            <trans-unit id="rfAWgmE">
+                <source>label.block_ratio_landscape</source>
+                <target>Lárétt</target>
+            </trans-unit>
+            <trans-unit id="PdHOL3E">
+                <source>label.block_ratio_square</source>
+                <target>Ferningur</target>
+            </trans-unit>
+            <trans-unit id="MRwAZ7t">
+                <source>label.block_show_tickets_count</source>
+                <target>Sýna fjölda úthlutaðra miða</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Birtingartími skyggnu (ms)</target>
+            </trans-unit>
+            <trans-unit id="qY3htPq">
+                <source>label.block_slider</source>
+                <target>Myndefni söfnunar</target>
+            </trans-unit>
+            <trans-unit id="tg4Ac7t">
+                <source>label.block_slider_description</source>
+                <target>Myndefni söfnunarinnar í skyggnusýningu, án þess að þurfa að hlaða því upp aftur.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Titill</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Blokkir</target>
+            </trans-unit>
+            <trans-unit id="3Lb2a5V">
+                <source>label.campaign</source>
+                <target>Söfnun</target>
+            </trans-unit>
+            <trans-unit id="Yhua9nL">
+                <source>label.campaigns</source>
+                <target>Safnanir</target>
+            </trans-unit>
+            <trans-unit id="pXoyqkP">
+                <source>label.category_crowdfunding</source>
+                <target>Hópfjármögnun</target>
+            </trans-unit>
+            <trans-unit id="x_zkKv9">
+                <source>label.come_back_on</source>
+                <target>komdu aftur</target>
+            </trans-unit>
+            <trans-unit id="f7w7ZE0">
+                <source>label.content</source>
+                <target>Efni</target>
+            </trans-unit>
+            <trans-unit id="7mK4okl">
+                <source>label.contribute</source>
+                <target>Styrkja</target>
+            </trans-unit>
+            <trans-unit id="uNApWfl">
+                <source>label.contribution_counterparts_reminder</source>
+                <target>Umbunin sem var valin:</target>
+            </trans-unit>
+            <trans-unit id="E5qz2An">
+                <source>label.contribution_thanks</source>
+                <target>Við þökkum þér fyrir framlagið og traustið!</target>
+            </trans-unit>
+            <trans-unit id="C5TwOKs">
+                <source>label.contributors</source>
+                <target>Stuðningsaðilar</target>
+            </trans-unit>
+            <trans-unit id="gKeV_mF">
+                <source>label.counterpart_name_alchemist</source>
+                <target>Gullgerðarmaður</target>
+            </trans-unit>
+            <trans-unit id="1xGGDMu">
+                <source>label.counterpart_name_ambassador</source>
+                <target>Sendiherra</target>
+            </trans-unit>
+            <trans-unit id="sd_ttCF">
+                <source>label.counterpart_name_apprentice</source>
+                <target>Lærlingur</target>
+            </trans-unit>
+            <trans-unit id="3UiIg.m">
+                <source>label.counterpart_name_builder</source>
+                <target>Byggingameistari</target>
+            </trans-unit>
+            <trans-unit id="PtGgzc.">
+                <source>label.counterpart_name_enchanter</source>
+                <target>Galdrameistari</target>
+            </trans-unit>
+            <trans-unit id="nPIznWz">
+                <source>label.counterpart_name_maestro</source>
+                <target>Meistari</target>
+            </trans-unit>
+            <trans-unit id="1Bl7ZRv">
+                <source>label.counterpart_name_oracle</source>
+                <target>Véfrétt</target>
+            </trans-unit>
+            <trans-unit id="QbVyfpW">
+                <source>label.counterpart_name_pioneer</source>
+                <target>Frumkvöðull</target>
+            </trans-unit>
+            <trans-unit id="tm7x5A6">
+                <source>label.counterpart_name_scout</source>
+                <target>Könnuður</target>
+            </trans-unit>
+            <trans-unit id="6VEAuWL">
+                <source>label.counterpart_name_visionary</source>
+                <target>Hugsuður</target>
+            </trans-unit>
+            <trans-unit id="wW2Rykr">
+                <source>label.counterparts</source>
+                <target>Umbun</target>
+            </trans-unit>
+            <trans-unit id="jlclC00">
+                <source>label.counterparts_oversold</source>
+                <target>Umbun seld umfram upplag</target>
+            </trans-unit>
+            <trans-unit id="iFh7z4x">
+                <source>label.cover</source>
+                <target>Forsíðumynd söfnunar</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Stofnun</target>
+            </trans-unit>
+            <trans-unit id="65YupRM">
+                <source>label.crowdfunding</source>
+                <target>Hópfjármögnun</target>
+            </trans-unit>
+            <trans-unit id="DDD762x">
+                <source>label.crowdfunding_contribution</source>
+                <target>Framlag til hópfjármögnunar</target>
+            </trans-unit>
+            <trans-unit id="x5e1r02">
+                <source>label.crowdfunding_ended</source>
+                <target>Fjármögnun lokið</target>
+            </trans-unit>
+            <trans-unit id="by.JcZR">
+                <source>label.crowdfunding_not_started</source>
+                <target>Fjármögnun ekki hafin</target>
+            </trans-unit>
+            <trans-unit id="AazpE_9">
+                <source>label.crowdfunding_social</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="j5XunPw">
+                <source>label.crowdfunding_social_date_format</source>
+                <target>j.n.</target>
+            </trans-unit>
+            <trans-unit id="TSio615">
+                <source>label.crowdfunding_social_published</source>
+                <target>Birt %date%</target>
+            </trans-unit>
+            <trans-unit id="4YMGZMx">
+                <source>label.crowdfunding_social_reserved</source>
+                <target>Frátekin %date%</target>
+            </trans-unit>
+            <trans-unit id="ppQ3IHB">
+                <source>label.crowdfundings</source>
+                <target>Hópfjármögnunarsafnanir</target>
+            </trans-unit>
+            <trans-unit id="AdZ6CDL">
+                <source>label.currency</source>
+                <target>Gjaldmiðill</target>
+            </trans-unit>
+            <trans-unit id="3oRGY77">
+                <source>label.dates</source>
+                <target>Dagsetningar</target>
+            </trans-unit>
+            <trans-unit id="yDl2fKN">
+                <source>label.days_left</source>
+                <target>Dagar eftir</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Lýsing</target>
+            </trans-unit>
+            <trans-unit id="VnW7Zhx">
+                <source>label.draw</source>
+                <target>Útdráttur</target>
+            </trans-unit>
+            <trans-unit id="yaZhoxM">
+                <source>label.draw_date</source>
+                <target>Dagsetning útdráttar</target>
+            </trans-unit>
+            <trans-unit id="jBpUgmt">
+                <source>label.enable_lottery</source>
+                <target>Virkja happdrætti</target>
+            </trans-unit>
+            <trans-unit id="T1IX8vB">
+                <source>label.end_date</source>
+                <target>Lokadagur</target>
+            </trans-unit>
+            <trans-unit id="7YIlu03">
+                <source>label.expected_delivery</source>
+                <target>Áætluð afhending</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Á þessu tungumáli (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Þessir textar tilheyra aðeins þessu tungumáli. Annað – markmið, gjaldmiðill, dagsetningar, slóðarheiti – er alls staðar eins og því er breytt á skjá upprunalega tungumálsins.</target>
+            </trans-unit>
+            <trans-unit id="DCH0Xrv">
+                <source>label.follow_up</source>
+                <target>Við bregðumst við þessu mjög fljótlega.</target>
+            </trans-unit>
+            <trans-unit id="WUDdLAg">
+                <source>label.funding</source>
+                <target>Fjármögnun</target>
+            </trans-unit>
+            <trans-unit id="B3UCgwK">
+                <source>label.goal</source>
+                <target>Markmið</target>
+            </trans-unit>
+            <trans-unit id="OA0H3bI">
+                <source>label.good_luck</source>
+                <target>Gangi þér vel!</target>
+            </trans-unit>
+            <trans-unit id="mCTG_Kk">
+                <source>label.guided_project_crowdfunding_blocks</source>
+                <target>Setja saman afganginn af síðunni</target>
+            </trans-unit>
+            <trans-unit id="Yd3LkjK">
+                <source>label.guided_project_crowdfunding_campaign</source>
+                <target>Búa til söfnun</target>
+            </trans-unit>
+            <trans-unit id="3_2DV_Z">
+                <source>label.guided_project_crowdfunding_counterpart</source>
+                <target>Bjóða umbun</target>
+            </trans-unit>
+            <trans-unit id="TmOoaSD">
+                <source>label.guided_project_crowdfunding_counterparts_shipping</source>
+                <target>Senda umbunina</target>
+            </trans-unit>
+            <trans-unit id="GztwfM0">
+                <source>label.guided_project_crowdfunding_draw_video</source>
+                <target>Birta myndband af útdrættinum</target>
+            </trans-unit>
+            <trans-unit id="cx_q9.J">
+                <source>label.guided_project_crowdfunding_lottery</source>
+                <target>Opna happdrætti</target>
+            </trans-unit>
+            <trans-unit id="3kvYf07">
+                <source>label.guided_project_crowdfunding_media</source>
+                <target>Myndskreyta söfnunina</target>
+            </trans-unit>
+            <trans-unit id="BU0nB.g">
+                <source>label.guided_project_crowdfunding_news</source>
+                <target>Leiðrétta frétt</target>
+            </trans-unit>
+            <trans-unit id="TQxRx26">
+                <source>label.guided_project_crowdfunding_publish</source>
+                <target>Opna söfnunina fyrir almenningi</target>
+            </trans-unit>
+            <trans-unit id="zYvHP_e">
+                <source>label.guided_project_crowdfunding_translate</source>
+                <target>Þýða söfnun</target>
+            </trans-unit>
+            <trans-unit id="On0Ss.9">
+                <source>label.guided_project_crowdfunding_trash</source>
+                <target>Taka söfnun burt</target>
+            </trans-unit>
+            <trans-unit id="MG1lau0">
+                <source>label.guided_step_crowdfunding_blocks_add</source>
+                <target>Bæta við blokkum</target>
+            </trans-unit>
+            <trans-unit id="EgFe_pG">
+                <source>label.guided_step_crowdfunding_blocks_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="DMiqtI_">
+                <source>label.guided_step_crowdfunding_blocks_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="cbIbuxK">
+                <source>label.guided_step_crowdfunding_blocks_listing</source>
+                <target>Telja safnanir upp annars staðar</target>
+            </trans-unit>
+            <trans-unit id="XxPn7h8">
+                <source>label.guided_step_crowdfunding_blocks_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="y6908zv">
+                <source>label.guided_step_crowdfunding_blocks_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="xT38DBt">
+                <source>label.guided_step_crowdfunding_campaign_author</source>
+                <target>Höfundurinn</target>
+            </trans-unit>
+            <trans-unit id="Wx.Js62">
+                <source>label.guided_step_crowdfunding_campaign_begin_date</source>
+                <target>Upphafsdagurinn</target>
+            </trans-unit>
+            <trans-unit id="Jb6pXC_">
+                <source>label.guided_step_crowdfunding_campaign_currency</source>
+                <target>Gjaldmiðillinn</target>
+            </trans-unit>
+            <trans-unit id="gaDAn30">
+                <source>label.guided_step_crowdfunding_campaign_description</source>
+                <target>Kynningin</target>
+            </trans-unit>
+            <trans-unit id=".rDKH9V">
+                <source>label.guided_step_crowdfunding_campaign_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id=".E25z.I">
+                <source>label.guided_step_crowdfunding_campaign_end_date</source>
+                <target>Lokadagurinn</target>
+            </trans-unit>
+            <trans-unit id="Y0TLiku">
+                <source>label.guided_step_crowdfunding_campaign_goal</source>
+                <target>Markmiðið</target>
+            </trans-unit>
+            <trans-unit id="0BpmxEC">
+                <source>label.guided_step_crowdfunding_campaign_new</source>
+                <target>Bæta við söfnun</target>
+            </trans-unit>
+            <trans-unit id="2Ku_c9D">
+                <source>label.guided_step_crowdfunding_campaign_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="wTRt9xJ">
+                <source>label.guided_step_crowdfunding_campaign_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="YHLyaPS">
+                <source>label.guided_step_crowdfunding_campaign_slug</source>
+                <target>Slóð síðunnar</target>
+            </trans-unit>
+            <trans-unit id="EqjHrxc">
+                <source>label.guided_step_crowdfunding_campaign_title</source>
+                <target>Titillinn</target>
+            </trans-unit>
+            <trans-unit id="Gd8U_Bz">
+                <source>label.guided_step_crowdfunding_counterpart_add</source>
+                <target>Bæta við umbun</target>
+            </trans-unit>
+            <trans-unit id="E5J5ryF">
+                <source>label.guided_step_crowdfunding_counterpart_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="eCIGVQv">
+                <source>label.guided_step_crowdfunding_counterpart_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="f8biVPd">
+                <source>label.guided_step_crowdfunding_counterpart_expand</source>
+                <target>Opna umbunina</target>
+            </trans-unit>
+            <trans-unit id="leZR2g_">
+                <source>label.guided_step_crowdfunding_counterpart_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="OcYkZI6">
+                <source>label.guided_step_crowdfunding_counterpart_quantity</source>
+                <target>Takmarkaði fjöldinn</target>
+            </trans-unit>
+            <trans-unit id="GsHraQp">
+                <source>label.guided_step_crowdfunding_counterpart_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="8Xbm7Bu">
+                <source>label.guided_step_crowdfunding_counterpart_shipping</source>
+                <target>Sending og afhending</target>
+            </trans-unit>
+            <trans-unit id="hgQyHDg">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_done</source>
+                <target>Sendingin er frágengin</target>
+            </trans-unit>
+            <trans-unit id="xNp120N">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_filter</source>
+                <target>Sýna greiddar pantanir</target>
+            </trans-unit>
+            <trans-unit id="S5p7EeZ">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_labels</source>
+                <target>Prenta límmiðana</target>
+            </trans-unit>
+            <trans-unit id="loSS9MS">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_open</source>
+                <target>Opna körfurnar</target>
+            </trans-unit>
+            <trans-unit id="TFA1vFY">
+                <source>label.guided_step_crowdfunding_counterparts_shipping_send</source>
+                <target>Merkja umbunina sem senda</target>
+            </trans-unit>
+            <trans-unit id="DXu9CXs">
+                <source>label.guided_step_crowdfunding_draw_video_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="81ZTecp">
+                <source>label.guided_step_crowdfunding_draw_video_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="8UKzmwC">
+                <source>label.guided_step_crowdfunding_draw_video_lottery</source>
+                <target>Opna happdrættið</target>
+            </trans-unit>
+            <trans-unit id="YayYWpV">
+                <source>label.guided_step_crowdfunding_draw_video_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="tMXXy86">
+                <source>label.guided_step_crowdfunding_draw_video_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="VRIi4aB">
+                <source>label.guided_step_crowdfunding_draw_video_upload</source>
+                <target>Setja myndbandið inn við happdrættið</target>
+            </trans-unit>
+            <trans-unit id="wmjl5ST">
+                <source>label.guided_step_crowdfunding_draw_video_youtube</source>
+                <target>Eða nota myndbandavef</target>
+            </trans-unit>
+            <trans-unit id="ElxQNB0">
+                <source>label.guided_step_crowdfunding_lottery_add</source>
+                <target>Bæta við happdrætti</target>
+            </trans-unit>
+            <trans-unit id="uHErnL1">
+                <source>label.guided_step_crowdfunding_lottery_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="wK2a0oP">
+                <source>label.guided_step_crowdfunding_lottery_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="nGl.xzQ">
+                <source>label.guided_step_crowdfunding_lottery_expand</source>
+                <target>Það sem happdrættið geymir</target>
+            </trans-unit>
+            <trans-unit id="6WPGw5q">
+                <source>label.guided_step_crowdfunding_lottery_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="fmpjvMO">
+                <source>label.guided_step_crowdfunding_lottery_prizes</source>
+                <target>Vinningarnir</target>
+            </trans-unit>
+            <trans-unit id="XiQEN7x">
+                <source>label.guided_step_crowdfunding_lottery_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="pwVa2mi">
+                <source>label.guided_step_crowdfunding_media_cover</source>
+                <target>Forsíðumyndin</target>
+            </trans-unit>
+            <trans-unit id="49.9gFs">
+                <source>label.guided_step_crowdfunding_media_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="xH_WYSz">
+                <source>label.guided_step_crowdfunding_media_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="2ph0PBB">
+                <source>label.guided_step_crowdfunding_media_hero</source>
+                <target>Opnunarmyndin</target>
+            </trans-unit>
+            <trans-unit id="BRCuw7c">
+                <source>label.guided_step_crowdfunding_media_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="eiB_Bfr">
+                <source>label.guided_step_crowdfunding_media_photos</source>
+                <target>Ljósmyndirnar</target>
+            </trans-unit>
+            <trans-unit id="IUbfdAN">
+                <source>label.guided_step_crowdfunding_media_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="WJs2doU">
+                <source>label.guided_step_crowdfunding_media_videos</source>
+                <target>Myndböndin</target>
+            </trans-unit>
+            <trans-unit id="cxvRzIZ">
+                <source>label.guided_step_crowdfunding_news_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="lIzpyWf">
+                <source>label.guided_step_crowdfunding_news_edit</source>
+                <target>Breyta söfnuninni</target>
+            </trans-unit>
+            <trans-unit id="7eV9COe">
+                <source>label.guided_step_crowdfunding_news_expand</source>
+                <target>Opna fréttina</target>
+            </trans-unit>
+            <trans-unit id="UhuQj3a">
+                <source>label.guided_step_crowdfunding_news_fieldset</source>
+                <target>Hlutinn „Fréttir“</target>
+            </trans-unit>
+            <trans-unit id="_aQo4q1">
+                <source>label.guided_step_crowdfunding_news_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="X3.0lsm">
+                <source>label.guided_step_crowdfunding_news_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="aahJWRJ">
+                <source>label.guided_step_crowdfunding_publish_done</source>
+                <target>Söfnunin er opin</target>
+            </trans-unit>
+            <trans-unit id="yNVhJzv">
+                <source>label.guided_step_crowdfunding_publish_edit</source>
+                <target>Opna söfnunina</target>
+            </trans-unit>
+            <trans-unit id="O6VP7K8">
+                <source>label.guided_step_crowdfunding_publish_hidden</source>
+                <target>Rofinn „Falin“</target>
+            </trans-unit>
+            <trans-unit id="yoc46C1">
+                <source>label.guided_step_crowdfunding_publish_open</source>
+                <target>Skjár safnananna</target>
+            </trans-unit>
+            <trans-unit id="9zddXhO">
+                <source>label.guided_step_crowdfunding_publish_preview</source>
+                <target>Forskoða</target>
+            </trans-unit>
+            <trans-unit id="9MQ3uq0">
+                <source>label.guided_step_crowdfunding_publish_qrcode</source>
+                <target>QR-kóðinn</target>
+            </trans-unit>
+            <trans-unit id="HuDqn0M">
+                <source>label.guided_step_crowdfunding_publish_reopen</source>
+                <target>Opna söfnunina á ný</target>
+            </trans-unit>
+            <trans-unit id="NoXwuPH">
+                <source>label.guided_step_crowdfunding_publish_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="jjfCbnT">
+                <source>label.guided_step_crowdfunding_publish_social</source>
+                <target>Fylgjast með færslunum</target>
+            </trans-unit>
+            <trans-unit id="hxq6JX7">
+                <source>label.guided_step_crowdfunding_publish_visit</source>
+                <target>Skoða á vefnum</target>
+            </trans-unit>
+            <trans-unit id="HaeQ8pW">
+                <source>label.guided_step_crowdfunding_translate_action</source>
+                <target>Opna tungumálaskjáinn</target>
+            </trans-unit>
+            <trans-unit id="qqCJgKY">
+                <source>label.guided_step_crowdfunding_translate_assistant</source>
+                <target>Láta gervigreindaraðstoðina þýða</target>
+            </trans-unit>
+            <trans-unit id="9Wg5PhG">
+                <source>label.guided_step_crowdfunding_translate_author</source>
+                <target>Þýða kynningu höfundarins</target>
+            </trans-unit>
+            <trans-unit id="wxoZLD7">
+                <source>label.guided_step_crowdfunding_translate_counterparts</source>
+                <target>Þýða umbunina</target>
+            </trans-unit>
+            <trans-unit id="ayXuXdd">
+                <source>label.guided_step_crowdfunding_translate_description</source>
+                <target>Þýða lýsinguna</target>
+            </trans-unit>
+            <trans-unit id="PyrSajB">
+                <source>label.guided_step_crowdfunding_translate_done</source>
+                <target>Þessu er lokið</target>
+            </trans-unit>
+            <trans-unit id="UkVbssN">
+                <source>label.guided_step_crowdfunding_translate_open</source>
+                <target>Safnanirnar þínar</target>
+            </trans-unit>
+            <trans-unit id="GwgCaQY">
+                <source>label.guided_step_crowdfunding_translate_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id=".f80QjT">
+                <source>label.guided_step_crowdfunding_translate_tabs</source>
+                <target>Velja tungumálið</target>
+            </trans-unit>
+            <trans-unit id="cVnTIoX">
+                <source>label.guided_step_crowdfunding_translate_title</source>
+                <target>Þýða titilinn</target>
+            </trans-unit>
+            <trans-unit id="i99y59p">
+                <source>label.guided_step_crowdfunding_trash_bin</source>
+                <target>Opna ruslafötuna</target>
+            </trans-unit>
+            <trans-unit id="2XSjGoo">
+                <source>label.guided_step_crowdfunding_trash_delete</source>
+                <target>Færa í ruslafötu</target>
+            </trans-unit>
+            <trans-unit id="MWCl.8k">
+                <source>label.guided_step_crowdfunding_trash_done</source>
+                <target>Ekkert glatast fyrir slysni</target>
+            </trans-unit>
+            <trans-unit id="a0hA5Ux">
+                <source>label.guided_step_crowdfunding_trash_open</source>
+                <target>Skjár safnananna</target>
+            </trans-unit>
+            <trans-unit id="NPhUOMU">
+                <source>label.guided_step_crowdfunding_trash_purge</source>
+                <target>Eyða endanlega</target>
+            </trans-unit>
+            <trans-unit id="XOsvtWe">
+                <source>label.guided_step_crowdfunding_trash_restore</source>
+                <target>Endurheimta</target>
+            </trans-unit>
+            <trans-unit id="F3Oy_bs">
+                <source>label.hero</source>
+                <target>Opnunarmynd</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Falin</target>
+            </trans-unit>
+            <trans-unit id="CXV._FX">
+                <source>label.i_contribute</source>
+                <target>Ég vil styrkja!</target>
+            </trans-unit>
+            <trans-unit id="Cp6DNFT">
+                <source>label.info_crowdfunding</source>
+                <target>Listi yfir allar hópfjármögnunarsafnanir. Búðu til, breyttu eða eyddu söfnun: markmið, dagsetningar, kynning, umbun, fréttir, miðlar og happdrætti.</target>
+            </trans-unit>
+            <trans-unit id="dNmXFy9">
+                <source>label.last_day</source>
+                <target>Síðasti dagur!</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Takmarkað magn</target>
+            </trans-unit>
+            <trans-unit id="k9iKpUW">
+                <source>label.limited_quantity_reached</source>
+                <target>Takmarkaða magnið er uppselt</target>
+            </trans-unit>
+            <trans-unit id="1EQKEoy">
+                <source>label.lottery</source>
+                <target>Happdrætti</target>
+            </trans-unit>
+            <trans-unit id="1AwkSUy">
+                <source>label.lottery_identifier</source>
+                <target>Auðkenni happdrættis</target>
+            </trans-unit>
+            <trans-unit id="Iy19Ook">
+                <source>label.lottery_tickets</source>
+                <target>Happdrættismiðar</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Miðlar</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Breyting</target>
+            </trans-unit>
+            <trans-unit id=".B3ED5Q">
+                <source>label.most_chosen</source>
+                <target>Vinsælasta valið</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Nafn</target>
+            </trans-unit>
+            <trans-unit id="QiGcdrp">
+                <source>label.news</source>
+                <target>Fréttir</target>
+            </trans-unit>
+            <trans-unit id="l7Zf_4n">
+                <source>label.next_smiley</source>
+                <target>Ég styrki til að fá næsta broskarl!</target>
+            </trans-unit>
+            <trans-unit id="XgVuHWL">
+                <source>label.no_contributor</source>
+                <target>Engir stuðningsaðilar</target>
+            </trans-unit>
+            <trans-unit id="3tvL1ry">
+                <source>label.no_counterpart</source>
+                <target>Engin umbun</target>
+            </trans-unit>
+            <trans-unit id="pXagOfJ">
+                <source>label.no_crowdfunding</source>
+                <target>Engin hópfjármögnun</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Því miður eru engar vörur eftir</target>
+            </trans-unit>
+            <trans-unit id="z.q_kcu">
+                <source>label.no_news</source>
+                <target>Engar fréttir</target>
+            </trans-unit>
+            <trans-unit id="iPDiOQk">
+                <source>label.not_yet_drawn</source>
+                <target>Ekki búið að draga</target>
+            </trans-unit>
+            <trans-unit id="muuZZsq">
+                <source>label.only_left</source>
+                <target>Aðeins eftir: %count%</target>
+            </trans-unit>
+            <trans-unit id="834lNkE">
+                <source>label.only_those_left_message</source>
+                <target>Hér birtast aðeins þau sem skildu eftir skilaboð</target>
+            </trans-unit>
+            <trans-unit id="ulZFQM6">
+                <source>label.ordered_quantity</source>
+                <target>Pantaður fjöldi</target>
+            </trans-unit>
+            <trans-unit id="z25PhN8">
+                <source>label.our_crowdfundings</source>
+                <target>Hópfjármögnunarsafnanir okkar</target>
+            </trans-unit>
+            <trans-unit id="6BF3TkV">
+                <source>label.outof</source>
+                <target>af</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Staðsetning</target>
+            </trans-unit>
+            <trans-unit id="Q1eLOqX">
+                <source>label.presentation</source>
+                <target>Framsetning</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Þessi söfnun er ekki enn opin: aðeins þú sérð þessa síðu.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Verð</target>
+            </trans-unit>
+            <trans-unit id="f9Zrtfc">
+                <source>label.prize_name_crystal</source>
+                <target>Kristall</target>
+            </trans-unit>
+            <trans-unit id="u9IB2UX">
+                <source>label.prize_name_diamond</source>
+                <target>Demantur</target>
+            </trans-unit>
+            <trans-unit id="3mgQJly">
+                <source>label.prize_name_emerald</source>
+                <target>Smaragður</target>
+            </trans-unit>
+            <trans-unit id="f71KHwG">
+                <source>label.prize_name_platinum</source>
+                <target>Platína</target>
+            </trans-unit>
+            <trans-unit id="NAruLQv">
+                <source>label.prize_name_ruby</source>
+                <target>Rúbín</target>
+            </trans-unit>
+            <trans-unit id="OLEiQQo">
+                <source>label.prize_rank</source>
+                <target>Röð vinnings</target>
+            </trans-unit>
+            <trans-unit id="vQtGepC">
+                <source>label.prizes</source>
+                <target>Vinningar</target>
+            </trans-unit>
+            <trans-unit id="1QBj5KM">
+                <source>label.project</source>
+                <target>Verkefni</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-kóði</target>
+            </trans-unit>
+            <trans-unit id="SxGGYuv">
+                <source>label.quantity</source>
+                <target>Magn</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Magn eftir</target>
+            </trans-unit>
+            <trans-unit id="PcJ4rF3">
+                <source>label.requires_shipping</source>
+                <target>Þarf að senda</target>
+            </trans-unit>
+            <trans-unit id="BisWpdc">
+                <source>label.sample_contributor_message_1</source>
+                <target>Hlakka til að fá leir á hendurnar!</target>
+            </trans-unit>
+            <trans-unit id="uMyQwAe">
+                <source>label.sample_contributor_message_2</source>
+                <target>Lengi lifi verkstæðið.</target>
+            </trans-unit>
+            <trans-unit id="sB4EBWh">
+                <source>label.sample_contributor_message_3</source>
+                <target>Fyrir laugardagsnámskeiðin sem börnin mín elska.</target>
+            </trans-unit>
+            <trans-unit id="T4J8VVm">
+                <source>label.sample_counterpart_bowl_description</source>
+                <target>Handrennd og handglerjuð skál, brennd í nýja ofninum og send heim til þín.</target>
+            </trans-unit>
+            <trans-unit id="sKHCEwG">
+                <source>label.sample_counterpart_bowl_title</source>
+                <target>Glerjuð skál</target>
+            </trans-unit>
+            <trans-unit id="RYUBv5M">
+                <source>label.sample_counterpart_day_description</source>
+                <target>Dagur við rennibekkinn með okkur, frá leir til glerungs, og gripirnir sem þú býrð til.</target>
+            </trans-unit>
+            <trans-unit id="EUTlK3z">
+                <source>label.sample_counterpart_day_title</source>
+                <target>Dagur á verkstæðinu</target>
+            </trans-unit>
+            <trans-unit id="oK7ZflP">
+                <source>label.sample_counterpart_thanks_description</source>
+                <target>Nafnið þitt á vegg verkstæðisins og fréttir af ofninum eftir hverja brennslu.</target>
+            </trans-unit>
+            <trans-unit id="vMmVF9E">
+                <source>label.sample_counterpart_thanks_title</source>
+                <target>Takk!</target>
+            </trans-unit>
+            <trans-unit id="zc41ew0">
+                <source>label.sample_crowdfunding_author</source>
+                <target>Tveir leirkerasmiðir sem hafa í tíu ár haft aðsetur í gamalli hlöðu, renna nytjahluti og miðla handverkinu.</target>
+            </trans-unit>
+            <trans-unit id="cCVfEh6">
+                <source>label.sample_crowdfunding_description</source>
+                <target>Gamli ofninn okkar hefur brennt sína síðustu gripi. Hjálpaðu okkur að setja upp nýjan, stærri og sparneytnari, svo að við getum haldið áfram að renna, glerja og halda laugardagsnámskeiðin.</target>
+            </trans-unit>
+            <trans-unit id="W3GGNVn">
+                <source>label.sample_crowdfunding_title</source>
+                <target>Nýr ofn fyrir leirverkstæðið</target>
+            </trans-unit>
+            <trans-unit id="GZpo4Hi">
+                <source>label.sample_crowdfunding_use_for</source>
+                <target>Rafmagnsofninn, 120 lítra, tenging hans hjá rafvirkja og eldföstu hillurnar sem fara inn í hann.</target>
+            </trans-unit>
+            <trans-unit id="svywq0f">
+                <source>label.sample_news_content</source>
+                <target>Þökk sé ykkur gátum við lagt inn pöntunina: ofninn kemur í vor. Kærar þakkir, öll!</target>
+            </trans-unit>
+            <trans-unit id="FtHh_84">
+                <source>label.sample_news_title</source>
+                <target>Ofninn hefur verið pantaður</target>
+            </trans-unit>
+            <trans-unit id="ZMs9.pW">
+                <source>label.sample_prize_description</source>
+                <target>Dregið úr hópi stuðningsaðila þegar söfnuninni lýkur: framreiðslufat, mótað og glerjað á verkstæðinu.</target>
+            </trans-unit>
+            <trans-unit id="eJLUpBO">
+                <source>label.sample_prize_title</source>
+                <target>Stórt áritað fat</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Bakgrunnur hlutans</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Dökkur</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Litar hlutann með heilum fleti í fullri breidd – textar, línur og hnappar í honum snúast sjálfkrafa við svo þeir haldist læsilegir.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Ljósgrár</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Enginn (bakgrunnur síðunnar)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Aðallitur</target>
+            </trans-unit>
+            <trans-unit id="WTG_sdU">
+                <source>label.slides</source>
+                <target>Myndarenna</target>
+            </trans-unit>
+            <trans-unit id="B3H3lVW">
+                <source>label.ticket_number</source>
+                <target>Miðanúmer</target>
+            </trans-unit>
+            <trans-unit id="ZYvVtBC">
+                <source>label.tickets_used</source>
+                <target>Aðeins sumir miðar sjást í hreyfimyndinni en að sjálfsögðu eru þeir allir með í útdrættinum.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titill</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Ekki fáanlegt</target>
+            </trans-unit>
+            <trans-unit id="IYGCM0P">
+                <source>label.use</source>
+                <target>Notkun</target>
+            </trans-unit>
+            <trans-unit id="9E9CdsW">
+                <source>label.use_for</source>
+                <target>Notað fyrir</target>
+            </trans-unit>
+            <trans-unit id="4aBckcp">
+                <source>label.video_url</source>
+                <target>Slóð myndbandsins</target>
+            </trans-unit>
+            <trans-unit id="ruhhHj3">
+                <source>label.video_url_unknown</source>
+                <target>Þessi slóð tilheyrir engum þekktum myndbandavef (YouTube, Vimeo, Dailymotion, TikTok).</target>
+            </trans-unit>
+            <trans-unit id="eRXVDgZ">
+                <source>label.videos</source>
+                <target>Myndbönd</target>
+            </trans-unit>
+            <trans-unit id="rJFIqnF">
+                <source>label.website</source>
+                <target>Vefsíða</target>
+            </trans-unit>
+            <trans-unit id="fYqAHL0">
+                <source>label.winner_ticket</source>
+                <target>Vinningsmiði</target>
+            </trans-unit>
+            <trans-unit id="hro5Y9n">
+                <source>label.winning_ticket</source>
+                <target>Vinningsmiði!</target>
+            </trans-unit>
+            <trans-unit id="7jzpD3i">
+                <source>label.youtube_or_upload</source>
+                <target>ANNAÐHVORT slóð myndbandsins á myndbandavef (YouTube, Vimeo, Dailymotion…) EÐA myndbandsskrá hér fyrir neðan</target>
+            </trans-unit>
+            <trans-unit id="1fbQEIp">
+                <source>text.counterparts_ended</source>
+                <target>Fjármögnuninni er lokið: þessi umbun er ekki lengur í boði.</target>
+            </trans-unit>
+            <trans-unit id="hyFlSD_">
+                <source>text.counterparts_not_started</source>
+                <target>Fjármögnunin er ekki hafin: þessi umbun verður í boði frá og með</target>
+            </trans-unit>
+            <trans-unit id="w_F5eaP">
+                <source>text.cover</source>
+                <target>Myndin sem stendur fyrir söfnunina alls staðar þar sem hún er nefnd án þess að vera opin: á spjaldinu í yfirlitinu og í tenglinum sem er deilt á samfélagsmiðlum. Sýnd í heilu lagi, aldrei skorin. Aðeins ein á hverja söfnun.</target>
+            </trans-unit>
+            <trans-unit id="lMuHD.4">
+                <source>text.crowdfundings</source>
+                <target>Hópfjármögnunarsafnanir vefsins: kynntu þér hvert verkefni og umbunina sem fylgir og styrktu það á netinu.</target>
+            </trans-unit>
+            <trans-unit id="ExVqe8o">
+                <source>text.hero</source>
+                <target>Myndin sem síða söfnunarinnar opnast á, undir titlinum. Yfirlitið og samfélagsmiðlar sýna forsíðumyndina hér fyrir ofan. Aðeins ein á hverja söfnun.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Falin söfnun sést hvorki á listanum, í veftrénu né í körfunni og síðan hennar svarar 404: hún er lesin með aðgerðinni „Forskoða“.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Bættu atriðum við ÁN miðlunarskráa/skráa og bættu þeim síðan við á eftir, annars virkar þetta ekki.</target>
+            </trans-unit>
+            <trans-unit id="QsMOM4Y">
+                <source>text.lottery_information</source>
+                <target>Sumri umbun fylgja happdrættismiðar og vinningarnir eru taldir upp hér fyrir neðan.</target>
+            </trans-unit>
+            <trans-unit id="oBbhXg0">
+                <source>text.lottery_reminder</source>
+                <target>Með framlagi þínu til hópfjármögnunar fékkstu happdrættismiðana hér fyrir neðan:</target>
+            </trans-unit>
+            <trans-unit id="9pUi4A6">
+                <source>text.lottery_ticket_winner</source>
+                <target>Þú tókst þátt í happdrætti tengdu hópfjármögnun og þú vannst!</target>
+            </trans-unit>
+            <trans-unit id="4wLfKIy">
+                <source>text.meta_crowdfundings</source>
+                <target>Hópfjármögnunarsafnanir hjá %site%: kynntu þér hvert verkefni og umbunina sem fylgir og styrktu það á netinu.</target>
+            </trans-unit>
+            <trans-unit id="KpQXqZC">
+                <source>text.qrcode</source>
+                <target>Til að prenta á veggspjald eða kynningarblað: hann leiðir á opinbera síðu söfnunarinnar.</target>
+            </trans-unit>
+            <trans-unit id="mX8rxjn">
+                <source>text.slides</source>
+                <target>Myndirnar sem myndarennan á síðunni sýnir hverja af annarri. Til að sýna sömu mynd í opnun og í myndarennunni skaltu hlaða henni í báða reitina.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

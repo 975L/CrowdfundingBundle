@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 // The wheel's own wording, written by JS after a fetch where a Twig |trans never reaches: a locale dropped falls back to English, a missing key renders raw to the visitor
 class TranslationsJsTest extends TestCase
 {
-    private const array LOCALES = ['en', 'es', 'fr', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
+    private const array LOCALES = ['en', 'es', 'fr', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'];
 
     public function testEveryShippedLocaleIsPresent(): void
     {
@@ -34,6 +34,26 @@ class TranslationsJsTest extends TestCase
 
         foreach (self::LOCALES as $locale) {
             $this->assertSame($reference, array_keys($translations[$locale]), sprintf('The "%s" locale does not carry the same keys as "en"', $locale));
+        }
+    }
+
+    // The winner line is written by the page then by the wheel: both must use the same words, "name" being a person's here
+    public function testTheWheelSpeaksAsThePage(): void
+    {
+        $translations = $this->loadTranslations();
+
+        foreach (self::LOCALES as $locale) {
+            $catalog = simplexml_load_file(\dirname(__DIR__, 2) . '/translations/crowdfunding.' . $locale . '.xlf');
+            $this->assertNotFalse($catalog);
+
+            $targets = [];
+            foreach ($catalog->file->body->{'trans-unit'} as $unit) {
+                $targets[(string) $unit->source] = (string) $unit->target;
+            }
+
+            foreach (['anonymous' => 'label.anonymous', 'draw.date' => 'label.draw_date', 'name' => 'label.name'] as $key => $label) {
+                $this->assertSame($targets[$label], $translations[$locale][$key], sprintf('"%s" differs between the wheel and the page in "%s"', $key, $locale));
+            }
         }
     }
 

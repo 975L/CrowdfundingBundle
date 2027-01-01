@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>De campagne staat online zodra ze bestaat, en is zichtbaar tussen haar twee datums. De volgende rondleidingen vullen de campagne aan: haar afbeeldingen, haar tegenprestaties, haar loterij.</target>
+                <target>De campagne is aangemaakt, verborgen totdat u haar voor het publiek openstelt, en daarna zichtbaar tussen haar twee datums. De volgende rondleidingen vullen de campagne aan: haar afbeeldingen, haar tegenprestaties, haar loterij.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

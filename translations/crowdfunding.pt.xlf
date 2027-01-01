@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>A campanha fica online assim que existe, e visível entre as suas duas datas. Os percursos seguintes completam-na: as suas imagens, as suas recompensas, a sua rifa.</target>
+                <target>A campanha está criada, oculta até a abrir ao público, e depois visível entre as suas duas datas. Os percursos seguintes completam-na: as suas imagens, as suas recompensas, a sua rifa.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

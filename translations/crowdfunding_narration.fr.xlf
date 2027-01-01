@@ -52,7 +52,7 @@
             </trans-unit>
             <trans-unit id="km659jZ">
                 <source>narration.guided_step_crowdfunding_campaign_done</source>
-                <target>Votre campagne est en ligne. Elle est visible entre ses deux dates, et les parcours suivants la complètent : ses images, ses contreparties, sa loterie.</target>
+                <target>Votre campagne est créée. Elle reste masquée tant que vous ne l'ouvrez pas au public, puis elle est visible entre ses deux dates. Les parcours suivants la complètent : ses images, ses contreparties, sa loterie.</target>
             </trans-unit>
             <trans-unit id="oO7k3cD">
                 <source>narration.guided_step_crowdfunding_campaign_end_date</source>

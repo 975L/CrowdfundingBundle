@@ -79,5 +79,77 @@ export default {
         "draw.date": "Data losowania",
         "failed.draw.winner": "Nie udało się wylosować zwycięzcy. Spróbuj ponownie.",
         "name": "Imię i nazwisko"
+    },
+    "el": {
+        "anonymous": "Ανώνυμα",
+        "draw.date": "Ημερομηνία της κλήρωσης",
+        "failed.draw.winner": "Δεν ήταν δυνατή η κλήρωση νικητή. Δοκιμάστε ξανά.",
+        "name": "Όνομα"
+    },
+    "cs": {
+        "anonymous": "Anonym",
+        "draw.date": "Datum losování",
+        "failed.draw.winner": "Výherce se nepodařilo vylosovat. Zkuste to prosím znovu.",
+        "name": "Jméno"
+    },
+    "hu": {
+        "anonymous": "Névtelen",
+        "draw.date": "A sorsolás dátuma",
+        "failed.draw.winner": "Nem sikerült nyertest sorsolni. Próbálja újra.",
+        "name": "Név"
+    },
+    "ro": {
+        "anonymous": "Anonim",
+        "draw.date": "Data tragerii la sorți",
+        "failed.draw.winner": "Nu s-a putut trage la sorți un câștigător. Vă rugăm să încercați din nou.",
+        "name": "Nume"
+    },
+    "sk": {
+        "anonymous": "Anonym",
+        "draw.date": "Dátum žrebovania",
+        "failed.draw.winner": "Výhercu sa nepodarilo vyžrebovať. Skúste to znova.",
+        "name": "Meno"
+    },
+    "bg": {
+        "anonymous": "Анонимен",
+        "draw.date": "Дата на теглене на жребия",
+        "failed.draw.winner": "Не можа да бъде изтеглен печеливш. Моля, опитайте отново.",
+        "name": "Име"
+    },
+    "hr": {
+        "anonymous": "Anonimno",
+        "draw.date": "Datum izvlačenja",
+        "failed.draw.winner": "Izvlačenje dobitnika nije uspjelo. Pokušajte ponovno.",
+        "name": "Ime"
+    },
+    "sl": {
+        "anonymous": "Anonimno",
+        "draw.date": "Datum žrebanja",
+        "failed.draw.winner": "Zmagovalca ni bilo mogoče izžrebati. Poskusite znova.",
+        "name": "Ime"
+    },
+    "et": {
+        "anonymous": "Anonüümne",
+        "draw.date": "Loosimise kuupäev",
+        "failed.draw.winner": "Võitjat ei õnnestunud loosida. Proovige uuesti.",
+        "name": "Nimi"
+    },
+    "lv": {
+        "anonymous": "Anonīms",
+        "draw.date": "Izlozes datums",
+        "failed.draw.winner": "Uzvarētāju neizdevās izlozēt. Mēģiniet vēlreiz.",
+        "name": "Vārds"
+    },
+    "lt": {
+        "anonymous": "Anonimas",
+        "draw.date": "Burtų traukimo data",
+        "failed.draw.winner": "Laimėtojo ištraukti nepavyko. Bandykite dar kartą.",
+        "name": "Vardas"
+    },
+    "is": {
+        "anonymous": "Nafnlaust",
+        "draw.date": "Dagsetning útdráttar",
+        "failed.draw.winner": "Ekki tókst að draga út vinningshafa. Reyndu aftur.",
+        "name": "Nafn"
     }
 };

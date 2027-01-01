@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>Die Kampagne ist online, sobald sie existiert, und zwischen ihren beiden Daten sichtbar. Die folgenden geführten Projekte ergänzen sie: ihre Bilder, ihre Gegenleistungen, ihre Verlosung.</target>
+                <target>Die Kampagne ist angelegt, ausgeblendet, bis Sie sie für das Publikum öffnen, und danach zwischen ihren beiden Daten sichtbar. Die folgenden geführten Projekte ergänzen sie: ihre Bilder, ihre Gegenleistungen, ihre Verlosung.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

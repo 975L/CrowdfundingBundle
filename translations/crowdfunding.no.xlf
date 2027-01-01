@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>Kampanjen er på nett så snart den finnes, og synlig mellom de to datoene. De neste veiledede prosjektene gjør den komplett: bildene, belønningene, lotteriet.</target>
+                <target>Kampanjen er opprettet, skjult til du åpner den for publikum, og deretter synlig mellom de to datoene. De neste veiledede prosjektene gjør den komplett: bildene, belønningene, lotteriet.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

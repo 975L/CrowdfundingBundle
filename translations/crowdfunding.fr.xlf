@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>La campagne est en ligne dès qu'elle existe, et visible entre ses deux dates. Les parcours suivants la complètent : ses images, ses contreparties, sa loterie.</target>
+                <target>La campagne est créée, masquée tant que vous ne l'ouvrez pas au public, puis visible entre ses deux dates. Les parcours suivants la complètent : ses images, ses contreparties, sa loterie.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>
@@ -1000,7 +1000,7 @@
             </trans-unit>
             <trans-unit id="UhuQj3a">
                 <source>label.guided_step_crowdfunding_news_fieldset</source>
-                <target>Le pavé Actualités</target>
+                <target>Le pavé Nouvelles</target>
             </trans-unit>
             <trans-unit id="_aQo4q1">
                 <source>label.guided_step_crowdfunding_news_open</source>

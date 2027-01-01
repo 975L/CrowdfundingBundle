@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>Kampanja on julkaistu heti, kun se on luotu, ja näkyvissä kahden päivämääränsä välisenä aikana. Seuraavat opastetut projektit täydentävät sitä: kuvat, vastikkeet, arpajaiset.</target>
+                <target>Kampanja on luotu. Se on piilotettu, kunnes avaat sen yleisölle, ja sen jälkeen näkyvissä kahden päivämääränsä välisenä aikana. Seuraavat opastetut projektit täydentävät sitä: kuvat, vastikkeet, arpajaiset.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

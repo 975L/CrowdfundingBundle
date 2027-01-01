@@ -116,7 +116,7 @@
             </trans-unit>
             <trans-unit id="fHTZh3T">
                 <source>description.guided_step_crowdfunding_campaign_done</source>
-                <target>La campagna è online appena esiste, e visibile tra le sue due date. I percorsi successivi la completano: le sue immagini, le sue ricompense, la sua lotteria.</target>
+                <target>La campagna è creata, nascosta finché non la apre al pubblico, poi visibile tra le sue due date. I percorsi successivi la completano: le sue immagini, le sue ricompense, la sua lotteria.</target>
             </trans-unit>
             <trans-unit id="aYILjEa">
                 <source>description.guided_step_crowdfunding_campaign_end_date</source>

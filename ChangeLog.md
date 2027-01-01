@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.21.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- Lottery wheel and procedures: in the same languages (01/01/2027)
+- Guided projects: a campaign told hidden until it is opened to the public, no longer online as soon as it exists (01/01/2027)
+
 ## v1.20.1
 
 CI actions up to date
